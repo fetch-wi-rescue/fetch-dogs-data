@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T18:25:01Z",
-  "count": 49,
+  "updated": "2026-11-30T00:34:23Z",
+  "count": 50,
   "animals": [
     {
       "ID": "3279",
@@ -1507,7 +1507,14 @@
       "Breed": "Chihuahua/Mix",
       "Color": "Tan",
       "Pattern": null,
-      "AdoptionFeeGroup": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
       "Description": "",
       "LastIntakeUnixTime": "1791744780",
       "Attributes": [
@@ -1537,7 +1544,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795280851"
+      "LastUpdatedUnixTime": "1795995919"
     },
     {
       "ID": "3733",
@@ -2029,6 +2036,613 @@
       "LastUpdatedUnixTime": "1795890743"
     },
     {
+      "ID": "3745",
+      "Internal-ID": "214847680",
+      "Name": "Chopper",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "5.7",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2b701e1d64c92299e7afbc0800c21ef7/e84ec9b1cbcadcfbccc97fb087691103.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/2b701e1d64c92299e7afbc0800c21ef7/e84ec9b1cbcadcfbccc97fb087691103.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1a9aaab29d41c7fd55eb00cb777a8f82/3f7c0ef44c042c4e4361796f192d4873.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3cd3c22a2187e92e2adeb5da470ee2c0/410a4099d0ca46c396dfe212bb793591.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a3abc0e71fe0c934bb5a3afb9d9c5b1c/f45e5ebd1e6577f0132f7565fb7ab57f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/cf07bd2ccf287820d16e2772a2d3a64a/976dc857597269b4daffc287d8970bb7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/eb0587b806d923a5b1a95d278bc1648c/8fd5846d6bbf90fdfb59aba25ec2a346.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Chopper\n\nMeet Chopper! This handsome German Shepherd mix puppy is ready to find his forever family. Chopper is a playful little guy who loves exploring the world, chasing toys, and making new friends. He's curious about everything and always eager to see what's around the next corner. When playtime is over, Chopper is happy to curl up for belly rubs and a nap. With his smart mind and loving heart, he's sure to grow into a loyal best friend.  Chopper will be ready to head home on December 18th and can't wait to find an active family ready to share adventures, learning opportunities, and endless love.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795998131"
+    },
+    {
+      "ID": "3746",
+      "Internal-ID": "214847681",
+      "Name": "Cairo",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "5.1",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ac4ebcc1181716aaf5f134d1f2f13b5e/1bf12a74b772b2128011b2fc388067b0.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/ac4ebcc1181716aaf5f134d1f2f13b5e/1bf12a74b772b2128011b2fc388067b0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9cd3aa9c4293a2c33b0a00fc3c6e1283/f2c2d0b984db2e37309a8890e08670b2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5762e986682c745c97ecc1951a4793b3/5e5d715e3ab407f0ba762ced51448283.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ced12d30fe83c83305c76cc00cff1d6e/becc3f74eb45258803b13201f9a6c01e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fe542f5caa03ff902873ca2dd823f5ae/a5fd517dbcb5e65c7c30d4b1b5750a73.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/58e5d5a29aebdadacc112d9ed24a3926/c358de68361841dc24c1c6cc7f7979a2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5f74f3b58cbd8be090431d4097cd4924/06dfc5bcc7db32637b56bebd0e35321f.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black/White",
+      "Pattern": "None",
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Cairo\n\nSay hello to Cairo! Cairo is a sweet German Shepherd mix puppy with a gentle personality and soulful eyes that will melt your heart. He enjoys playing with his siblings, meeting new people, and soaking up all the attention he can get. Cairo has a calm, affectionate side and loves being close to his favorite humans. He's looking for a family that will help him learn, grow, and become the amazing companion he's meant to be.  Beginning December 18th, Cairo will be searching for a forever home where patience, kindness, and lots of cuddles help him grow into a confident companion.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795998131"
+    },
+    {
+      "ID": "3747",
+      "Internal-ID": "214847683",
+      "Name": "Suma",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "5",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/cf7a598f99f9677c6dcc72e9abee7a44/e8476438b7ef149771d7e6be754808b0.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/cf7a598f99f9677c6dcc72e9abee7a44/e8476438b7ef149771d7e6be754808b0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/719a7d7d44bbd9ffb73548b890608788/ddcda52573395fd73de22b8fc5456c31.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0ee79397e767fa8e426fe8f241e039c2/75485147e5c43db6db0c2d134937d8d7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e908e278f96e1851549571d00701d511/bf14e7f721be15f10dc33c1c97954aef.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e5b13e45fbe256468ecf113a32ed94af/baf786d63fbe2e7f125191a68ed2eb35.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f7bed44c25712e1998e8807052f5a552/db9e5ad26366b7327fd0946555b65451.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0b1dc446f04f7c8e1799929b13539fe2/8e83c9ee34657ace19686b3f6dbe4f98.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Suma\n\nBeautiful Suma is ready to start his next adventure! This German Shepherd mix puppy is full of personality, confidence, and puppy charm. He loves exploring new things and isn't afraid to lead the way. Suma enjoys playtime, cuddles, and making sure he knows what's happening around him. He's a smart little boy who will thrive with a family committed to training, socialization, and plenty of love.  Suma will be available for adoption on December 18th and is hoping for a family that will embrace his playful spirit while helping him become the best dog he can be.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795998131"
+    },
+    {
+      "ID": "3748",
+      "Internal-ID": "214847685",
+      "Name": "Rex",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "4.1",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4e33e2a831b5f98e5edb00ca1dc4c49c/304655ab8b7145526f016b4b368f20c0.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/4e33e2a831b5f98e5edb00ca1dc4c49c/304655ab8b7145526f016b4b368f20c0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/d6602948737a77cac7b6430a84e7519b/ba101d305a56cd4167a18b47ab611423.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c032b656ab9c7b1e15bb45fb4338443b/7391775975ffaf69bb529306dec38be4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/114bcae323f76d0dad1c4f841d282913/e989ed1d37172ab9f2d82782de073f50.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7d50e2134c9a9847655eec8cafc442f7/82c7bcbd92887f12e53b2c26bb073eec.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8175a31fb208623b51966b349d085e67/3b098de63e904de786648c760a14964f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9b9f4a8e590fa90859e1dd62e0178db1/8ef209e356e51c318cc443405f9a4ef9.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/52c423e7a5421c3f562d9d0caf9431ea/883b6b832caa688293e28b7b97065cdf.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Rex\n\nIntroducing Rex, a fun-loving German Shepherd mix puppy with a big heart and an even bigger zest for life. Rex is always ready for an adventure, whether it's chasing toys, romping with his siblings, or investigating something new. He's outgoing, friendly, and loves meeting people. Rex is looking for an active family that will enjoy watching him grow into a loyal and devoted companion.  On December 18th, Rex will be ready to start his next chapter with a family committed to training, fun-filled days, and a lifetime of loyalty and friendship.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795998131"
+    },
+    {
+      "ID": "3749",
+      "Internal-ID": "214847691",
+      "Name": "Brownie",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "5.11",
+      "Size": "Medium (25-59)",
+      "Altered": "Unknown",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/74c1a983105f2b079e35b6bd89de4017/69fecce4623ffcf29b7b3d0b20bd2142.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/74c1a983105f2b079e35b6bd89de4017/69fecce4623ffcf29b7b3d0b20bd2142.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/09d62333fc17e5e5e36d70b92f224721/0f675ab6c24a27a27e484061d159d5b3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/10f9190a78876b09261e9bbb4806c245/d69d747c9a7f7116696e07d1f2fd860a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b3042ceff627fb7820eb2504a2b3725a/642bd2e77ec259cd9cfe7a3bd082b9a0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/21889499d72074d3a222bd4786b08428/2909bc2c11099c749267c1e46ea3b161.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1a6f6aafb4543e0317eff802a54368d8/583c7f91c5cf666f6fd464d203d4bc8f.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Brownie\n\nMeet Brownie, a sweet and lovable German Shepherd mix puppy who is as adorable as his name. Brownie has a gentle nature and enjoys both playtime and cuddle time. He's happiest when he's surrounded by people and other dogs, soaking up attention and affection. Brownie is ready to find a forever family that will provide him with plenty of love, patience, and opportunities to learn. Brownie's forever family could be out there waiting for him! He'll be ready to join them on December 18th, bringing plenty of love, tail wags, and puppy kisses along the way.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795998131"
+    },
+    {
+      "ID": "3750",
+      "Internal-ID": "214847692",
+      "Name": "Lucca",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "5",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7257653e336503d07f20182e454270fe/c4b283f2d5057bba319eb4153a67b8c1.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/7257653e336503d07f20182e454270fe/c4b283f2d5057bba319eb4153a67b8c1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/904823cac08dc303fdffb73af296f9b1/4705a18c29b4adbcfe8c6875492c2c82.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f93274e631b191596d9fc1966c98bbc1/3e34b1855a0154aa21e8ddb6d6c5a73b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/725f6243d992103e9d2c71ce1d21c4bf/f8e2a94f519fe563b61aa1a1b5abc138.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ced184cb05b3c875770d47560ada3760/e1dd8cc8b656fb4da95d98faa18a4ef6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f1b737297d0eb020337c61d65000df02/16d61baad09a44651621e288d59261e8.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Lucca\n\nSay hello to Lucca! This sweet German Shepherd mix puppy is full of puppy curiosity and endless smiles. Lucca loves exploring her surroundings and finding new ways to entertain herself and her siblings. She is social, affectionate, and always excited to meet new friends. With his playful spirit and loving personality, Lucca is sure to bring joy and laughter to his future family.  Available beginning December 18th, Lucca is looking for a home where she can continue exploring the world with people who will guide, love, and cherish her.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795998131"
+    },
+    {
+      "ID": "3752",
+      "Internal-ID": "214847695",
+      "Name": "Layka",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "4.13",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5f4dff219dcebd65ebce1cfc158c39f9/925fc5e0bb05e9d0730a12038aa7c9ae.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/5f4dff219dcebd65ebce1cfc158c39f9/925fc5e0bb05e9d0730a12038aa7c9ae.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2cdf4a75b7cb66e8033507873264b1c7/d67d7c60623f50821ad4de642c47f6f5.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b5cdd20e1f2b05cbb29135791bbf46ea/393f38d75fc3b1df71944a0f7cd8e78c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9c40f96e3af668ad310bb29c718dad99/66bd23867f678bf6abd9c0f66388e207.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0b52ae5e6ffd09eac7b4ffff198e2fb6/61d84f8fa3d0639bf8ba0cc8f346a7a7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/094e00a2ca9e53ce7b7c7fa8ae6911d2/2bce7f0d84772fab7af7eb903c0ad621.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a15fb3ee48803090167344bea53a438b/3303b4a7e469130ee5f8cc2e9ff39ded.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Layka\n\nBeautiful Layka is ready to steal some hearts! This German Shepherd mix puppy is sweet, loving, and eager to please. Layka enjoys spending time with people and is always happy to receive pets and cuddles. She has a wonderful balance of playful energy and affectionate charm. Layka is looking for a forever family that will cherish her and help her grow into a confident, loyal companion.  Starting December 18th, Layka will be seeking a forever home filled with affection, positive guidance, and all the love a sweet puppy deserves.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795998131"
+    },
+    {
+      "ID": "3753",
+      "Internal-ID": "214847696",
+      "Name": "Lexi",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "4.13",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e24eb547dd6b6b32f3b547cc7a21e68b/08d466b26285bca73bc67c79a4b53ee1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/eeee72c3727ac38973a4363b7d4f5080/f15dfafc440a4185ee362e968e947769.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e024eeba97fe0bbb26ea087c49e68fe2/104ae41cf617644bacd818f877e8f7e2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5b85beff0c14623ee7b7e7fa199974d7/8f291a073578817039b061955e2ab287.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ae33fa49cce5b70c9bf34974c88081c7/f18afb090dc37cb39d96cb2709aea0dc.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ee103888cc192ed047a29ea9b6407e40/976154ea8910ebcd2c8d7ca1ad204cbe.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Lexi\n\nIntroducing Lexi, a gorgeous German Shepherd mix puppy with a bright future ahead of her. Lexi is curious, intelligent, and always ready to learn something new. She loves playing with her siblings and exploring the world around her, but she's just as happy snuggled up beside her favorite people. Lexi is searching for a loving home where she can continue growing, learning, and sharing her sweet personality with her forever family.  Lexi will be ready for her forever family on December 18th and dreams of a home where she can build lasting bonds, learn new things, and be loved every day of her life. 🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795998131"
+    },
+    {
+      "ID": "3762",
+      "Internal-ID": "214990617",
+      "Name": "Dodger",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "12.6",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1788757200,
+      "Age": 2,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2b25917dc34bf4b21fdd965e3753e057/533122b8566bf929e2683b7a91289e16.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/2b25917dc34bf4b21fdd965e3753e057/533122b8566bf929e2683b7a91289e16.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2c16aabc83e11d5b5d157f060e8b5734/068370fd560f2aa2e549f907eceb711f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c72313f53bfd7a1fb24918136a1ce26e/7097278928714adedb3e9b99abbbdd43.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/75042833d80f986509c9f684d7196f30/7093218331fd58d552f40249599b2779.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/6dfb76b2f71574151d6d79f51a37bd7d/174f9210f2abab1342ffaa79691d9534.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/59f5f1366b1277ff6d067d1ba166afa3/d295bcd7296f7a9a93239c44ea3ac400.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9ba35db7688596eeb0915c0f7a2e4351/e0b73bf1652387fac1ae823efc9c5c88.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/72f7a750d374daf5e99d9c3eea63104e/36cb62ef11f451e6137fb4f2506daab7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bb846793a09629b45fe83db848083114/cebf0205c98f74bbbb64a1ad35c74e91.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/55847de2de2187fb1d9eb2b6a6525b74/8ef5a6fcdc8f68df35466e880856b0ff.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/577396059e34324528b3edee09ace47d/ff8cbae277c28c903f9aa7aed3e32853.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f3eead86077486d71659260b850cb462/e3a8b71e2eefe29ac04488e6ca035a4f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b772dd2b85d58dcb014ca3530e6ab4de/b797930f8880578d0dfc8c7b1453e0a3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c00ea7e01f76c3b76fd44a5efa98bd22/35ee98376862b3d754d65590f6124db0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/434f1beec00e26a3fd624b2bb3c0a61e/a8e9a50ada99adca4132e5423a3a74ba.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/cce6d8fcd0792459d8f1a68350896b4c/4928aa7a4973815e91d18b2198a4cfa4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2aa058538c3eb590a239dbbfcfb2f0a3/d3dcefb3e02a2196378552337b84763a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1fb6fe01bfdf53b1775a7bc21e429335/57cc4b5e271134d3127659ee3f62d46a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7b52201175072795210a52a8d041afc1/ffb12c477845178012257fe88b5573f0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dfe3c3d23a88a882472db80469cad55c/708e988a0b0881520a0f8c1ac031b22e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/31d19b7f2a6f5acb2cfc9052120967a9/b2048c96b59b9b8d4028a2bf3c743a8b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fd12e5e14da2e72466cc91aca41b5a96/6c61170bf05985011da5dab1f789b3ce.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f8561743b188e652468b31a155666237/1cf2774c837705bdcfab3f8d3f218dad.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7e5328eddb1216edd97b99efab359d6e/0cd336813572feaf1c01ac5b4c677f7b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/77b111320acf3212392b55210d393d76/e9a70d9b0c9ad71c82a8c19482ec3c51.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9601cb81464b7a783f5921165219491c/a5e20d38cb3155f97c5f04fd20b6e255.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4dc5859cf69f6438909f3fbd99a6622e/7b18eed8762905f9374632df85f4e0d4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/d8f4ef56bdbd9e6db9a590c6ae8638d9/d3c4ab8c7e0878ed0f79f3bd797ec5a1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/58928b9fbdc5c45a1bd59753b636d23c/53561eaf5d26bf2156af040d9e2aaf97.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c65a3bcf104955f50195a7704ce2019f/e0b26f07b6ba016a5ff95fcf7a6eb11d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/58f7931f8c24012fc19d518aedf2f4ea/1af5a2dd73cd3b29d7f2d5ae17d41084.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/76426e375e20b995ab170c720d7cd7d2/eeef4c12210867533a818b7d03ae93d7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0f6ad0adb5228ddad36de773a567b7ef/640e36ab033836c041cb9f508f789820.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9cce59e97bd3bf4be3c92e3019a5fcc4/ac1e9c1dca273eace8056ba18d404ef4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2a7b55407574d7788d82c5795660ed28/9da278b57668972ae01a71bf43816cd5.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b47b8eebeb9a03539665b36039126e48/cbf238ae02e7ddde4c6a85d285f3671d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/94abd543f3ffac6ac3c08adffdc3f5ca/b8b185e4d60fd2f8605cf98dff83a9c7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/32fd1241aa88c3a7bc022c0735056c28/be2e7197304c433c498c7ae6b630a0ee.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Terrier, American Pit Bull/Shepherd, German",
+      "Color": "Fawn",
+      "Pattern": "None",
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "- Dodger is the sweetest little baby angel. He is still discovering the world and learning his body.\n- He loves humans, and snuggling. His favorite snuggle spot is right in his human’s neck. Especially if there is a pillow for him to also lay on.\n- We are working on potty training, and already at just two months he is catching on to letting me know when he has to potty by pacing at the door and giving a little whine - no accidents in about a week now.\n- He is a shadow for humans. He loves all interactions with all humans.\n- Dodger plays hard, and crashes even harder.\n- He is your typical, adorable, snuggly puppy.\n- Dodger loves the outdoors. He does not necessarily like being cold, but he loves the fallen leaves.\n- Good with cats. Curious about them, but takes their lead on if they should interact.\n- Good with babies and toddlers.\n- Good in car. He enjoys doing everything with his humans, so he learned to be a Passenger Prince very quickly.\n- GREAT with other dogs, and just wants to play. He will follow redirects from dogs who no longer want to play. He can start shy with dogs who have deep barks.\n- Started Day Care and has only received positive feedback. He’s made lots of puppy friends and the staff love him!\n",
+      "LastIntakeUnixTime": "1794013200",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "621458",
+          "AttributeName": "❌ No apartments",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "715250",
+          "AttributeName": "NPOG pup",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795982574"
+    },
+    {
       "ID": "3765",
       "Internal-ID": "215061288",
       "Name": "Sisko",
@@ -2152,6 +2766,122 @@
       "LastUpdatedUnixTime": "1795819121"
     },
     {
+      "ID": "3767",
+      "Internal-ID": "215089735",
+      "Name": "Tilly",
+      "LitterGroupId": 9628793,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "49.6",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1722786296,
+      "Age": 27,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/46400a8fb7b0d6acd8e6421b652917e2/1521c2806d65ed68e0d3818535c3f7db.jpg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/46400a8fb7b0d6acd8e6421b652917e2/1521c2806d65ed68e0d3818535c3f7db.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/39c9816be60dd3f1fca4c37f615f9abf/536c2977fd84bdde59dcd2456c3925e1.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/5cda528fccd51178b075f934e6881a0b/9b6772c42026e4788e3efed8858640a7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9a7c781423b18f4b56f9a23b80c5d08f/bb8c66c43e169e0e11ec136f89c902f9.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a50b82762e6ce36d257c91e4c95548fb/563877736308fc4aaf77ae04d8b84bfa.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/78820c890be64b2a0eebf11558a1fac7/95f7c813c85832c30519d3b76c7b8a0c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fb6f0593151bd2f1a7917acdc82594a1/189fc45bc77dde9ea2caeae92ab1d4e1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/94a4e61cfc505da3fc56aedebb1e8c2f/ab7f9a110d14f6bd9dcdae41d8bca79a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f867881f7c8dd0dc545418a6398694fd/d1914650ce9dc86ed6ec72cae4f8083b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/394977246e6ca9a429a1b59840ce9010/d412c43bc9827eb23008719f87a1ade4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a64aa934a50a966e023186898aefd10e/6709e1171a8c11edc3a8dbb7894d9a26.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f402b481a26973e36279343b17fb00f2/a049e12da62403efb31dcfe8d29525f1.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Terrier, Pit Bull",
+      "Color": "Brown",
+      "Pattern": null,
+      "AdoptionFeeGroup": null,
+      "Description": "This adorable 2-year-old gargoyle came all the way from Alabama in search of her forever family. Tilly is dog-friendly, loves people, and never turns down the chance to give a few sweet kisses.\n\nShe's a low-medium energy girlie who enjoys the simple things in life: snuggling close to her favorite humans, lounging by the fire, going on romps around the neighborhood, and soaking up all the love she can get. After everything she's been through, Tilly is more than ready to trade uncertainty for comfort and spend her days curled up beside you while you read a good book.\nIf you're looking for a loyal companion with a gentle soul and a heart full of love, Tilly may be your perfect match.",
+      "LastIntakeUnixTime": "1795137933",
+      "Attributes": [
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294312",
+          "AttributeName": "Not Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "295163",
+          "AttributeName": "Heartworm Treatment Completed",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296943",
+          "AttributeName": "✅ Good for beginner dog owner",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795997012"
+    },
+    {
       "ID": "3768",
       "Internal-ID": "215089736",
       "Name": "Columbo",
@@ -2201,6 +2931,125 @@
         }
       ],
       "LastUpdatedUnixTime": "1795898079"
+    },
+    {
+      "ID": "3735",
+      "Internal-ID": "214803601",
+      "Name": "Peanut",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Not available",
+      "InFoster": true,
+      "CurrentWeightPounds": "29",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1544508000,
+      "Age": 95,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/95b4395f66fcdd74a3bd821f7bb30384/335916fb1caa5c2692d68bab4523c179.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/95b4395f66fcdd74a3bd821f7bb30384/335916fb1caa5c2692d68bab4523c179.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/da602acb40d37e691e2009111ccefddd/9e0f10aea7720baad83a0af0f5039c32.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/49a921f7e556f462f335fdb2f2e1eb83/12a57dd62d35f40e14c238616a45aa13.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b781dad52f2d31ea74a09c0d58b3b4b5/142e27e78d4ff7344ba63dc218d51fd3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7883b6122dd41d1defd6573e1292ddbe/70ac8e292f6b6a6d4d6af4f0666ed04a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4bdf081f8a406d0e706dabcfd51c2abd/11e7a9bbb40ab7404fddc6d2f45a9245.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ccb612224e89a2d7cfdfe89ce09b27f9/e2c2f44ddd986dd8f6c28257c17812f7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c77511112e549608a928431029cac17d/e5ba08bfef90bfa2d13d7a7cbe7c2c54.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Mixed Breed (Medium)",
+      "Color": "White/Tan",
+      "Pattern": "None",
+      "AdoptionFeeGroup": {
+        "Id": 37343,
+        "Name": "Senior (7 years and older)",
+        "Price": 200,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Looking for a loyal little shadow who only asks for treats and snuggles in return for endless love? Meet Peanut! She’s one of the gentlest, sweetest dogs you’ll ever meet. A few short strolls a day are all she needs before she happily leads you back home for her beauty rest.\n\nPeanut adores people and gets along with other dogs, though she’s a bit shy at first and needs a little time to warm up. She enjoys having her own cozy space, but don’t worry, she’ll still come find you for cuddles! She’s extremely food motivated and a quick learner, and she already walks well on a leash and is fully potty and crate trained.\n\nPeanut has some separation anxiety right now, mostly from the stress of her recent changes. Her previous owner worked through this with her before, and with patience and a steady routine, we’re confident she’ll settle in again. She also takes a daily prednisone pill, which she happily gobbles down in a spoonful of peanut butter (fitting, right?). It doesn’t affect her energy or personality at all.\n\nA calm home with plenty of cozy napping spots would be a dream come true for this little Peanut!",
+      "LastIntakeUnixTime": "1795996313",
+      "Attributes": [
+        {
+          "Internal-ID": "294321",
+          "AttributeName": "Not Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "295161",
+          "AttributeName": "❌ Not Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296945",
+          "AttributeName": "✅ Good with older kids (12+)",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "621458",
+          "AttributeName": "❌ No apartments",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637203",
+          "AttributeName": "Low energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702281",
+          "AttributeName": "FP:  Jaden",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "810934",
+          "AttributeName": "Wouldn't mind being an only dog",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1795996376"
     },
     {
       "ID": "3741",
@@ -2264,336 +3113,6 @@
       "LastUpdatedUnixTime": "1795657217"
     },
     {
-      "ID": "3745",
-      "Internal-ID": "214847680",
-      "Name": "Chopper",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.7",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3cd3c22a2187e92e2adeb5da470ee2c0/410a4099d0ca46c396dfe212bb793591.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/3cd3c22a2187e92e2adeb5da470ee2c0/410a4099d0ca46c396dfe212bb793591.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1a9aaab29d41c7fd55eb00cb777a8f82/3f7c0ef44c042c4e4361796f192d4873.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a3abc0e71fe0c934bb5a3afb9d9c5b1c/f45e5ebd1e6577f0132f7565fb7ab57f.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795378918"
-    },
-    {
-      "ID": "3746",
-      "Internal-ID": "214847681",
-      "Name": "Cairo",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.8",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/fe542f5caa03ff902873ca2dd823f5ae/a5fd517dbcb5e65c7c30d4b1b5750a73.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/fe542f5caa03ff902873ca2dd823f5ae/a5fd517dbcb5e65c7c30d4b1b5750a73.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9cd3aa9c4293a2c33b0a00fc3c6e1283/f2c2d0b984db2e37309a8890e08670b2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5762e986682c745c97ecc1951a4793b3/5e5d715e3ab407f0ba762ced51448283.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ced12d30fe83c83305c76cc00cff1d6e/becc3f74eb45258803b13201f9a6c01e.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black/White",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795378880"
-    },
-    {
-      "ID": "3747",
-      "Internal-ID": "214847683",
-      "Name": "Suma",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.11",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e5b13e45fbe256468ecf113a32ed94af/baf786d63fbe2e7f125191a68ed2eb35.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/e5b13e45fbe256468ecf113a32ed94af/baf786d63fbe2e7f125191a68ed2eb35.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/719a7d7d44bbd9ffb73548b890608788/ddcda52573395fd73de22b8fc5456c31.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0ee79397e767fa8e426fe8f241e039c2/75485147e5c43db6db0c2d134937d8d7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e908e278f96e1851549571d00701d511/bf14e7f721be15f10dc33c1c97954aef.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795379229"
-    },
-    {
-      "ID": "3748",
-      "Internal-ID": "214847685",
-      "Name": "Rex",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8175a31fb208623b51966b349d085e67/3b098de63e904de786648c760a14964f.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/8175a31fb208623b51966b349d085e67/3b098de63e904de786648c760a14964f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d6602948737a77cac7b6430a84e7519b/ba101d305a56cd4167a18b47ab611423.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c032b656ab9c7b1e15bb45fb4338443b/7391775975ffaf69bb529306dec38be4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/114bcae323f76d0dad1c4f841d282913/e989ed1d37172ab9f2d82782de073f50.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7d50e2134c9a9847655eec8cafc442f7/82c7bcbd92887f12e53b2c26bb073eec.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795379138"
-    },
-    {
-      "ID": "3749",
-      "Internal-ID": "214847691",
-      "Name": "Brownie",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.14",
-      "Size": "Medium (25-59)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/21889499d72074d3a222bd4786b08428/2909bc2c11099c749267c1e46ea3b161.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/21889499d72074d3a222bd4786b08428/2909bc2c11099c749267c1e46ea3b161.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/09d62333fc17e5e5e36d70b92f224721/0f675ab6c24a27a27e484061d159d5b3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/10f9190a78876b09261e9bbb4806c245/d69d747c9a7f7116696e07d1f2fd860a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b3042ceff627fb7820eb2504a2b3725a/642bd2e77ec259cd9cfe7a3bd082b9a0.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795378844"
-    },
-    {
-      "ID": "3750",
-      "Internal-ID": "214847692",
-      "Name": "Lucca",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.9",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ced184cb05b3c875770d47560ada3760/e1dd8cc8b656fb4da95d98faa18a4ef6.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/ced184cb05b3c875770d47560ada3760/e1dd8cc8b656fb4da95d98faa18a4ef6.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/904823cac08dc303fdffb73af296f9b1/4705a18c29b4adbcfe8c6875492c2c82.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f93274e631b191596d9fc1966c98bbc1/3e34b1855a0154aa21e8ddb6d6c5a73b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/725f6243d992103e9d2c71ce1d21c4bf/f8e2a94f519fe563b61aa1a1b5abc138.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795379051"
-    },
-    {
       "ID": "3751",
       "Internal-ID": "214847694",
       "Name": "Nemo",
@@ -2603,18 +3122,21 @@
       "Sex": "Female",
       "Status": "Not available",
       "InFoster": true,
-      "CurrentWeightPounds": "2.14",
+      "CurrentWeightPounds": "4.13",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
       "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/63a98fcec64103786e960a730e19cfb6/06640273af9643e70cfde684b8e01a0e.jpeg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/641b026d259a6855f64ccde0509a02db/7785a294d41a062e4359c02fe9377d9b.jpeg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/63a98fcec64103786e960a730e19cfb6/06640273af9643e70cfde684b8e01a0e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/641b026d259a6855f64ccde0509a02db/7785a294d41a062e4359c02fe9377d9b.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/456a229c5bf8aa8cc5560d59cf216d74/f6dc88564b405b52b329402ef18d13df.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/cb8607f2dd14e015ef58d1af7bd8bcc8/7a14122cb95bd5aa6eb4a86a2d9160fe.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/d8664013558f601b17e2336464b91b9a/08b86ac6367e0be716e9f05c0dd633fc.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e662fcad87d9d3d0cbe4226c18054cbf/490cbf4fa8fea19b6b032a57fd3fec18.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/63a98fcec64103786e960a730e19cfb6/06640273af9643e70cfde684b8e01a0e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e662fcad87d9d3d0cbe4226c18054cbf/490cbf4fa8fea19b6b032a57fd3fec18.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/47d82675c712d2d558eec9fa2b59bbee/e2179fd95437ee7f7a09d82a24d20bea.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/512e8508ab92aa99257415f799531b11/69ad3c3ca70d6e7ab4513c707fd5394b.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -2628,9 +3150,14 @@
         "Tax": 0,
         "IsVariable": false
       },
-      "Description": "",
+      "Description": "Nemo\n\nMeet Nemo, a happy-go-lucky German Shepherd mix puppy looking for her forever home. Nemo is playful, affectionate, and loves being part of the action. Whether she's chasing a toy, wrestling with his siblings, or snuggling up after a busy day, Nemo does everything with enthusiasm. She's ready to join a family that will help her continue building confidence while showering him with love. Nemo will be adoption-ready on December 18th and hopes to find a family eager to help her learn, grow, and become a treasured member of the household.  🐾❤️",
       "LastIntakeUnixTime": "1792901678",
       "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
         {
           "Internal-ID": "702280",
           "AttributeName": "FP:  Gen",
@@ -2647,118 +3174,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795379090"
-    },
-    {
-      "ID": "3752",
-      "Internal-ID": "214847695",
-      "Name": "Layka",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.6",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0b52ae5e6ffd09eac7b4ffff198e2fb6/61d84f8fa3d0639bf8ba0cc8f346a7a7.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/0b52ae5e6ffd09eac7b4ffff198e2fb6/61d84f8fa3d0639bf8ba0cc8f346a7a7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2cdf4a75b7cb66e8033507873264b1c7/d67d7c60623f50821ad4de642c47f6f5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b5cdd20e1f2b05cbb29135791bbf46ea/393f38d75fc3b1df71944a0f7cd8e78c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9c40f96e3af668ad310bb29c718dad99/66bd23867f678bf6abd9c0f66388e207.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795378949"
-    },
-    {
-      "ID": "3753",
-      "Internal-ID": "214847696",
-      "Name": "Lexi",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.15",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e24eb547dd6b6b32f3b547cc7a21e68b/08d466b26285bca73bc67c79a4b53ee1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/eeee72c3727ac38973a4363b7d4f5080/f15dfafc440a4185ee362e968e947769.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e024eeba97fe0bbb26ea087c49e68fe2/104ae41cf617644bacd818f877e8f7e2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5b85beff0c14623ee7b7e7fa199974d7/8f291a073578817039b061955e2ab287.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795379018"
+      "LastUpdatedUnixTime": "1795997995"
     },
     {
       "ID": "3754",
@@ -3391,218 +3807,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1795877669"
-    },
-    {
-      "ID": "3762",
-      "Internal-ID": "214990617",
-      "Name": "Dodger",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "M&G",
-      "InFoster": true,
-      "CurrentWeightPounds": "12.6",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1788757200,
-      "Age": 2,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/77b111320acf3212392b55210d393d76/e9a70d9b0c9ad71c82a8c19482ec3c51.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/77b111320acf3212392b55210d393d76/e9a70d9b0c9ad71c82a8c19482ec3c51.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2c16aabc83e11d5b5d157f060e8b5734/068370fd560f2aa2e549f907eceb711f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c72313f53bfd7a1fb24918136a1ce26e/7097278928714adedb3e9b99abbbdd43.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/75042833d80f986509c9f684d7196f30/7093218331fd58d552f40249599b2779.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6dfb76b2f71574151d6d79f51a37bd7d/174f9210f2abab1342ffaa79691d9534.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/59f5f1366b1277ff6d067d1ba166afa3/d295bcd7296f7a9a93239c44ea3ac400.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9ba35db7688596eeb0915c0f7a2e4351/e0b73bf1652387fac1ae823efc9c5c88.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/72f7a750d374daf5e99d9c3eea63104e/36cb62ef11f451e6137fb4f2506daab7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bb846793a09629b45fe83db848083114/cebf0205c98f74bbbb64a1ad35c74e91.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/55847de2de2187fb1d9eb2b6a6525b74/8ef5a6fcdc8f68df35466e880856b0ff.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/577396059e34324528b3edee09ace47d/ff8cbae277c28c903f9aa7aed3e32853.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f3eead86077486d71659260b850cb462/e3a8b71e2eefe29ac04488e6ca035a4f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b772dd2b85d58dcb014ca3530e6ab4de/b797930f8880578d0dfc8c7b1453e0a3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c00ea7e01f76c3b76fd44a5efa98bd22/35ee98376862b3d754d65590f6124db0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/434f1beec00e26a3fd624b2bb3c0a61e/a8e9a50ada99adca4132e5423a3a74ba.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cce6d8fcd0792459d8f1a68350896b4c/4928aa7a4973815e91d18b2198a4cfa4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2aa058538c3eb590a239dbbfcfb2f0a3/d3dcefb3e02a2196378552337b84763a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1fb6fe01bfdf53b1775a7bc21e429335/57cc4b5e271134d3127659ee3f62d46a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7b52201175072795210a52a8d041afc1/ffb12c477845178012257fe88b5573f0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dfe3c3d23a88a882472db80469cad55c/708e988a0b0881520a0f8c1ac031b22e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/31d19b7f2a6f5acb2cfc9052120967a9/b2048c96b59b9b8d4028a2bf3c743a8b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fd12e5e14da2e72466cc91aca41b5a96/6c61170bf05985011da5dab1f789b3ce.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f8561743b188e652468b31a155666237/1cf2774c837705bdcfab3f8d3f218dad.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7e5328eddb1216edd97b99efab359d6e/0cd336813572feaf1c01ac5b4c677f7b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9601cb81464b7a783f5921165219491c/a5e20d38cb3155f97c5f04fd20b6e255.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4dc5859cf69f6438909f3fbd99a6622e/7b18eed8762905f9374632df85f4e0d4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d8f4ef56bdbd9e6db9a590c6ae8638d9/d3c4ab8c7e0878ed0f79f3bd797ec5a1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/58928b9fbdc5c45a1bd59753b636d23c/53561eaf5d26bf2156af040d9e2aaf97.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c65a3bcf104955f50195a7704ce2019f/e0b26f07b6ba016a5ff95fcf7a6eb11d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/58f7931f8c24012fc19d518aedf2f4ea/1af5a2dd73cd3b29d7f2d5ae17d41084.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Terrier, American Pit Bull/Shepherd, German",
-      "Color": "Fawn",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "- Dodger is the sweetest little baby angel. He is still discovering the world and learning his body.\n- He loves humans, and snuggling. His favorite snuggle spot is right in his human’s neck. Especially if there is a pillow for him to also lay on.\n- We are working on potty training, and already at just two months he is catching on to letting me know when he has to potty by pacing at the door and giving a little whine.\n- He is a shadow for humans. He loves all interactions with all humans.\n- Dodger plays hard, and crashes even harder.\n- He is your typical, adorable, snuggly puppy.\n- Dodger loves the outdoors. He does not necessarily like being cold, but he loves the fallen leaves.\n- Good with cats. Curious about them, but takes their lead on if they should interact.\n- Good with babies and toddlers.\n- Good in car. He enjoys doing everything with his humans, so he learned to be a Passenger Prince very quickly.\n- GREAT with other dogs, and just wants to play. He will follow redirects from dogs who no longer want to play. He can start shy with dogs who have deep barks.",
-      "LastIntakeUnixTime": "1794013200",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "621458",
-          "AttributeName": "❌ No apartments",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "715250",
-          "AttributeName": "NPOG pup",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795876807"
-    },
-    {
-      "ID": "3767",
-      "Internal-ID": "215089735",
-      "Name": "Tilly",
-      "LitterGroupId": 9628793,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "M&G",
-      "InFoster": true,
-      "CurrentWeightPounds": "49.6",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1722786296,
-      "Age": 27,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/46400a8fb7b0d6acd8e6421b652917e2/1521c2806d65ed68e0d3818535c3f7db.jpg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/46400a8fb7b0d6acd8e6421b652917e2/1521c2806d65ed68e0d3818535c3f7db.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/39c9816be60dd3f1fca4c37f615f9abf/536c2977fd84bdde59dcd2456c3925e1.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/5cda528fccd51178b075f934e6881a0b/9b6772c42026e4788e3efed8858640a7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9a7c781423b18f4b56f9a23b80c5d08f/bb8c66c43e169e0e11ec136f89c902f9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a50b82762e6ce36d257c91e4c95548fb/563877736308fc4aaf77ae04d8b84bfa.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/78820c890be64b2a0eebf11558a1fac7/95f7c813c85832c30519d3b76c7b8a0c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fb6f0593151bd2f1a7917acdc82594a1/189fc45bc77dde9ea2caeae92ab1d4e1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/94a4e61cfc505da3fc56aedebb1e8c2f/ab7f9a110d14f6bd9dcdae41d8bca79a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f867881f7c8dd0dc545418a6398694fd/d1914650ce9dc86ed6ec72cae4f8083b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/394977246e6ca9a429a1b59840ce9010/d412c43bc9827eb23008719f87a1ade4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a64aa934a50a966e023186898aefd10e/6709e1171a8c11edc3a8dbb7894d9a26.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f402b481a26973e36279343b17fb00f2/a049e12da62403efb31dcfe8d29525f1.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Terrier, Pit Bull",
-      "Color": "Brown",
-      "Pattern": null,
-      "AdoptionFeeGroup": null,
-      "Description": "This adorable 2-year-old gargoyle came all the way from Alabama in search of her forever family. Tilly is dog-friendly, loves people, and never turns down the chance to give a few sweet kisses.\n\nShe's a low-medium energy girlie who enjoys the simple things in life: snuggling close to her favorite humans, lounging by the fire, going on romps around the neighborhood, and soaking up all the love she can get. After everything she's been through, Tilly is more than ready to trade uncertainty for comfort and spend her days curled up beside you while you read a good book.\nIf you're looking for a loyal companion with a gentle soul and a heart full of love, Tilly may be your perfect match.",
-      "LastIntakeUnixTime": "1795137933",
-      "Attributes": [
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294312",
-          "AttributeName": "Not Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "295163",
-          "AttributeName": "Heartworm Treatment Completed",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296943",
-          "AttributeName": "✅ Good for beginner dog owner",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634898",
-          "AttributeName": "✅ Can free roam when humans are gone",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795810047"
     },
     {
       "ID": "3760",
