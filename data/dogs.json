@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:17:55Z",
+  "updated": "2026-11-30T22:46:46Z",
   "count": 50,
   "animals": [
     {
@@ -12,7 +12,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "79",
+      "CurrentWeightPounds": "88",
       "Size": "Large (60-99)",
       "Altered": "Yes",
       "DOBUnixTime": 1731996000,
@@ -93,7 +93,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1791257405"
+      "LastUpdatedUnixTime": "1796077635"
     },
     {
       "ID": "2582",
@@ -517,7 +517,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795888258"
+      "LastUpdatedUnixTime": "1796047133"
     },
     {
       "ID": "3546",
@@ -1298,7 +1298,7 @@
       "Size": "Small (0-24)",
       "Altered": "Unknown",
       "DOBUnixTime": 1727723039,
-      "Age": 25,
+      "Age": 26,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/547a5966ef4d24aa0c6b991c71aed265/653d06b47d46ab1ee7e1b9593aae2f87.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/547a5966ef4d24aa0c6b991c71aed265/653d06b47d46ab1ee7e1b9593aae2f87.jpeg",
@@ -1314,62 +1314,6 @@
       "LastIntakeUnixTime": "1791744780",
       "Attributes": [],
       "LastUpdatedUnixTime": "1795301336"
-    },
-    {
-      "ID": "3725",
-      "Internal-ID": "214732434",
-      "Name": "Susie",
-      "LitterGroupId": 9606924,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "0.937",
-      "Size": "Small (0-24)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1790658000,
-      "Age": 2,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b1c26978ef015110bece1accc12e0a9f/81b05ee0df232e04cdcf8ac86b6e4cce.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/b1c26978ef015110bece1accc12e0a9f/81b05ee0df232e04cdcf8ac86b6e4cce.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7b3ae16c7e3c5917b4040b0c59dae506/21a399c634823726f7250dbe9f5b8464.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Chihuahua/Mix",
-      "Color": "Black/Brown",
-      "Pattern": "Brindle",
-      "AdoptionFeeGroup": null,
-      "Description": "Meet Susie!\n\nSusie is a 7-week-old chihuahua mix and a friendly little cuddlebug at heart. She's playful and curious when there's fun to be had, but her favorite place is tucked into a warm lap for a nap. Sweet, affectionate, and always up for a wagging-tail hello, Susie is a big personality in the tiniest of packages.\n\nIf you're looking for a pint-sized companion to grow alongside, Susie might be your perfect match.",
-      "LastIntakeUnixTime": "1791744780",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "715250",
-          "AttributeName": "NPOG pup",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795280850"
     },
     {
       "ID": "3726",
@@ -1547,124 +1491,6 @@
       "LastUpdatedUnixTime": "1796001645"
     },
     {
-      "ID": "3733",
-      "Internal-ID": "214732442",
-      "Name": "Callum",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "18",
-      "Size": "Small (0-24)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1780722000,
-      "Age": 5,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8ee2bf6560208eed93740fd0dc1b5849/73cae09893f58cc444a646c8d7fa540e.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/8ee2bf6560208eed93740fd0dc1b5849/73cae09893f58cc444a646c8d7fa540e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bcfe7c27922a2b2d633ea661059248b0/dc2d6900820120829718a8f385ea7aba.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9b0c5cbe9cbffdd8e6f4e301382e53c3/e15e202ed8039fce8e40c891fe6b6853.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e9b42583bb27f34ced0b11f80d9d734e/596c01f1d44a6336feea1e72ab20b44d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/51d08bf4abc61be2259ecf536da0127e/6b99a83c29d3c84ba1cc5b4276b42cce.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bbfb96cfa7c91fe32bfa870ba759ae49/61e4abe37b3613a43b12e91e11a972e1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c9503c830727262639f2bedfa8dde70d/17152656e258d6f3222d9cb58270e53c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b80c40f743f6f87469de2bd135f4b17d/af3312707591037c59e98c0e9e72109d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b66ec10088333261331e79c35de4e7be/e7fa02797fc3933838b137aa0e470c97.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c069d818eec005c1c79870e2035b2079/ba1412e2e2c6d6cc11cea2cd7c7ba7e7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3c9f0bbcb29f108f8115d1018bd0d4b2/22870f02f9d843350a9faf69835849a2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4c69785eedd631102c537fe008f39aa3/53327ae119f831fce98fe67fc8b8ae00.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a8dae1129cee2f4806a733f1ff2b8bf1/1dbd58f5c4b77424aaabd0b4fd36a783.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/894446259cc3ebc92013291f4bfb8a03/6316e50cbc3cad9aeb4b1d653e7700ec.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/501ba408914c56d998f71ab526ad7f56/e2475ceda1d547b8e1caf6e5a9bd4c22.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e6d17b19cca1c2f89f1a26324cc05956/f1eb31b3a6dfb0b1c6ec63b7e0bdbc56.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5ad96dfb124a99f81f1a6328f313c3c7/db5ba105db6da3e5714bd4152ff4dc23.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a401a849431e49ef5ff458a435166093/d5650786f46716219755c439cda9c96e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9d48607d0b1e8c6a4b26b947a3def571/a408d01d2c3cebbbfb0c61ac8eba4458.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2a4a150e6c752dc599a94f7c79701c10/5105822456a8deedd112d14a3fa3c0b2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ca885fad49a9f82b290d52461f9dddb6/cf771f66566638141cadb20374640e8f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ce94dca7e87c90d245104b49d18fec8e/72f231a640db9c5c35b1887835e664cd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/95bd715a14509e10ddafafef7524d727/b4c103d1fe9cbbb1636571e6bf07b399.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/65befcd1c70aca7c9dd24a3460cae287/3fd38414282582c5ef8d806797ff4f78.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/94df824cd331039ae7203cf6ac63a552/50d7f91da37e66461c3c2ad4b19f893c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/55ef5076e41d1292315d3453b1a2b6e5/1ee5b2e4e953ad374c60afce1b3714c3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d5b40510502c85216059fcfa6e30607a/989ddcbc63067c4c5e39ed1ba3539988.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/61178320cd38544bcd3864476b053681/5ada00ac48c6b6b79afc6a34775429fc.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f27c89fb2555df5a08edafad056f28cb/d088aa886a32f7c9a9b8cc5a70f1b750.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/11f5faa03f4d79809815dae56ba9c98a/7a9dc157d720c1f701694e9d7c1906d5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4b254d4c230b236aaef90050eff3bcc4/4bde2846b6d762305885fc20ee7c3960.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/774700b0b1b303b34dc6b3eb14f4f517/cce68905852bda102ad3b250eca539ba.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ac6131090d8c46c371ea6743714e9085/47d8b5f6afb41af7dfa1c7722996971d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bea1a068c3e36c531ae9108c6cf5a219/32049d075ef6404fd8558fce1cce0da7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/056cb8e73f54b7ec73978123921a3fd9/f4d6b6e54c398e5e4aca8d64dffef491.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dea1ccd0b8fbd1eb9c1674e715e96359/f3dffe8ff64eeb9a1117e0edd06be923.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/826ce7438b15a673a7b5bc9220ceeaef/d01a467a27944b873e458a7a5f685a14.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Cattle Dog, Australian (Red Heeler)",
-      "Color": "Red/Mahogany",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "🐾 Meet Callum! 🐾\n\nCallum is all smiles, snuggles, and puppy playfulness! 💙 This happy little guy loves to play with his favorite toys, romp around with other dogs, and soak up all the cuddles he can get. His favorite playmate is his sister, Cherokee, and he especially enjoys having another pup around to share in the fun!\n\nWhen he’s not busy playing, Callum is more than happy to snuggle up with his people and show off his sweet, smiley personality. He’s the perfect mix of playful energy and cuddly puppy love!\n\nCallum is ready to find his forever family to share all his love, puppy kisses, and happy little smiles with! 🐶❤️",
-      "LastIntakeUnixTime": "1791734599",
-      "Attributes": [
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810933",
-          "AttributeName": "Would prefer a doggo sibling",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1795895773"
-    },
-    {
       "ID": "3737",
       "Internal-ID": "214811810",
       "Name": "Bubby",
@@ -1798,7 +1624,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1795927372"
+      "LastUpdatedUnixTime": "1796067120"
     },
     {
       "ID": "3743",
@@ -2053,7 +1879,6 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2b701e1d64c92299e7afbc0800c21ef7/e84ec9b1cbcadcfbccc97fb087691103.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/2b701e1d64c92299e7afbc0800c21ef7/e84ec9b1cbcadcfbccc97fb087691103.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1a9aaab29d41c7fd55eb00cb777a8f82/3f7c0ef44c042c4e4361796f192d4873.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/3cd3c22a2187e92e2adeb5da470ee2c0/410a4099d0ca46c396dfe212bb793591.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/a3abc0e71fe0c934bb5a3afb9d9c5b1c/f45e5ebd1e6577f0132f7565fb7ab57f.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/cf07bd2ccf287820d16e2772a2d3a64a/976dc857597269b4daffc287d8970bb7.jpeg",
@@ -2095,7 +1920,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795998131"
+      "LastUpdatedUnixTime": "1796057185"
     },
     {
       "ID": "3746",
@@ -2115,8 +1940,6 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ac4ebcc1181716aaf5f134d1f2f13b5e/1bf12a74b772b2128011b2fc388067b0.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/ac4ebcc1181716aaf5f134d1f2f13b5e/1bf12a74b772b2128011b2fc388067b0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9cd3aa9c4293a2c33b0a00fc3c6e1283/f2c2d0b984db2e37309a8890e08670b2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5762e986682c745c97ecc1951a4793b3/5e5d715e3ab407f0ba762ced51448283.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/ced12d30fe83c83305c76cc00cff1d6e/becc3f74eb45258803b13201f9a6c01e.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/fe542f5caa03ff902873ca2dd823f5ae/a5fd517dbcb5e65c7c30d4b1b5750a73.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/58e5d5a29aebdadacc112d9ed24a3926/c358de68361841dc24c1c6cc7f7979a2.jpeg",
@@ -2158,7 +1981,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795998131"
+      "LastUpdatedUnixTime": "1796057209"
     },
     {
       "ID": "3747",
@@ -2178,7 +2001,6 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/cf7a598f99f9677c6dcc72e9abee7a44/e8476438b7ef149771d7e6be754808b0.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/cf7a598f99f9677c6dcc72e9abee7a44/e8476438b7ef149771d7e6be754808b0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/719a7d7d44bbd9ffb73548b890608788/ddcda52573395fd73de22b8fc5456c31.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/0ee79397e767fa8e426fe8f241e039c2/75485147e5c43db6db0c2d134937d8d7.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/e908e278f96e1851549571d00701d511/bf14e7f721be15f10dc33c1c97954aef.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/e5b13e45fbe256468ecf113a32ed94af/baf786d63fbe2e7f125191a68ed2eb35.jpeg",
@@ -2221,7 +2043,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795998131"
+      "LastUpdatedUnixTime": "1796057233"
     },
     {
       "ID": "3748",
@@ -2241,8 +2063,6 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4e33e2a831b5f98e5edb00ca1dc4c49c/304655ab8b7145526f016b4b368f20c0.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/4e33e2a831b5f98e5edb00ca1dc4c49c/304655ab8b7145526f016b4b368f20c0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d6602948737a77cac7b6430a84e7519b/ba101d305a56cd4167a18b47ab611423.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c032b656ab9c7b1e15bb45fb4338443b/7391775975ffaf69bb529306dec38be4.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/114bcae323f76d0dad1c4f841d282913/e989ed1d37172ab9f2d82782de073f50.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/7d50e2134c9a9847655eec8cafc442f7/82c7bcbd92887f12e53b2c26bb073eec.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/8175a31fb208623b51966b349d085e67/3b098de63e904de786648c760a14964f.jpeg",
@@ -2285,7 +2105,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795998131"
+      "LastUpdatedUnixTime": "1796057253"
     },
     {
       "ID": "3749",
@@ -2305,11 +2125,11 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/74c1a983105f2b079e35b6bd89de4017/69fecce4623ffcf29b7b3d0b20bd2142.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/74c1a983105f2b079e35b6bd89de4017/69fecce4623ffcf29b7b3d0b20bd2142.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/09d62333fc17e5e5e36d70b92f224721/0f675ab6c24a27a27e484061d159d5b3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/10f9190a78876b09261e9bbb4806c245/d69d747c9a7f7116696e07d1f2fd860a.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/b3042ceff627fb7820eb2504a2b3725a/642bd2e77ec259cd9cfe7a3bd082b9a0.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/21889499d72074d3a222bd4786b08428/2909bc2c11099c749267c1e46ea3b161.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1a6f6aafb4543e0317eff802a54368d8/583c7f91c5cf666f6fd464d203d4bc8f.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/1a6f6aafb4543e0317eff802a54368d8/583c7f91c5cf666f6fd464d203d4bc8f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/05175a60c14b070d64862efa92f566b4/4209b8841461de3c16b01a4c938a6fd2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f32e8f9ca5e1d1a773169d26a621a2c7/0c0afd1aa20fcab93990bcc372c9645d.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -2347,7 +2167,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795998131"
+      "LastUpdatedUnixTime": "1796057167"
     },
     {
       "ID": "3750",
@@ -2367,11 +2187,10 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7257653e336503d07f20182e454270fe/c4b283f2d5057bba319eb4153a67b8c1.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/7257653e336503d07f20182e454270fe/c4b283f2d5057bba319eb4153a67b8c1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/904823cac08dc303fdffb73af296f9b1/4705a18c29b4adbcfe8c6875492c2c82.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f93274e631b191596d9fc1966c98bbc1/3e34b1855a0154aa21e8ddb6d6c5a73b.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/725f6243d992103e9d2c71ce1d21c4bf/f8e2a94f519fe563b61aa1a1b5abc138.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/ced184cb05b3c875770d47560ada3760/e1dd8cc8b656fb4da95d98faa18a4ef6.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f1b737297d0eb020337c61d65000df02/16d61baad09a44651621e288d59261e8.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/f1b737297d0eb020337c61d65000df02/16d61baad09a44651621e288d59261e8.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b8b0a60beb50446866df998f000da133/190598735911b6fa08c1190944d5b5da.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -2409,7 +2228,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795998131"
+      "LastUpdatedUnixTime": "1796057103"
     },
     {
       "ID": "3752",
@@ -2429,12 +2248,12 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5f4dff219dcebd65ebce1cfc158c39f9/925fc5e0bb05e9d0730a12038aa7c9ae.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/5f4dff219dcebd65ebce1cfc158c39f9/925fc5e0bb05e9d0730a12038aa7c9ae.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2cdf4a75b7cb66e8033507873264b1c7/d67d7c60623f50821ad4de642c47f6f5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b5cdd20e1f2b05cbb29135791bbf46ea/393f38d75fc3b1df71944a0f7cd8e78c.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/9c40f96e3af668ad310bb29c718dad99/66bd23867f678bf6abd9c0f66388e207.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/0b52ae5e6ffd09eac7b4ffff198e2fb6/61d84f8fa3d0639bf8ba0cc8f346a7a7.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/094e00a2ca9e53ce7b7c7fa8ae6911d2/2bce7f0d84772fab7af7eb903c0ad621.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a15fb3ee48803090167344bea53a438b/3303b4a7e469130ee5f8cc2e9ff39ded.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/a15fb3ee48803090167344bea53a438b/3303b4a7e469130ee5f8cc2e9ff39ded.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8b6e004979fdbf359965738850276fb9/63dfa11cf276777a50f19a3680472195.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/efa6cd15fd7826f88ec347b0dd6d6fca/4307d6e9b9f29720e47582d0e474a1b4.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -2472,7 +2291,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795998131"
+      "LastUpdatedUnixTime": "1796057085"
     },
     {
       "ID": "3753",
@@ -2492,13 +2311,11 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e24eb547dd6b6b32f3b547cc7a21e68b/08d466b26285bca73bc67c79a4b53ee1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/eeee72c3727ac38973a4363b7d4f5080/f15dfafc440a4185ee362e968e947769.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/e024eeba97fe0bbb26ea087c49e68fe2/104ae41cf617644bacd818f877e8f7e2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5b85beff0c14623ee7b7e7fa199974d7/8f291a073578817039b061955e2ab287.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/ae33fa49cce5b70c9bf34974c88081c7/f18afb090dc37cb39d96cb2709aea0dc.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ee103888cc192ed047a29ea9b6407e40/976154ea8910ebcd2c8d7ca1ad204cbe.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/ee103888cc192ed047a29ea9b6407e40/976154ea8910ebcd2c8d7ca1ad204cbe.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a98465af96ad89eb76fb4a2740114860/837c1f24a610d220940b73b033446241.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -2536,7 +2353,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795998131"
+      "LastUpdatedUnixTime": "1796057047"
     },
     {
       "ID": "3762",
@@ -2640,7 +2457,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795982574"
+      "LastUpdatedUnixTime": "1796056599"
     },
     {
       "ID": "3765",
@@ -2763,7 +2580,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795819121"
+      "LastUpdatedUnixTime": "1796067939"
     },
     {
       "ID": "3767",
@@ -2879,7 +2696,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1795997012"
+      "LastUpdatedUnixTime": "1796056269"
     },
     {
       "ID": "3768",
@@ -3130,9 +2947,6 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/641b026d259a6855f64ccde0509a02db/7785a294d41a062e4359c02fe9377d9b.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/641b026d259a6855f64ccde0509a02db/7785a294d41a062e4359c02fe9377d9b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/456a229c5bf8aa8cc5560d59cf216d74/f6dc88564b405b52b329402ef18d13df.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cb8607f2dd14e015ef58d1af7bd8bcc8/7a14122cb95bd5aa6eb4a86a2d9160fe.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d8664013558f601b17e2336464b91b9a/08b86ac6367e0be716e9f05c0dd633fc.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/63a98fcec64103786e960a730e19cfb6/06640273af9643e70cfde684b8e01a0e.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/e662fcad87d9d3d0cbe4226c18054cbf/490cbf4fa8fea19b6b032a57fd3fec18.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/47d82675c712d2d558eec9fa2b59bbee/e2179fd95437ee7f7a09d82a24d20bea.jpeg",
@@ -3174,7 +2988,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795997995"
+      "LastUpdatedUnixTime": "1796057274"
     },
     {
       "ID": "3754",
@@ -3271,7 +3085,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1794167968"
+      "LastUpdatedUnixTime": "1796077271"
     },
     {
       "ID": "3758",
@@ -3417,7 +3231,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795280903"
+      "LastUpdatedUnixTime": "1796046235"
     },
     {
       "ID": "3769",
@@ -3645,6 +3459,62 @@
       "LastUpdatedUnixTime": "1795817539"
     },
     {
+      "ID": "3725",
+      "Internal-ID": "214732434",
+      "Name": "Susie",
+      "LitterGroupId": 9606924,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "0.937",
+      "Size": "Small (0-24)",
+      "Altered": "Unknown",
+      "DOBUnixTime": 1790658000,
+      "Age": 2,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b1c26978ef015110bece1accc12e0a9f/81b05ee0df232e04cdcf8ac86b6e4cce.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/b1c26978ef015110bece1accc12e0a9f/81b05ee0df232e04cdcf8ac86b6e4cce.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7b3ae16c7e3c5917b4040b0c59dae506/21a399c634823726f7250dbe9f5b8464.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Chihuahua/Mix",
+      "Color": "Black/Brown",
+      "Pattern": "Brindle",
+      "AdoptionFeeGroup": null,
+      "Description": "Meet Susie!\n\nSusie is a 7-week-old chihuahua mix and a friendly little cuddlebug at heart. She's playful and curious when there's fun to be had, but her favorite place is tucked into a warm lap for a nap. Sweet, affectionate, and always up for a wagging-tail hello, Susie is a big personality in the tiniest of packages.\n\nIf you're looking for a pint-sized companion to grow alongside, Susie might be your perfect match.",
+      "LastIntakeUnixTime": "1791744780",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "715250",
+          "AttributeName": "NPOG pup",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796057528"
+    },
+    {
       "ID": "3731",
       "Internal-ID": "214732440",
       "Name": "Bengie",
@@ -3745,6 +3615,124 @@
         }
       ],
       "LastUpdatedUnixTime": "1795491588"
+    },
+    {
+      "ID": "3733",
+      "Internal-ID": "214732442",
+      "Name": "Callum",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "24.4",
+      "Size": "Small (0-24)",
+      "Altered": "Unknown",
+      "DOBUnixTime": 1780722000,
+      "Age": 5,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8ee2bf6560208eed93740fd0dc1b5849/73cae09893f58cc444a646c8d7fa540e.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/8ee2bf6560208eed93740fd0dc1b5849/73cae09893f58cc444a646c8d7fa540e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bcfe7c27922a2b2d633ea661059248b0/dc2d6900820120829718a8f385ea7aba.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9b0c5cbe9cbffdd8e6f4e301382e53c3/e15e202ed8039fce8e40c891fe6b6853.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e9b42583bb27f34ced0b11f80d9d734e/596c01f1d44a6336feea1e72ab20b44d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/51d08bf4abc61be2259ecf536da0127e/6b99a83c29d3c84ba1cc5b4276b42cce.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bbfb96cfa7c91fe32bfa870ba759ae49/61e4abe37b3613a43b12e91e11a972e1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c9503c830727262639f2bedfa8dde70d/17152656e258d6f3222d9cb58270e53c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b80c40f743f6f87469de2bd135f4b17d/af3312707591037c59e98c0e9e72109d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b66ec10088333261331e79c35de4e7be/e7fa02797fc3933838b137aa0e470c97.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c069d818eec005c1c79870e2035b2079/ba1412e2e2c6d6cc11cea2cd7c7ba7e7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3c9f0bbcb29f108f8115d1018bd0d4b2/22870f02f9d843350a9faf69835849a2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4c69785eedd631102c537fe008f39aa3/53327ae119f831fce98fe67fc8b8ae00.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a8dae1129cee2f4806a733f1ff2b8bf1/1dbd58f5c4b77424aaabd0b4fd36a783.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/894446259cc3ebc92013291f4bfb8a03/6316e50cbc3cad9aeb4b1d653e7700ec.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/501ba408914c56d998f71ab526ad7f56/e2475ceda1d547b8e1caf6e5a9bd4c22.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e6d17b19cca1c2f89f1a26324cc05956/f1eb31b3a6dfb0b1c6ec63b7e0bdbc56.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5ad96dfb124a99f81f1a6328f313c3c7/db5ba105db6da3e5714bd4152ff4dc23.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a401a849431e49ef5ff458a435166093/d5650786f46716219755c439cda9c96e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9d48607d0b1e8c6a4b26b947a3def571/a408d01d2c3cebbbfb0c61ac8eba4458.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2a4a150e6c752dc599a94f7c79701c10/5105822456a8deedd112d14a3fa3c0b2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ca885fad49a9f82b290d52461f9dddb6/cf771f66566638141cadb20374640e8f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ce94dca7e87c90d245104b49d18fec8e/72f231a640db9c5c35b1887835e664cd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/95bd715a14509e10ddafafef7524d727/b4c103d1fe9cbbb1636571e6bf07b399.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/65befcd1c70aca7c9dd24a3460cae287/3fd38414282582c5ef8d806797ff4f78.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/94df824cd331039ae7203cf6ac63a552/50d7f91da37e66461c3c2ad4b19f893c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/55ef5076e41d1292315d3453b1a2b6e5/1ee5b2e4e953ad374c60afce1b3714c3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/d5b40510502c85216059fcfa6e30607a/989ddcbc63067c4c5e39ed1ba3539988.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/61178320cd38544bcd3864476b053681/5ada00ac48c6b6b79afc6a34775429fc.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f27c89fb2555df5a08edafad056f28cb/d088aa886a32f7c9a9b8cc5a70f1b750.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/11f5faa03f4d79809815dae56ba9c98a/7a9dc157d720c1f701694e9d7c1906d5.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4b254d4c230b236aaef90050eff3bcc4/4bde2846b6d762305885fc20ee7c3960.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/774700b0b1b303b34dc6b3eb14f4f517/cce68905852bda102ad3b250eca539ba.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ac6131090d8c46c371ea6743714e9085/47d8b5f6afb41af7dfa1c7722996971d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bea1a068c3e36c531ae9108c6cf5a219/32049d075ef6404fd8558fce1cce0da7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/056cb8e73f54b7ec73978123921a3fd9/f4d6b6e54c398e5e4aca8d64dffef491.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dea1ccd0b8fbd1eb9c1674e715e96359/f3dffe8ff64eeb9a1117e0edd06be923.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/826ce7438b15a673a7b5bc9220ceeaef/d01a467a27944b873e458a7a5f685a14.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Cattle Dog, Australian (Red Heeler)",
+      "Color": "Red/Mahogany",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "🐾 Meet Callum! 🐾\n\nCallum is all smiles, snuggles, and puppy playfulness! 💙 This happy little guy loves to play with his favorite toys, romp around with other dogs, and soak up all the cuddles he can get. His favorite playmate is his sister, Cherokee, and he especially enjoys having another pup around to share in the fun!\n\nWhen he’s not busy playing, Callum is more than happy to snuggle up with his people and show off his sweet, smiley personality. He’s the perfect mix of playful energy and cuddly puppy love!\n\nCallum is ready to find his forever family to share all his love, puppy kisses, and happy little smiles with! 🐶❤️",
+      "LastIntakeUnixTime": "1791734599",
+      "Attributes": [
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "810933",
+          "AttributeName": "Would prefer a doggo sibling",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796059072"
     },
     {
       "ID": "3759",
