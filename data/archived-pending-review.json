@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T03:39:38Z",
+  "updated": "2026-12-01T11:23:17Z",
   "animals": [
     {
       "ID": "3458",
@@ -2222,6 +2222,24 @@
       "Status": "Pending Adoption",
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-28T03:39:38Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3742",
+      "Name": "Emma",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5cba996d26cfd189ed3aa40bb13f7146/f26eba5095ccbc5a53560d61d985d6cb.jpeg",
+      "Status": "DiTC",
+      "reason": "other",
+      "disappearedDate": "2026-12-01T11:23:17Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3765",
+      "Name": "Sisko",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5b61a7bb97480e929701036913c392ae/460890e92493e77fae003c27f696595f.jpg",
+      "Status": "Available",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-01T11:23:17Z",
       "status": "pending"
     }
   ]
