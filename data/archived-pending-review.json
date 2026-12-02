@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:23:17Z",
+  "updated": "2026-12-02T09:14:49Z",
   "animals": [
     {
       "ID": "3458",
@@ -2240,6 +2240,15 @@
       "Status": "Available",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-01T11:23:17Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3733",
+      "Name": "Callum",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8ee2bf6560208eed93740fd0dc1b5849/73cae09893f58cc444a646c8d7fa540e.jpeg",
+      "Status": "M&G",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-02T09:14:49Z",
       "status": "pending"
     }
   ]
