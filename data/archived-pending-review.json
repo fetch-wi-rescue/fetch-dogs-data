@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:14:49Z",
+  "updated": "2026-12-03T11:51:00Z",
   "animals": [
     {
       "ID": "3458",
@@ -2249,6 +2249,42 @@
       "Status": "M&G",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-02T09:14:49Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3279",
+      "Name": "Demo",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/21be7e6db17fe9c8b813f8d19bb56089/42a671f88134b397733e3ec681888d57.jpeg",
+      "Status": "Pending Adoption",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-03T11:51:00Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3743",
+      "Name": "Athena ",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b0f74db9eea7c0c4d5e5bc26f09b13ec/821ef38b4d352acf6aa4b21e0c5df5a1.jpeg",
+      "Status": "Pending Adoption",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-03T11:51:00Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3754",
+      "Name": "Hunter",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/83a09f69d3cbafc104001f4e611df309/9406b81d30bb838bc66d65856ba8d004.jpeg",
+      "Status": "Pending Adoption",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-03T11:51:00Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3759",
+      "Name": "Dolly Parton",
+      "CoverPhoto": "https://new-s3.shelterluv.com/public/img/profile_photo/default_dog.png",
+      "Status": "M&G",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-03T11:51:00Z",
       "status": "pending"
     }
   ]
