@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:51:00Z",
+  "updated": "2026-12-04T07:27:30Z",
   "animals": [
     {
       "ID": "3458",
@@ -2285,6 +2285,15 @@
       "Status": "M&G",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-03T11:51:00Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3760",
+      "Name": "Stella",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/eb81217240a404a29780a15674dcf34d/a18be6a1808a0514bc5b0526d0208090.jpeg",
+      "Status": "Pending Adoption",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-04T07:27:30Z",
       "status": "pending"
     }
   ]
