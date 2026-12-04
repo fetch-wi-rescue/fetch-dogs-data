@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:27:29Z",
+  "updated": "2026-12-04T16:15:43Z",
   "count": 44,
   "animals": [
     {
@@ -1992,7 +1992,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796172717"
+      "LastUpdatedUnixTime": "1796399309"
     },
     {
       "ID": "3753",
@@ -2161,6 +2161,85 @@
       "LastUpdatedUnixTime": "1796056599"
     },
     {
+      "ID": "3766",
+      "Internal-ID": "215061289",
+      "Name": "Hank",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "130",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1666846800,
+      "Age": 49,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a33b8a384d230084dc43c175bb5c081d/7612fb7fa141c251ec3cdd76c301fabb.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/a33b8a384d230084dc43c175bb5c081d/7612fb7fa141c251ec3cdd76c301fabb.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/442824b665607b850cf0b2b75570f221/a18ac5be4c3ccd672abcf38a2ced5cb2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f4d6ff028bdb9b33e93ac017d5246639/6c75f0c281448917e31d7f0c41d7f4eb.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/62fabc110465f6e32ff80c80994c69fb/6f1fb21be9238941e04c063b864e462f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c7b68ff977f86484238113156380d96d/80d44558b72dd6f972e7dc2fabb24270.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Great Dane",
+      "Color": "Grey",
+      "Pattern": null,
+      "AdoptionFeeGroup": null,
+      "Description": "Meet Hank! This boy is a giant hunk of love who came to Fetch from Alabama at the end of November. He’s been treated and is recovering from kennel cough and giardia, but is doing really well. Hank is significantly underweight at 130 lbs, but has a very good appetite. We expect he’ll have no trouble reaching his healthy weight between 145-150 once he’s finished his medications and his stomach settles down.  \n\nWe don’t have much information about Hank’s life in Alabama, but he’s sure been enjoying his time with us in Wisconsin. Hank loves spending time both indoors and out.  Inside he loves playing with squeaky plush toys, eating three meals and a large snack every day (he needs the weight), and SLEEPING. We have to laugh, because we’ve never had a dog who so thoroughly enjoys sleeping like Hank does.  Couch, recliner, bed… he makes the rounds of his comfiest napping spots throughout the day.  Even better if he has one of his humans to snuggle with!\n\nOutdoors, we’ve mainly had him in our large fenced yard where he loves taking in the amazing Wisco smells and watching for deer in the woods behind us. He would love another dog buddy more his size to play with. Our 35 lb Border Collie wants to play, but has been run over by the four legged freight train one too many times and is a little skittish about playtime now. Poor Hank just doesn’t know his own size, or anything about mass and momentum for that matter. We are working on his recall and leash skills. Hank is incredibly strong, so practice with walks has been limited until we have a better grip on the basics.\n\nHank is a super special dog, but will need an adopter with a solid set of training skills or a willingness to work with a trainer on leash skills and general manners around the house. This incredibly sweet and silly boy bonds hard with his people and loves even harder.  At this point we feel he will do best in a family of adults and older children. He just adores being with his humans.",
+      "LastIntakeUnixTime": "1794956769",
+      "Attributes": [
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296945",
+          "AttributeName": "✅ Good with older kids (12+)",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796396797"
+    },
+    {
       "ID": "3767",
       "Internal-ID": "215089735",
       "Name": "Tilly",
@@ -2174,7 +2253,7 @@
       "Size": "",
       "Altered": "Yes",
       "DOBUnixTime": 1722786296,
-      "Age": 27,
+      "Age": 28,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/46400a8fb7b0d6acd8e6421b652917e2/1521c2806d65ed68e0d3818535c3f7db.jpg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/46400a8fb7b0d6acd8e6421b652917e2/1521c2806d65ed68e0d3818535c3f7db.jpg",
@@ -2710,42 +2789,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1795280903"
-    },
-    {
-      "ID": "3766",
-      "Internal-ID": "215061289",
-      "Name": "Hank",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "130",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1666846800,
-      "Age": 49,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/442824b665607b850cf0b2b75570f221/a18ac5be4c3ccd672abcf38a2ced5cb2.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/442824b665607b850cf0b2b75570f221/a18ac5be4c3ccd672abcf38a2ced5cb2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a33b8a384d230084dc43c175bb5c081d/7612fb7fa141c251ec3cdd76c301fabb.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Great Dane",
-      "Color": "Grey",
-      "Pattern": null,
-      "AdoptionFeeGroup": null,
-      "Description": "Meet Hank! This boy is a giant hunk of love who came to Fetch from Alabama at the end of November. He’s been treated and is recovering from kennel cough and giardia, but is doing really well. Hank is significantly underweight at 130 lbs, but has a very good appetite. We expect he’ll have no trouble reaching his healthy weight between 145-150 once he’s finished his medications and his stomach settles down.  \n\nWe don’t have much information about Hank’s life in Alabama, but he’s sure been enjoying his time with us in Wisconsin. Hank loves spending time both indoors and out.  Inside he loves playing with squeaky plush toys, eating three meals and a large snack every day (he needs the weight), and SLEEPING. We have to laugh, because we’ve never had a dog who so thoroughly enjoys sleeping like Hank does.  Couch, recliner, bed… he makes the rounds of his comfiest napping spots throughout the day.  Even better if he has one of his humans to snuggle with!\n\nOutdoors, we’ve mainly had him in our large fenced yard where he loves taking in the amazing Wisco smells and watching for deer in the woods behind us. He would love another dog buddy more his size to play with. Our 35 lb Border Collie wants to play, but has been run over by the four legged freight train one too many times and is a little skittish about playtime now. Poor Hank just doesn’t know his own size, or anything about mass and momentum for that matter. We are working on his recall and leash skills. Hank is incredibly strong, so practice with walks has been limited until we have a better grip on the basics.\n\nHank is a super special dog, but will need an adopter with a solid set of training skills or a willingness to work with a trainer on leash skills and general manners around the house. This incredibly sweet and silly boy bonds hard with his people and loves even harder.  At this point we feel he will do best in a family of adults and older children where someone is home most of the time. He just adores being with his humans.",
-      "LastIntakeUnixTime": "1794956769",
-      "Attributes": [
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796361294"
     },
     {
       "ID": "3770",
@@ -3377,7 +3420,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796152859"
+      "LastUpdatedUnixTime": "1796399078"
     },
     {
       "ID": "763",
