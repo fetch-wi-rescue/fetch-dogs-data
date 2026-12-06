@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:27:30Z",
+  "updated": "2026-12-06T19:25:52Z",
   "animals": [
     {
       "ID": "3458",
@@ -2294,6 +2294,15 @@
       "Status": "Pending Adoption",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-04T07:27:30Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3735",
+      "Name": "Peanut",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/95b4395f66fcdd74a3bd821f7bb30384/335916fb1caa5c2692d68bab4523c179.jpeg",
+      "Status": "M&G",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-06T19:25:52Z",
       "status": "pending"
     }
   ]
