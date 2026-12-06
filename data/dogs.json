@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:54:07Z",
+  "updated": "2026-12-06T11:14:42Z",
   "count": 44,
   "animals": [
     {
@@ -1250,69 +1250,6 @@
       "LastUpdatedUnixTime": "1796411377"
     },
     {
-      "ID": "3728",
-      "Internal-ID": "214732437",
-      "Name": "Kimi",
-      "LitterGroupId": 9606924,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.6",
-      "Size": "Small (0-24)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1790658000,
-      "Age": 2,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f6f91ce44e5021a06b272ef19ca41807/579971d501265c33cfb2469345844f76.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/f6f91ce44e5021a06b272ef19ca41807/579971d501265c33cfb2469345844f76.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/821ba0e1e4a8c361443cfa597ef802f7/d0d166db8a17cae909e84e1076671a0b.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Chihuahua/Mix",
-      "Color": "Tan",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1791744780",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "715250",
-          "AttributeName": "NPOG pup",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796298491"
-    },
-    {
       "ID": "3731",
       "Internal-ID": "214732440",
       "Name": "Bengie",
@@ -1326,7 +1263,7 @@
       "Size": "Small (0-24)",
       "Altered": "Yes",
       "DOBUnixTime": 1728190800,
-      "Age": 25,
+      "Age": 26,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/aa535cc31666f26a7c0ee2bb58592448/17cd729db0bf4f299bf077042c3afad1.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/aa535cc31666f26a7c0ee2bb58592448/17cd729db0bf4f299bf077042c3afad1.jpeg",
@@ -3068,6 +3005,69 @@
       "LastUpdatedUnixTime": "1796240916"
     },
     {
+      "ID": "3728",
+      "Internal-ID": "214732437",
+      "Name": "Kimi",
+      "LitterGroupId": 9606924,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "3.6",
+      "Size": "Small (0-24)",
+      "Altered": "Unknown",
+      "DOBUnixTime": 1790658000,
+      "Age": 2,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f6f91ce44e5021a06b272ef19ca41807/579971d501265c33cfb2469345844f76.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/f6f91ce44e5021a06b272ef19ca41807/579971d501265c33cfb2469345844f76.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/821ba0e1e4a8c361443cfa597ef802f7/d0d166db8a17cae909e84e1076671a0b.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Chihuahua/Mix",
+      "Color": "Tan",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "",
+      "LastIntakeUnixTime": "1791744780",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "715250",
+          "AttributeName": "NPOG pup",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796531752"
+    },
+    {
       "ID": "3735",
       "Internal-ID": "214803601",
       "Name": "Peanut",
@@ -3579,7 +3579,7 @@
       "Size": "Medium (25-59)",
       "Altered": "Yes",
       "DOBUnixTime": 1751778000,
-      "Age": 16,
+      "Age": 17,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/85a195f83b60ad85c662835735fc3141/93c7a19454cb341160fc8fa6e8e5d544.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/85a195f83b60ad85c662835735fc3141/93c7a19454cb341160fc8fa6e8e5d544.jpeg",
