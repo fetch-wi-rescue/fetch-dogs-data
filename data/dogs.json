@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:41:38Z",
+  "updated": "2026-12-06T02:54:07Z",
   "count": 44,
   "animals": [
     {
@@ -2167,6 +2167,56 @@
       "LastUpdatedUnixTime": "1796419605"
     },
     {
+      "ID": "3764",
+      "Internal-ID": "215061287",
+      "Name": "Ramona",
+      "LitterGroupId": 9597504,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "60",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1685250000,
+      "Age": 42,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/743f15c83b7c9be8881d4adb6b0bef86/4c9b82e2ddde7287b72896b6bcbdc258.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/743f15c83b7c9be8881d4adb6b0bef86/4c9b82e2ddde7287b72896b6bcbdc258.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7abd930f97d9473894edfcb6a955fa22/7943d98910f03f8399414e3cbd28171c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5257cc7aa4f13a9f7f3d0dfe73771e64/267594ef3c88b378fadb4d5c2e06d217.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/90d87bbbf3d632df5654b4ddf0386636/579686e9322f92b4a422258b3b6e9de1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/260c925d9a0fbb6c36d48a72e5192e55/e27f3e6a8a4dcf14d425a99ec511a339.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/37cd3dd88e0b74450f4550f5339b159a/48421a9d148f0521830304e3d5e2d7b8.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/423aed2c3b077dbdc92971ed52a7b2c6/b44564d6358f61511d251f642b708a10.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1e27b114b0726bf0ed5e483c4e896c7e/80ddd25cbc0d4069bb15b9ccc8898d1a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/d04feaecf1315c1e597ee6e0ad9d9c32/84cb9c983e372b2df1fe3bd6f46c116d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/549457585ebfb17f1050c8e4fd092df8/f4d6df5653934973860f966cb0e96ed5.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/84775fedec262679f01e17dda40e6fb5/179a9501fcf41609a54393d30bff3987.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Bulldog, American/Mix",
+      "Color": "Fawn/White",
+      "Pattern": "None",
+      "AdoptionFeeGroup": null,
+      "Description": "After having puppies and completing heartworm treatment, this sweet girl is ready to be pampered in a home of her own. \n\nRamona is an easy-going dog. She currently sleeps in a room by herself at night, preferring the couch or dog bed rather than a kennel. She wakes up around 7am for breakfast and most importantly pets. She is still on activity restrictions after finishing up her heartworm treatment, so her days at home are pretty low key. She lounges in her room and keeps tabs on the neighbors but we can tell she is eager to play with our dog when she's able. She eats dinner around 5:30pm and then is ready to snuggle with you on the couch. She enjoys chews but hasn't really figured out stuffed toys yet. She's low to medium energy - content to lounge around most of the day but eager to go on walks. \n\nRamona comes fully loaded with good behaviors. She is good with other dogs, house trained, walks well on a leash, crate trained (though after spending months on crate rest, she'd rather not use a crate), can free roam, can be left home alone during the work day, gentle when taking treats, and loves to be pet more than anything else. Her southern foster said she is good with cats and kids, but she hasn't met either while in our care. Though she is mostly a gentle lady, she is a bowling ball with legs when she gets the zoomies and will do her best to \"pet\" anyone close by when asking for pets for herself. She also startles at loud noises and would probably do best in a home with older children.",
+      "LastIntakeUnixTime": "1794956769",
+      "Attributes": [
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796521411"
+    },
+    {
       "ID": "3766",
       "Internal-ID": "215061289",
       "Name": "Hank",
@@ -2752,47 +2802,6 @@
       "LastUpdatedUnixTime": "1796409840"
     },
     {
-      "ID": "3764",
-      "Internal-ID": "215061287",
-      "Name": "Ramona",
-      "LitterGroupId": 9597504,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "60",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1685250000,
-      "Age": 42,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5257cc7aa4f13a9f7f3d0dfe73771e64/267594ef3c88b378fadb4d5c2e06d217.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/5257cc7aa4f13a9f7f3d0dfe73771e64/267594ef3c88b378fadb4d5c2e06d217.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7abd930f97d9473894edfcb6a955fa22/7943d98910f03f8399414e3cbd28171c.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Bulldog, American/Mix",
-      "Color": "Fawn/White",
-      "Pattern": "None",
-      "AdoptionFeeGroup": null,
-      "Description": "After having puppies and completing heartworm treatment, this sweet girl is ready to be pampered in a home of her own. \n\nRamona is an easy-going dog. She currently sleeps in a room by herself at night, preferring the couch or dog bed rather than a kennel. She wakes up around 7am for breakfast and most importantly pets. She is still on activity restrictions after finishing up her heartworm treatment, so her days at home are pretty low key. She lounges in her room and keeps tabs on the neighbors but we can tell she is eager to play with our dog when she's able. She eats dinner around 5:30pm and then is ready to snuggle with you on the couch. She enjoys chews but hasn't really figured out stuffed toys yet. She's low to medium energy - content to lounge around most of the day but eager to go on walks. \n\nRamona comes fully loaded with good behaviors. She is good with other dogs, house trained, walks well on a leash, crate trained (though after spending months on crate rest, she'd rather not use a crate), can free roam, can be left home alone during the work day, gentle when taking treats, and loves to be pet more than anything else. Her southern foster said she is good with cats and kids, but she hasn't met either while in our care. Though she is mostly a gentle lady, she is a bowling ball with legs when she gets the zoomies and will do her best to \"pet\" anyone close by when asking for pets for herself. She also startles at loud noises and would probably do best in a home with older children.",
-      "LastIntakeUnixTime": "1794956769",
-      "Attributes": [
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796430876"
-    },
-    {
       "ID": "3770",
       "Internal-ID": "215121706",
       "Name": "Queenie",
@@ -3187,7 +3196,7 @@
       "Sex": "Male",
       "Status": "M&G",
       "InFoster": true,
-      "CurrentWeightPounds": "12.6",
+      "CurrentWeightPounds": "16.6",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1788757200,
@@ -3279,7 +3288,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796409732"
+      "LastUpdatedUnixTime": "1796513820"
     },
     {
       "ID": "3725",
