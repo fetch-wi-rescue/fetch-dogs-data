@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:07:15Z",
+  "updated": "2026-12-07T23:55:08Z",
   "count": 43,
   "animals": [
     {
@@ -1658,7 +1658,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796419073"
+      "LastUpdatedUnixTime": "1796674436"
     },
     {
       "ID": "3749",
@@ -1786,70 +1786,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1796418663"
-    },
-    {
-      "ID": "3753",
-      "Internal-ID": "214847696",
-      "Name": "Lexi",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "6.1",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e024eeba97fe0bbb26ea087c49e68fe2/104ae41cf617644bacd818f877e8f7e2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ae33fa49cce5b70c9bf34974c88081c7/f18afb090dc37cb39d96cb2709aea0dc.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ee103888cc192ed047a29ea9b6407e40/976154ea8910ebcd2c8d7ca1ad204cbe.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a98465af96ad89eb76fb4a2740114860/837c1f24a610d220940b73b033446241.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/57c085ae29b1eb6609c42739a0aa3657/389c06bde7666622889c95b9f26d2a04.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Lexi\n\nIntroducing Lexi, a gorgeous German Shepherd mix puppy with a bright future ahead of her. Lexi is curious, intelligent, and always ready to learn something new. She loves playing with her siblings and exploring the world around her, but she's just as happy snuggled up beside her favorite people. Lexi is searching for a loving home where she can continue growing, learning, and sharing her sweet personality with her forever family.  Lexi will be ready for her forever family on December 18th and dreams of a home where she can build lasting bonds, learn new things, and be loved every day of her life. 🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796419605"
     },
     {
       "ID": "3764",
@@ -2238,7 +2174,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796410986"
+      "LastUpdatedUnixTime": "1796659822"
     },
     {
       "ID": "3758",
@@ -2796,7 +2732,7 @@
       "Sex": "Female",
       "Status": "M&G",
       "InFoster": true,
-      "CurrentWeightPounds": "3.6",
+      "CurrentWeightPounds": "3.4",
       "Size": "Small (0-24)",
       "Altered": "Unknown",
       "DOBUnixTime": 1790658000,
@@ -2847,7 +2783,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796531752"
+      "LastUpdatedUnixTime": "1796677100"
     },
     {
       "ID": "3731",
@@ -2950,6 +2886,70 @@
         }
       ],
       "LastUpdatedUnixTime": "1796583288"
+    },
+    {
+      "ID": "3753",
+      "Internal-ID": "214847696",
+      "Name": "Lexi",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "6.1",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e024eeba97fe0bbb26ea087c49e68fe2/104ae41cf617644bacd818f877e8f7e2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ae33fa49cce5b70c9bf34974c88081c7/f18afb090dc37cb39d96cb2709aea0dc.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ee103888cc192ed047a29ea9b6407e40/976154ea8910ebcd2c8d7ca1ad204cbe.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a98465af96ad89eb76fb4a2740114860/837c1f24a610d220940b73b033446241.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/57c085ae29b1eb6609c42739a0aa3657/389c06bde7666622889c95b9f26d2a04.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Lexi\n\nIntroducing Lexi, a gorgeous German Shepherd mix puppy with a bright future ahead of her. Lexi is curious, intelligent, and always ready to learn something new. She loves playing with her siblings and exploring the world around her, but she's just as happy snuggled up beside her favorite people. Lexi is searching for a loving home where she can continue growing, learning, and sharing her sweet personality with her forever family.  Lexi will be ready for her forever family on December 18th and dreams of a home where she can build lasting bonds, learn new things, and be loved every day of her life. 🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796666785"
     },
     {
       "ID": "3762",
