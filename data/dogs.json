@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T23:55:08Z",
-  "count": 43,
+  "updated": "2026-12-08T09:14:53Z",
+  "count": 44,
   "animals": [
     {
       "ID": "2582",
@@ -1475,7 +1475,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "7.5",
+      "CurrentWeightPounds": "8.8",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1528,7 +1528,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796427200"
+      "LastUpdatedUnixTime": "1796699513"
     },
     {
       "ID": "3747",
@@ -1540,7 +1540,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "6.7",
+      "CurrentWeightPounds": "7.1",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1592,7 +1592,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796427173"
+      "LastUpdatedUnixTime": "1796699583"
     },
     {
       "ID": "3748",
@@ -1604,7 +1604,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "6.7",
+      "CurrentWeightPounds": "7.12",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1658,7 +1658,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796674436"
+      "LastUpdatedUnixTime": "1796699213"
     },
     {
       "ID": "3749",
@@ -1670,7 +1670,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "7.3",
+      "CurrentWeightPounds": "8.9",
       "Size": "Medium (25-59)",
       "Altered": "Unknown",
       "DOBUnixTime": 1792731600,
@@ -1722,7 +1722,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796418625"
+      "LastUpdatedUnixTime": "1796699771"
     },
     {
       "ID": "3750",
@@ -1734,7 +1734,7 @@
       "Sex": "Female",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "6.9",
+      "CurrentWeightPounds": "7.1",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1785,7 +1785,136 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796418663"
+      "LastUpdatedUnixTime": "1796699705"
+    },
+    {
+      "ID": "3755",
+      "Internal-ID": "214877402",
+      "Name": "Callie",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "28",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1691470800,
+      "Age": 40,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/20a5b33eafea6ff3fa3a439e888ceaf0/1be1f2c0c9981073335a1088f94ab251.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/20a5b33eafea6ff3fa3a439e888ceaf0/1be1f2c0c9981073335a1088f94ab251.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/78b751cfd9663b3d0ed7e35f84d90634/7d62856f03a7d91fcce54eb054a6712a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4b94d4491e98ff9b7ba9b675f982b995/2a3b46db1425a8ded5fb38549313bdc3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/baa99c5285549891aa8724870f0283c0/f6aa9bc833a7cde308e7674fe1f3169e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a6c7e013389d479d19803dc95e093689/08ac30b0b6df599c40dfae6fefa1c9f2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f85542156a0c79e4a071ea70f6129af2/35ec551ee710a9a795651a62cc4637d2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c02a3c78b6f20c701089188d6d2a3f7f/89aeef3a1bd639d797997dd5617af2eb.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fbc9c7939235bfb555b2cd13cf50d944/45f63c2af47f10a1e27c6fc7ba018a8c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f36b95094d3bbf2ea33bfa6a8185bc4a/0459ec1f1881b14b39caf55f8ff39623.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8f03d4544b0be27a6985c1622a5ffe39/7516597b51440d26aa0c3470960f9fb1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8c3808ca3c6eb60e07095ac2eb11f361/18d7c72750b6dd8df92722e2f176c2fd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bea205d14d42db2713ff87274bb8800f/1e3097f9727c4d74e40292d283899af1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/15f27e72349a2500fcacfce82ab257c3/6717381f6e86ddf3f2b98b6fc25507df.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Collie, Border/Cattle Dog, Australian (Red Heeler)",
+      "Color": "Black/Red/Mahogany",
+      "Pattern": "None",
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Callie is a 2-year-old Cattle Dog/Red Heeler beauty who is full of personality and spunk, with a medium+ energy level. She loves her people and those she meets on our daily walks, often rolling onto her back for a quick belly rub from a neighbor. Give her a basket of toys, and she will pull them out one by one, offering one of her favorites to you to play a good game of tug-of-war. You will tire out before she does! She likes chasing a ball, especially catching it on the fly. Perhaps agility training is in her future – she can leap 4 steps at a time, despite her petite size at 28 pounds. \n\nHer favorite activities are walks, running/chasing with our resident dog, and riding in the car. When she is ready to rest, she loves to snuggle with you. \n\nAn unusual trait is her ability to see television shows--she will notice and intently watch animals on screen. She reacts with barking to football games and commercials that have high-pitched sounds (bells, whistles, etc.). She is redirected with the command 'no barking' and then receives a high value treat for obeying. \n\nShe apparently has prior experience around young children and did well. There are no children in her current foster home. \n\nCallie's day begins around 6:30 am when we wake up . She goes outside for potty, then has breakfast. She plays with her toys for a bit after that until we leave for a few hours each morning. We allow her to free roam, and she does great. She is not destructive (does not chew shoes, socks, furniture or other such items). We are careful, though, to not leave people food where she could get to it. She goes outside again mid-to-late morning for potty and sniffing. If the weather is nice, she stays outside with the resident dog until she barks to come in. After a snack (frozen plain yogurt/peanut butter mix in a kong, a carrot, or beef jerky snack), she goes for a 30-40 minute walk. We use a harness with a ring on the front at her chest to ease her pulling tendencies, and her training in this area should continue. She is not reactive to dogs on walks. Once home, she might take a quick nap but more often plays with toys or chews on yaks or bully sticks. Suppertime is 4:30-5 pm, then outside again for playtime with her humans (ball chase, etc.). Bedtime is around 9:30-10 pm. After a few minutes of barking in her crate, she settles in for the night.\n\nThe best fit for sweet Callie is an active person/family willing to take her for walks, spend time in active play, and let her be part of your life. She wants to be your companion. Are you ready to be hers? \n\n",
+      "LastIntakeUnixTime": "1796692959",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634880",
+          "AttributeName": "⚠ Unknown with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "810935",
+          "AttributeName": "Has lived with kids",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796693284"
     },
     {
       "ID": "3764",
@@ -2197,7 +2326,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/0aa23cb71b729fa8abb36bca8a63435a/5d63114c85a2a0549e09af1b1d68671a.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/a7b4b8f41b1c4119159671080f31bd08/af5ead6b1e2afb1d74594ac47a5cb170.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/38c9c666a85e150a4c58b295de6c7241/23b8834ae0f6c4b204d79ca8ea969919.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e73ee8413e7a53e95b14a02e941e33ce/6f1e1c0de2944ab9fd7b740f9060d139.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/e73ee8413e7a53e95b14a02e941e33ce/6f1e1c0de2944ab9fd7b740f9060d139.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c7bb975e4c84da31575c3fa1ab78a122/5a95725d227e0f9a3fcebb662b99a359.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a8885b37ab1b8b1f7f71f64a12f7fae4/2b9c7192977ca8e265d1d35876690874.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/468b2b638e71fe507b15807697643f8d/996a9881eb95089b3c5d89035c340c31.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7b6d4eef1cb8d3695a434e0ac391cc20/9206a157d0fa4ab8ae526c021314af44.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/66e85661d366e56e6a165ad142c5ae3b/e15c1fd2591cad3e6433568d5f2b7c7f.jpeg"
       ],
       "Videos": [],
       "Breed": "Shih Tzu/Mixed Breed (Small)",
@@ -2243,7 +2377,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796409840"
+      "LastUpdatedUnixTime": "1796701087"
     },
     {
       "ID": "3770",
@@ -2293,11 +2427,6 @@
         {
           "Internal-ID": "294302",
           "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294331",
-          "AttributeName": "Special Dietary needs",
           "Publish": "Yes"
         },
         {
@@ -2361,7 +2490,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1796579321"
+      "LastUpdatedUnixTime": "1796706926"
     },
     {
       "ID": "3771",
@@ -2481,6 +2610,37 @@
       "LastUpdatedUnixTime": "1796171938"
     },
     {
+      "ID": "3724",
+      "Internal-ID": "214732433",
+      "Name": "Lou",
+      "LitterGroupId": 9606924,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Foster to Adopt",
+      "InFoster": true,
+      "CurrentWeightPounds": "13.8",
+      "Size": "Small (0-24)",
+      "Altered": "Unknown",
+      "DOBUnixTime": 1727723039,
+      "Age": 26,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/547a5966ef4d24aa0c6b991c71aed265/653d06b47d46ab1ee7e1b9593aae2f87.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/547a5966ef4d24aa0c6b991c71aed265/653d06b47d46ab1ee7e1b9593aae2f87.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/6d556018c978a1c19b20146fcb440555/bb9f47c00167a05e1ed7fda33ea1c14c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/aea5af5a02d19f082d74166c6ef3a71d/abee495941c0b432446079473480cd02.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Chihuahua/Mix",
+      "Color": "Tan",
+      "Pattern": null,
+      "AdoptionFeeGroup": null,
+      "Description": "Lou is the proud mama of this litter of chihuahua mix puppies, and she's every bit as sweet as her babies. A true social butterfly, she loves meeting new people and never turns down a chance to make a friend. She's housetrained, easygoing, and an all-around great dog who's done a wonderful job raising her pups — now it's her turn to find a family of her own.\n\nIf you're looking for a friendly, affectionate companion who's ready to settle in and be loved, Lou is the whole package.",
+      "LastIntakeUnixTime": "1791744780",
+      "Attributes": [],
+      "LastUpdatedUnixTime": "1796694974"
+    },
+    {
       "ID": "3751",
       "Internal-ID": "214847694",
       "Name": "Nemo",
@@ -2490,7 +2650,7 @@
       "Sex": "Female",
       "Status": "Foster to Adopt",
       "InFoster": true,
-      "CurrentWeightPounds": "6.2",
+      "CurrentWeightPounds": "7.3",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -2539,7 +2699,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796587114"
+      "LastUpdatedUnixTime": "1796699449"
     },
     {
       "ID": "3579",
@@ -2690,37 +2850,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1796585948"
-    },
-    {
-      "ID": "3724",
-      "Internal-ID": "214732433",
-      "Name": "Lou",
-      "LitterGroupId": 9606924,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "M&G",
-      "InFoster": true,
-      "CurrentWeightPounds": "13.8",
-      "Size": "Small (0-24)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1727723039,
-      "Age": 26,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/547a5966ef4d24aa0c6b991c71aed265/653d06b47d46ab1ee7e1b9593aae2f87.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/547a5966ef4d24aa0c6b991c71aed265/653d06b47d46ab1ee7e1b9593aae2f87.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6d556018c978a1c19b20146fcb440555/bb9f47c00167a05e1ed7fda33ea1c14c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/aea5af5a02d19f082d74166c6ef3a71d/abee495941c0b432446079473480cd02.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Chihuahua/Mix",
-      "Color": "Tan",
-      "Pattern": null,
-      "AdoptionFeeGroup": null,
-      "Description": "Lou is the proud mama of this litter of chihuahua mix puppies, and she's every bit as sweet as her babies. A true social butterfly, she loves meeting new people and never turns down a chance to make a friend. She's housetrained, easygoing, and an all-around great dog who's done a wonderful job raising her pups — now it's her turn to find a family of her own.\n\nIf you're looking for a friendly, affectionate companion who's ready to settle in and be loved, Lou is the whole package.",
-      "LastIntakeUnixTime": "1791744780",
-      "Attributes": [],
-      "LastUpdatedUnixTime": "1796579753"
     },
     {
       "ID": "3728",
@@ -2897,7 +3026,7 @@
       "Sex": "Female",
       "Status": "M&G",
       "InFoster": true,
-      "CurrentWeightPounds": "6.1",
+      "CurrentWeightPounds": "7.8",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -2949,7 +3078,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796666785"
+      "LastUpdatedUnixTime": "1796699291"
     },
     {
       "ID": "3762",
@@ -3246,7 +3375,7 @@
       "Sex": "Male",
       "Status": "Pending Adoption",
       "InFoster": true,
-      "CurrentWeightPounds": "7.1",
+      "CurrentWeightPounds": "8.4",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -3295,7 +3424,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796407385"
+      "LastUpdatedUnixTime": "1796699920"
     },
     {
       "ID": "3752",
@@ -3307,7 +3436,7 @@
       "Sex": "Female",
       "Status": "Pending Adoption",
       "InFoster": true,
-      "CurrentWeightPounds": "6.1",
+      "CurrentWeightPounds": "7.2",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -3358,7 +3487,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796407388"
+      "LastUpdatedUnixTime": "1796699850"
     },
     {
       "ID": "763",
@@ -3667,7 +3796,7 @@
       "Size": "",
       "Altered": "Yes",
       "DOBUnixTime": 1649394000,
-      "Age": 55,
+      "Age": 56,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4a19e612324c1afb2598ef0a5ef69f4e/9c893df176747d3542d65ee8f51454ad.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/4a19e612324c1afb2598ef0a5ef69f4e/9c893df176747d3542d65ee8f51454ad.jpeg",
