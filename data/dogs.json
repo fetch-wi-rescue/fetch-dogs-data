@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T09:14:53Z",
-  "count": 44,
+  "updated": "2026-12-08T21:29:10Z",
+  "count": 43,
   "animals": [
     {
       "ID": "2582",
@@ -1802,21 +1802,24 @@
       "Altered": "Yes",
       "DOBUnixTime": 1691470800,
       "Age": 40,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/20a5b33eafea6ff3fa3a439e888ceaf0/1be1f2c0c9981073335a1088f94ab251.jpeg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0c72ba82d96dbc4b8d962a6445a87634/bafa90cd778e3f8494ab93f1a4154757.png",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/20a5b33eafea6ff3fa3a439e888ceaf0/1be1f2c0c9981073335a1088f94ab251.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0c72ba82d96dbc4b8d962a6445a87634/bafa90cd778e3f8494ab93f1a4154757.png",
         "https://new-s3.shelterluv.com/profile-pictures/78b751cfd9663b3d0ed7e35f84d90634/7d62856f03a7d91fcce54eb054a6712a.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/4b94d4491e98ff9b7ba9b675f982b995/2a3b46db1425a8ded5fb38549313bdc3.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/baa99c5285549891aa8724870f0283c0/f6aa9bc833a7cde308e7674fe1f3169e.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/a6c7e013389d479d19803dc95e093689/08ac30b0b6df599c40dfae6fefa1c9f2.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/f85542156a0c79e4a071ea70f6129af2/35ec551ee710a9a795651a62cc4637d2.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/c02a3c78b6f20c701089188d6d2a3f7f/89aeef3a1bd639d797997dd5617af2eb.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/20a5b33eafea6ff3fa3a439e888ceaf0/1be1f2c0c9981073335a1088f94ab251.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/fbc9c7939235bfb555b2cd13cf50d944/45f63c2af47f10a1e27c6fc7ba018a8c.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/f36b95094d3bbf2ea33bfa6a8185bc4a/0459ec1f1881b14b39caf55f8ff39623.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/8f03d4544b0be27a6985c1622a5ffe39/7516597b51440d26aa0c3470960f9fb1.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/8c3808ca3c6eb60e07095ac2eb11f361/18d7c72750b6dd8df92722e2f176c2fd.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/bea205d14d42db2713ff87274bb8800f/1e3097f9727c4d74e40292d283899af1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/15f27e72349a2500fcacfce82ab257c3/6717381f6e86ddf3f2b98b6fc25507df.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/15f27e72349a2500fcacfce82ab257c3/6717381f6e86ddf3f2b98b6fc25507df.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5134f462a3a8b01fe62ec1e971d4d575/1fc9686cb4d0b20be86c0c1c87d361d8.png",
+        "https://new-s3.shelterluv.com/profile-pictures/74be5b689d2e73bf1af9cbf636c3eadd/de67c287418edc3ac9dc65067f65e9e8.png"
       ],
       "Videos": [],
       "Breed": "Collie, Border/Cattle Dog, Australian (Red Heeler)",
@@ -1914,7 +1917,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1796693284"
+      "LastUpdatedUnixTime": "1796759367"
     },
     {
       "ID": "3764",
@@ -2852,69 +2855,6 @@
       "LastUpdatedUnixTime": "1796585948"
     },
     {
-      "ID": "3728",
-      "Internal-ID": "214732437",
-      "Name": "Kimi",
-      "LitterGroupId": 9606924,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "M&G",
-      "InFoster": true,
-      "CurrentWeightPounds": "3.4",
-      "Size": "Small (0-24)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1790658000,
-      "Age": 2,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f6f91ce44e5021a06b272ef19ca41807/579971d501265c33cfb2469345844f76.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/f6f91ce44e5021a06b272ef19ca41807/579971d501265c33cfb2469345844f76.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/821ba0e1e4a8c361443cfa597ef802f7/d0d166db8a17cae909e84e1076671a0b.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Chihuahua/Mix",
-      "Color": "Tan",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1791744780",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "715250",
-          "AttributeName": "NPOG pup",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796677100"
-    },
-    {
       "ID": "3731",
       "Internal-ID": "214732440",
       "Name": "Bengie",
@@ -3095,9 +3035,9 @@
       "Altered": "No",
       "DOBUnixTime": 1788757200,
       "Age": 3,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2b25917dc34bf4b21fdd965e3753e057/533122b8566bf929e2683b7a91289e16.jpeg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c8b62216d130e52a7e8adebd95517d4b/684c71d38440731d2386b4ef0c23f56d.jpeg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/2b25917dc34bf4b21fdd965e3753e057/533122b8566bf929e2683b7a91289e16.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c8b62216d130e52a7e8adebd95517d4b/684c71d38440731d2386b4ef0c23f56d.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/2c16aabc83e11d5b5d157f060e8b5734/068370fd560f2aa2e549f907eceb711f.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/c72313f53bfd7a1fb24918136a1ce26e/7097278928714adedb3e9b99abbbdd43.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/75042833d80f986509c9f684d7196f30/7093218331fd58d552f40249599b2779.jpeg",
@@ -3129,11 +3069,17 @@
         "https://new-s3.shelterluv.com/profile-pictures/c65a3bcf104955f50195a7704ce2019f/e0b26f07b6ba016a5ff95fcf7a6eb11d.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/58f7931f8c24012fc19d518aedf2f4ea/1af5a2dd73cd3b29d7f2d5ae17d41084.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/76426e375e20b995ab170c720d7cd7d2/eeef4c12210867533a818b7d03ae93d7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2b25917dc34bf4b21fdd965e3753e057/533122b8566bf929e2683b7a91289e16.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/0f6ad0adb5228ddad36de773a567b7ef/640e36ab033836c041cb9f508f789820.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/9cce59e97bd3bf4be3c92e3019a5fcc4/ac1e9c1dca273eace8056ba18d404ef4.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/2a7b55407574d7788d82c5795660ed28/9da278b57668972ae01a71bf43816cd5.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/b47b8eebeb9a03539665b36039126e48/cbf238ae02e7ddde4c6a85d285f3671d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/94abd543f3ffac6ac3c08adffdc3f5ca/b8b185e4d60fd2f8605cf98dff83a9c7.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/94abd543f3ffac6ac3c08adffdc3f5ca/b8b185e4d60fd2f8605cf98dff83a9c7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c6448191df8d22c495c0396658910c17/591ffa34c6df47f881f4f49a8ee603a3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/88c404c69e76894c245a73f0b3d3c56b/9dd658dbb2ccd4e39759a86ddd67e8cd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/cca40c8f53a6f4aa54209a31e769542c/55ac3654baa5ee3eacc0b87861121212.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7ff6cb47116f839b3a99467ec22fbb9e/9aae6cea84a751f2d1a384d0a584eafe.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/93b3f9d4d788fd6fad83dc6c54508f83/22b3be163e4bfc6b428900cc0c7f0d09.jpeg"
       ],
       "Videos": [],
       "Breed": "Terrier, American Pit Bull/Shepherd, German",
@@ -3147,7 +3093,7 @@
         "Tax": 0,
         "IsVariable": false
       },
-      "Description": "- Dodger is the sweetest little baby angel. He is still discovering the world and learning his body.\n- He loves humans, and snuggling. His favorite snuggle spot is right in his human’s neck. Especially if there is a pillow for him to also lay on.\n- We are working on potty training, and already at just two months he is catching on to letting me know when he has to potty by pacing at the door and giving a little whine - no accidents in about a week now.\n- He is a shadow for humans. He loves all interactions with all humans.\n- Dodger plays hard, and crashes even harder.\n- He is your typical, adorable, snuggly puppy.\n- Dodger loves the outdoors. He does not necessarily like being cold, but he loves the fallen leaves.\n- Good with cats. Curious about them, but takes their lead on if they should interact.\n- Good with babies and toddlers.\n- Good in car. He enjoys doing everything with his humans, so he learned to be a Passenger Prince very quickly.\n- GREAT with other dogs, and just wants to play. He will follow redirects from dogs who no longer want to play. He can start shy with dogs who have deep barks.\n- Started Day Care and has only received positive feedback. He’s made lots of puppy friends and the staff love him!\n",
+      "Description": "- Dodger benefits from slow introductions. He’s skeptical of new people, but after a little while and treats he warms up.\n- Dodger is the sweetest little baby angel. He is still discovering the world and learning his body.\n- He loves humans, and snuggling. His favorite snuggle spot is right in his human’s neck. Especially if there is a pillow for him to also lay on.\n- We are working on potty training, and already at just two months he is catching on to letting me know when he has to potty by pacing at the door and giving a little whine.\n- He is a shadow for humans.\n- Dodger plays hard, and crashes even harder.\n- He is your typical, adorable, snuggly puppy.\n- Dodger loves the outdoors. He does not necessarily like being cold, but he loves the fallen leaves.\n- Good with cats. Curious about them, but takes their lead on if they should interact.\n- Good with babies and toddlers.\n- Good in car. He enjoys doing everything with his humans, so he learned to be a Passenger Prince very quickly.\n- GREAT with other dogs, and just wants to play. He will follow redirects from dogs who no longer want to play. He can start shy with dogs who have deep barks.\n- Started Day Care and has only received positive feedback. He’s made lots of puppy friends and the staff love him!",
       "LastIntakeUnixTime": "1794013200",
       "Attributes": [
         {
@@ -3181,7 +3127,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796608139"
+      "LastUpdatedUnixTime": "1796748534"
     },
     {
       "ID": "3767",
@@ -3363,7 +3309,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796410566"
+      "LastUpdatedUnixTime": "1796745620"
     },
     {
       "ID": "3745",

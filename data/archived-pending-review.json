@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:25:52Z",
+  "updated": "2026-12-08T21:29:10Z",
   "animals": [
     {
       "ID": "3458",
@@ -2294,6 +2294,15 @@
       "Status": "M&G",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-06T19:25:52Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3728",
+      "Name": "Kimi",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f6f91ce44e5021a06b272ef19ca41807/579971d501265c33cfb2469345844f76.jpeg",
+      "Status": "M&G",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-08T21:29:10Z",
       "status": "pending"
     }
   ]
