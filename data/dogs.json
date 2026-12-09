@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:29:10Z",
+  "updated": "2026-12-09T06:00:48Z",
   "count": 43,
   "animals": [
     {
@@ -1258,7 +1258,9 @@
         "https://new-s3.shelterluv.com/profile-pictures/7855af897c9de3161459d5a067f7f664/629149dac8838dd79321886dcba94c1f.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/365d5606d78c1f4c399b0fbaabdb46bb/32efac6a0ce5ce3e1bbf01b694378439.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/8db6f0922113c6da75ff8974be29c2be/4b79fc9a9bd7d67c2d0eb44b901f4ffc.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/615f2a07667dfe4aab071dc34e6c25b9/8e0e0e01bc4f086da0b021a38af0d0f4.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/615f2a07667dfe4aab071dc34e6c25b9/8e0e0e01bc4f086da0b021a38af0d0f4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c3dbb2e1a2d18f9ad3f7f581c871a158/14d2409b82ba37fcb2d3634966093096.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a5b4bcc8a9183299d9e472c3730faf3e/7ee9dd3b45f5bbf06e0b61e60b568b64.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -1331,7 +1333,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1796416721"
+      "LastUpdatedUnixTime": "1796780970"
     },
     {
       "ID": "3744",
@@ -1528,7 +1530,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796699513"
+      "LastUpdatedUnixTime": "1796779426"
     },
     {
       "ID": "3747",
@@ -1592,7 +1594,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796699583"
+      "LastUpdatedUnixTime": "1796779391"
     },
     {
       "ID": "3748",
@@ -1658,7 +1660,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796699213"
+      "LastUpdatedUnixTime": "1796779555"
     },
     {
       "ID": "3749",
@@ -1722,7 +1724,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796699771"
+      "LastUpdatedUnixTime": "1796779323"
     },
     {
       "ID": "3750",
@@ -1785,7 +1787,72 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796699705"
+      "LastUpdatedUnixTime": "1796779359"
+    },
+    {
+      "ID": "3751",
+      "Internal-ID": "214847694",
+      "Name": "Nemo",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "7.3",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0d3aeb93e7089de24beb8dc4378bf73c/4127d85b8ee5392f55f1483909dd5007.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/0d3aeb93e7089de24beb8dc4378bf73c/4127d85b8ee5392f55f1483909dd5007.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/63a98fcec64103786e960a730e19cfb6/06640273af9643e70cfde684b8e01a0e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e662fcad87d9d3d0cbe4226c18054cbf/490cbf4fa8fea19b6b032a57fd3fec18.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/47d82675c712d2d558eec9fa2b59bbee/e2179fd95437ee7f7a09d82a24d20bea.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/512e8508ab92aa99257415f799531b11/69ad3c3ca70d6e7ab4513c707fd5394b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/641b026d259a6855f64ccde0509a02db/7785a294d41a062e4359c02fe9377d9b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/55240ef86233c853f971717c2e8e2f39/ca3b8ebf7ffb84ee5ccba8de70f09820.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/779af611c422645b52496ca9787d760d/8a09fac7151034ea2692a49c50995393.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1712d4c57f2d267d2a6350693d11ceb1/58b97833cd3b23761921da6147677b6d.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Nemo\n\nMeet Nemo, a happy-go-lucky German Shepherd mix puppy looking for her forever home. Nemo is playful, affectionate, and loves being part of the action. Whether she's chasing a toy, wrestling with his siblings, or snuggling up after a busy day, Nemo does everything with enthusiasm. She's ready to join a family that will help her continue building confidence while showering him with love. Nemo will be adoption-ready on December 18th and hopes to find a family eager to help her learn, grow, and become a treasured member of the household.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796780809"
     },
     {
       "ID": "3755",
@@ -2644,67 +2711,6 @@
       "LastUpdatedUnixTime": "1796694974"
     },
     {
-      "ID": "3751",
-      "Internal-ID": "214847694",
-      "Name": "Nemo",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Foster to Adopt",
-      "InFoster": true,
-      "CurrentWeightPounds": "7.3",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/641b026d259a6855f64ccde0509a02db/7785a294d41a062e4359c02fe9377d9b.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/641b026d259a6855f64ccde0509a02db/7785a294d41a062e4359c02fe9377d9b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/63a98fcec64103786e960a730e19cfb6/06640273af9643e70cfde684b8e01a0e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e662fcad87d9d3d0cbe4226c18054cbf/490cbf4fa8fea19b6b032a57fd3fec18.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/47d82675c712d2d558eec9fa2b59bbee/e2179fd95437ee7f7a09d82a24d20bea.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/512e8508ab92aa99257415f799531b11/69ad3c3ca70d6e7ab4513c707fd5394b.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Nemo\n\nMeet Nemo, a happy-go-lucky German Shepherd mix puppy looking for her forever home. Nemo is playful, affectionate, and loves being part of the action. Whether she's chasing a toy, wrestling with his siblings, or snuggling up after a busy day, Nemo does everything with enthusiasm. She's ready to join a family that will help her continue building confidence while showering him with love. Nemo will be adoption-ready on December 18th and hopes to find a family eager to help her learn, grow, and become a treasured member of the household.  🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796699449"
-    },
-    {
       "ID": "3579",
       "Internal-ID": "213704415",
       "Name": "Stacy",
@@ -3018,7 +3024,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796699291"
+      "LastUpdatedUnixTime": "1796779509"
     },
     {
       "ID": "3762",
@@ -3370,7 +3376,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796699920"
+      "LastUpdatedUnixTime": "1796779233"
     },
     {
       "ID": "3752",
@@ -3433,7 +3439,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796699850"
+      "LastUpdatedUnixTime": "1796779287"
     },
     {
       "ID": "763",
@@ -3449,7 +3455,7 @@
       "Size": "Large (60-99)",
       "Altered": "Yes",
       "DOBUnixTime": 1688878800,
-      "Age": 40,
+      "Age": 41,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a62fba629b7eadc8e956b4c8461b4694/5c23eadc5e8b76c70954d36e86fba2ae.png",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/a62fba629b7eadc8e956b4c8461b4694/5c23eadc5e8b76c70954d36e86fba2ae.png",
@@ -3676,7 +3682,7 @@
       "Size": "",
       "Altered": "Yes",
       "DOBUnixTime": 1454997600,
-      "Age": 129,
+      "Age": 130,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/73582934705e7865c7133125c4f3f1d7/1e260fef2eef0b2cfb5dda64a3ba1b1a.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/73582934705e7865c7133125c4f3f1d7/1e260fef2eef0b2cfb5dda64a3ba1b1a.jpeg",
