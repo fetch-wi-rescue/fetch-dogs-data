@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:00:48Z",
+  "updated": "2026-12-09T21:28:11Z",
   "count": 43,
   "animals": [
     {
@@ -1052,7 +1052,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "0.9105",
+      "CurrentWeightPounds": "4.26",
       "Size": "Small (0-24)",
       "Altered": "Unknown",
       "DOBUnixTime": 1790658000,
@@ -1097,7 +1097,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796411377"
+      "LastUpdatedUnixTime": "1796844065"
     },
     {
       "ID": "3737",
@@ -1274,7 +1274,7 @@
         "Tax": 0,
         "IsVariable": false
       },
-      "Description": "Cecil is a beautiful German Shepherd mix who came from Texas with her 9 sweet babies. She was a stray and is now learning the ways of motherhood and domestic life.  She is very sweet and protective over her babies. She would do well with someone who  is loving and understanding of her past. She would love to be an only dog. Because she was a stray and has been focused on being a good mom we are not sure how she is around kids or cats. She does well on walks and loves the crazy WI squirrels. She likes her crate but the door has been open to care for her baby’s.  She is house-trained.  She is loving and loyal and wants to find someone to love and care for her. ",
+      "Description": "Cecil is a beautiful 4-year-old German Shepherd mix who came to Wisconsin from Texas with her nine sweet puppies. As a former stray, she's still learning about the comforts of home life, but her loving and loyal personality shines through every day.\n\nA devoted mama, Cecil is protective of her puppies and bonds closely with her people. She would thrive as the only dog in the home, where she can enjoy all the love and attention she deserves. Cecil is house-trained, does well in her crate, and enjoys walks, especially when there are squirrels to watch!\n\nBecause she has been focused on raising her puppies, we aren't sure how she does with cats or children. What we do know is that Cecil is a sweet, faithful companion looking for a patient, understanding family to give her the love and security she's been waiting for. 🐾💕",
       "LastIntakeUnixTime": "1792901468",
       "Attributes": [
         {
@@ -2963,70 +2963,6 @@
       "LastUpdatedUnixTime": "1796583288"
     },
     {
-      "ID": "3753",
-      "Internal-ID": "214847696",
-      "Name": "Lexi",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "M&G",
-      "InFoster": true,
-      "CurrentWeightPounds": "7.8",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e024eeba97fe0bbb26ea087c49e68fe2/104ae41cf617644bacd818f877e8f7e2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ae33fa49cce5b70c9bf34974c88081c7/f18afb090dc37cb39d96cb2709aea0dc.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ee103888cc192ed047a29ea9b6407e40/976154ea8910ebcd2c8d7ca1ad204cbe.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a98465af96ad89eb76fb4a2740114860/837c1f24a610d220940b73b033446241.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/57c085ae29b1eb6609c42739a0aa3657/389c06bde7666622889c95b9f26d2a04.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Lexi\n\nIntroducing Lexi, a gorgeous German Shepherd mix puppy with a bright future ahead of her. Lexi is curious, intelligent, and always ready to learn something new. She loves playing with her siblings and exploring the world around her, but she's just as happy snuggled up beside her favorite people. Lexi is searching for a loving home where she can continue growing, learning, and sharing her sweet personality with her forever family.  Lexi will be ready for her forever family on December 18th and dreams of a home where she can build lasting bonds, learn new things, and be loved every day of her life. 🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796779509"
-    },
-    {
       "ID": "3762",
       "Internal-ID": "214990617",
       "Name": "Dodger",
@@ -3440,6 +3376,70 @@
         }
       ],
       "LastUpdatedUnixTime": "1796779287"
+    },
+    {
+      "ID": "3753",
+      "Internal-ID": "214847696",
+      "Name": "Lexi",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Pending Adoption",
+      "InFoster": true,
+      "CurrentWeightPounds": "7.8",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 1,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e024eeba97fe0bbb26ea087c49e68fe2/104ae41cf617644bacd818f877e8f7e2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ae33fa49cce5b70c9bf34974c88081c7/f18afb090dc37cb39d96cb2709aea0dc.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ee103888cc192ed047a29ea9b6407e40/976154ea8910ebcd2c8d7ca1ad204cbe.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a98465af96ad89eb76fb4a2740114860/837c1f24a610d220940b73b033446241.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/57c085ae29b1eb6609c42739a0aa3657/389c06bde7666622889c95b9f26d2a04.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Lexi\n\nIntroducing Lexi, a gorgeous German Shepherd mix puppy with a bright future ahead of her. Lexi is curious, intelligent, and always ready to learn something new. She loves playing with her siblings and exploring the world around her, but she's just as happy snuggled up beside her favorite people. Lexi is searching for a loving home where she can continue growing, learning, and sharing her sweet personality with her forever family.  Lexi will be ready for her forever family on December 18th and dreams of a home where she can build lasting bonds, learn new things, and be loved every day of her life. 🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1796847193"
     },
     {
       "ID": "763",
