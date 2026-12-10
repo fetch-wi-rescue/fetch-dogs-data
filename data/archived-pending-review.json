@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:29:10Z",
+  "updated": "2026-12-10T09:52:28Z",
   "animals": [
     {
       "ID": "3458",
@@ -2303,6 +2303,15 @@
       "Status": "M&G",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-08T21:29:10Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3725",
+      "Name": "Susie",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b1c26978ef015110bece1accc12e0a9f/81b05ee0df232e04cdcf8ac86b6e4cce.jpeg",
+      "Status": "Pending Adoption",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-10T09:52:28Z",
       "status": "pending"
     }
   ]
