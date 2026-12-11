@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:52:28Z",
+  "updated": "2026-12-11T02:58:20Z",
   "animals": [
     {
       "ID": "3458",
@@ -2312,6 +2312,33 @@
       "Status": "Pending Adoption",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-10T09:52:28Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3724",
+      "Name": "Lou",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/547a5966ef4d24aa0c6b991c71aed265/653d06b47d46ab1ee7e1b9593aae2f87.jpeg",
+      "Status": "Foster to Adopt",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-11T02:58:20Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3726",
+      "Name": "Lando",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/932f98eba1eabe3b46b0eddf76293de5/78f6558c9e1f22e1198c5d9833f07bbc.jpeg",
+      "Status": "Available",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-11T02:58:20Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3731",
+      "Name": "Bengie",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/aa535cc31666f26a7c0ee2bb58592448/17cd729db0bf4f299bf077042c3afad1.jpeg",
+      "Status": "M&G",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-11T02:58:20Z",
       "status": "pending"
     }
   ]
