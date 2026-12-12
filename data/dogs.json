@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:05:18Z",
+  "updated": "2026-12-12T10:12:05Z",
   "count": 45,
   "animals": [
     {
@@ -257,7 +257,7 @@
       "Size": "",
       "Altered": "Yes",
       "DOBUnixTime": 1647064800,
-      "Age": 56,
+      "Age": 57,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c3abeaaee006137a5dc370fb840d3dbe/6050bb92d9c0dfa317e38b0c8962a1d1.png",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/c3abeaaee006137a5dc370fb840d3dbe/6050bb92d9c0dfa317e38b0c8962a1d1.png",
@@ -964,7 +964,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "66",
+      "CurrentWeightPounds": "72",
       "Size": "Large (60-99)",
       "Altered": "Unknown",
       "DOBUnixTime": 1660145419,
@@ -1040,7 +1040,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1795876861"
+      "LastUpdatedUnixTime": "1797020485"
     },
     {
       "ID": "3737",
@@ -1456,6 +1456,26 @@
       "LastIntakeUnixTime": "1792901678",
       "Attributes": [
         {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "296942",
           "AttributeName": "Typical puppy",
           "Publish": "Yes"
@@ -1476,14 +1496,9 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
         },
         {
           "Internal-ID": "702285",
@@ -1491,7 +1506,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015819"
+      "LastUpdatedUnixTime": "1797024010"
     },
     {
       "ID": "3747",
@@ -1535,6 +1550,16 @@
       "LastIntakeUnixTime": "1792901678",
       "Attributes": [
         {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "296942",
           "AttributeName": "Typical puppy",
           "Publish": "Yes"
@@ -1555,22 +1580,12 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
           "Internal-ID": "702285",
           "AttributeName": "FP:  Kelsa",
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015552"
+      "LastUpdatedUnixTime": "1797019026"
     },
     {
       "ID": "3748",
@@ -1616,6 +1631,26 @@
       "LastIntakeUnixTime": "1792901678",
       "Attributes": [
         {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "296942",
           "AttributeName": "Typical puppy",
           "Publish": "Yes"
@@ -1636,14 +1671,9 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
         },
         {
           "Internal-ID": "702285",
@@ -1651,7 +1681,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015915"
+      "LastUpdatedUnixTime": "1797018899"
     },
     {
       "ID": "3749",
@@ -1679,7 +1709,7 @@
         "https://new-s3.shelterluv.com/profile-pictures/f32e8f9ca5e1d1a773169d26a621a2c7/0c0afd1aa20fcab93990bcc372c9645d.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/2183eacb646850c2e79619a0051d19a2/edf8db04065a90294b9e97e369c2ff74.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/49cc565fa0d24cba34e31b16dc7dfbac/54aab06e6d018cfb4a33b75f7d541342.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6f3e9ff3fd612425e8cfb36c13b12d89/afdd93b1ddb7ef57fe2e03fb59d3d905.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/60e499f833743abbfe1e7a182dbb5c05/7757d6656ad2dec76ac5bca71bf5e9e7.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/e0a869a293de2f3664089d3c13756041/d310d9ebc0bb58bf5981d6d9299c906d.jpeg"
       ],
       "Videos": [],
@@ -1733,7 +1763,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015552"
+      "LastUpdatedUnixTime": "1797016897"
     },
     {
       "ID": "3750",
@@ -1753,7 +1783,6 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/725f6243d992103e9d2c71ce1d21c4bf/f8e2a94f519fe563b61aa1a1b5abc138.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/ced184cb05b3c875770d47560ada3760/e1dd8cc8b656fb4da95d98faa18a4ef6.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/7257653e336503d07f20182e454270fe/c4b283f2d5057bba319eb4153a67b8c1.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/f1b737297d0eb020337c61d65000df02/16d61baad09a44651621e288d59261e8.jpeg",
@@ -1778,6 +1807,26 @@
       "LastIntakeUnixTime": "1792901678",
       "Attributes": [
         {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "296942",
           "AttributeName": "Typical puppy",
           "Publish": "Yes"
@@ -1798,14 +1847,9 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
         },
         {
           "Internal-ID": "702285",
@@ -1813,7 +1857,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015552"
+      "LastUpdatedUnixTime": "1797021022"
     },
     {
       "ID": "3751",
@@ -2179,12 +2223,47 @@
           "Publish": "Yes"
         },
         {
+          "Internal-ID": "295163",
+          "AttributeName": "Heartworm Treatment Completed",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296943",
+          "AttributeName": "✅ Good for beginner dog owner",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "677802",
           "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
+        },
+        {
+          "Internal-ID": "702281",
+          "AttributeName": "FP:  Jaden",
+          "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796933653"
+      "LastUpdatedUnixTime": "1797021207"
     },
     {
       "ID": "3766",
@@ -2309,12 +2388,52 @@
       "LastIntakeUnixTime": "1795137933",
       "Attributes": [
         {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "677802",
           "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796871724"
+      "LastUpdatedUnixTime": "1797018816"
     },
     {
       "ID": "3769",
@@ -2331,18 +2450,18 @@
       "Altered": "Yes",
       "DOBUnixTime": 1480140000,
       "Age": 120,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/42fd4366e8cdbdb8049cf6cf2fd39a1e/77a383ca50f517d9710bb100cc8d6acd.jpg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8f877234e3766b8a776d1bb25286c618/5da676c51df8b39a849734405fdb28bb.jpg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/42fd4366e8cdbdb8049cf6cf2fd39a1e/77a383ca50f517d9710bb100cc8d6acd.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/8f877234e3766b8a776d1bb25286c618/5da676c51df8b39a849734405fdb28bb.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/01b950687570002cff7d5779d43f48c6/5ce643ee40a838a3573173b5f51cd511.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/7032f874c52e5b0a5bc3fa0c8fbc06d6/adfdfef3b936e9487106b978701ae516.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8f877234e3766b8a776d1bb25286c618/5da676c51df8b39a849734405fdb28bb.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/bb4aa836bab631aeb53764baaac38c80/c51608f0bccce883fcbbcc71ac6def1c.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/a09d75d96afeb7098be4e1f41c9184df/76b99ed216f408a6f9acfa9739f9ccaa.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/c91d159238420b2ff0a0566d018d0b65/7c6906ff2ac3daa6a3ccef381b93cf8f.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/155c9543167a47b11d488f59e898b62a/d337e8bba498641a0ee96fc75feafb17.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/e2c46c0d382308886cdea58d3162b294/c9aea45b08a37c546cb8385148fe9fa8.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/84819707c934bdd705dd510fba78c7bf/5d0c727f82633dd8cd66b01ee6e688f7.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/42fd4366e8cdbdb8049cf6cf2fd39a1e/77a383ca50f517d9710bb100cc8d6acd.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/1f5198ceacc1751c42486ec189108566/1b720ab655b70a4d1fb9e0411a184756.jpg"
       ],
       "Videos": [],
@@ -2466,7 +2585,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1796409314"
+      "LastUpdatedUnixTime": "1797027967"
     },
     {
       "ID": "3774",
