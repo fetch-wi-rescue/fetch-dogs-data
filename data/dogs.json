@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T02:08:05Z",
-  "count": 45,
+  "updated": "2026-12-13T16:20:32Z",
+  "count": 44,
   "animals": [
     {
       "ID": "2582",
@@ -2072,115 +2072,6 @@
       "LastUpdatedUnixTime": "1796935009"
     },
     {
-      "ID": "3762",
-      "Internal-ID": "214990617",
-      "Name": "Dodger",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "16.6",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1788757200,
-      "Age": 3,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c8b62216d130e52a7e8adebd95517d4b/684c71d38440731d2386b4ef0c23f56d.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c8b62216d130e52a7e8adebd95517d4b/684c71d38440731d2386b4ef0c23f56d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2c16aabc83e11d5b5d157f060e8b5734/068370fd560f2aa2e549f907eceb711f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c72313f53bfd7a1fb24918136a1ce26e/7097278928714adedb3e9b99abbbdd43.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/75042833d80f986509c9f684d7196f30/7093218331fd58d552f40249599b2779.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6dfb76b2f71574151d6d79f51a37bd7d/174f9210f2abab1342ffaa79691d9534.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/59f5f1366b1277ff6d067d1ba166afa3/d295bcd7296f7a9a93239c44ea3ac400.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9ba35db7688596eeb0915c0f7a2e4351/e0b73bf1652387fac1ae823efc9c5c88.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/72f7a750d374daf5e99d9c3eea63104e/36cb62ef11f451e6137fb4f2506daab7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bb846793a09629b45fe83db848083114/cebf0205c98f74bbbb64a1ad35c74e91.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/55847de2de2187fb1d9eb2b6a6525b74/8ef5a6fcdc8f68df35466e880856b0ff.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/577396059e34324528b3edee09ace47d/ff8cbae277c28c903f9aa7aed3e32853.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f3eead86077486d71659260b850cb462/e3a8b71e2eefe29ac04488e6ca035a4f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b772dd2b85d58dcb014ca3530e6ab4de/b797930f8880578d0dfc8c7b1453e0a3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c00ea7e01f76c3b76fd44a5efa98bd22/35ee98376862b3d754d65590f6124db0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/434f1beec00e26a3fd624b2bb3c0a61e/a8e9a50ada99adca4132e5423a3a74ba.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cce6d8fcd0792459d8f1a68350896b4c/4928aa7a4973815e91d18b2198a4cfa4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2aa058538c3eb590a239dbbfcfb2f0a3/d3dcefb3e02a2196378552337b84763a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1fb6fe01bfdf53b1775a7bc21e429335/57cc4b5e271134d3127659ee3f62d46a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7b52201175072795210a52a8d041afc1/ffb12c477845178012257fe88b5573f0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dfe3c3d23a88a882472db80469cad55c/708e988a0b0881520a0f8c1ac031b22e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/31d19b7f2a6f5acb2cfc9052120967a9/b2048c96b59b9b8d4028a2bf3c743a8b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fd12e5e14da2e72466cc91aca41b5a96/6c61170bf05985011da5dab1f789b3ce.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f8561743b188e652468b31a155666237/1cf2774c837705bdcfab3f8d3f218dad.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7e5328eddb1216edd97b99efab359d6e/0cd336813572feaf1c01ac5b4c677f7b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/77b111320acf3212392b55210d393d76/e9a70d9b0c9ad71c82a8c19482ec3c51.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9601cb81464b7a783f5921165219491c/a5e20d38cb3155f97c5f04fd20b6e255.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4dc5859cf69f6438909f3fbd99a6622e/7b18eed8762905f9374632df85f4e0d4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d8f4ef56bdbd9e6db9a590c6ae8638d9/d3c4ab8c7e0878ed0f79f3bd797ec5a1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/58928b9fbdc5c45a1bd59753b636d23c/53561eaf5d26bf2156af040d9e2aaf97.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c65a3bcf104955f50195a7704ce2019f/e0b26f07b6ba016a5ff95fcf7a6eb11d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/58f7931f8c24012fc19d518aedf2f4ea/1af5a2dd73cd3b29d7f2d5ae17d41084.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/76426e375e20b995ab170c720d7cd7d2/eeef4c12210867533a818b7d03ae93d7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2b25917dc34bf4b21fdd965e3753e057/533122b8566bf929e2683b7a91289e16.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0f6ad0adb5228ddad36de773a567b7ef/640e36ab033836c041cb9f508f789820.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9cce59e97bd3bf4be3c92e3019a5fcc4/ac1e9c1dca273eace8056ba18d404ef4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2a7b55407574d7788d82c5795660ed28/9da278b57668972ae01a71bf43816cd5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b47b8eebeb9a03539665b36039126e48/cbf238ae02e7ddde4c6a85d285f3671d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/94abd543f3ffac6ac3c08adffdc3f5ca/b8b185e4d60fd2f8605cf98dff83a9c7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c6448191df8d22c495c0396658910c17/591ffa34c6df47f881f4f49a8ee603a3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/88c404c69e76894c245a73f0b3d3c56b/9dd658dbb2ccd4e39759a86ddd67e8cd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cca40c8f53a6f4aa54209a31e769542c/55ac3654baa5ee3eacc0b87861121212.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7ff6cb47116f839b3a99467ec22fbb9e/9aae6cea84a751f2d1a384d0a584eafe.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/93b3f9d4d788fd6fad83dc6c54508f83/22b3be163e4bfc6b428900cc0c7f0d09.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Terrier, American Pit Bull/Shepherd, German",
-      "Color": "Fawn",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "- Dodger benefits from slow introductions. He’s skeptical of new people, but after a little while and treats he warms up.\n- Dodger is the sweetest little baby angel. He is still discovering the world and learning his body.\n- He loves humans, and snuggling. His favorite snuggle spot is right in his human’s neck. Especially if there is a pillow for him to also lay on.\n- We are working on potty training, and already at just two months he is catching on to letting me know when he has to potty by pacing at the door and giving a little whine.\n- He is a shadow for humans.\n- Dodger plays hard, and crashes even harder.\n- He is your typical, adorable, snuggly puppy.\n- Dodger loves the outdoors. He does not necessarily like being cold, but he loves the fallen leaves.\n- Good with cats. Curious about them, but takes their lead on if they should interact.\n- Good with babies and toddlers.\n- Good in car. He enjoys doing everything with his humans, so he learned to be a Passenger Prince very quickly.\n- GREAT with other dogs, and just wants to play. He will follow redirects from dogs who no longer want to play. He can start shy with dogs who have deep barks.\n- Started Day Care and has only received positive feedback. He’s made lots of puppy friends and the staff love him!",
-      "LastIntakeUnixTime": "1794013200",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "621458",
-          "AttributeName": "❌ No apartments",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "715250",
-          "AttributeName": "NPOG pup",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796908829"
-    },
-    {
       "ID": "3764",
       "Internal-ID": "215061287",
       "Name": "Ramona",
@@ -2586,6 +2477,122 @@
         }
       ],
       "LastUpdatedUnixTime": "1797027967"
+    },
+    {
+      "ID": "3775",
+      "Internal-ID": "215215613",
+      "Name": "Moo",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "15",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1784047990,
+      "Age": 4,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/55cf9f2254a57a5151ac6181ea6b8fd6/8dd77d5efe4e14ee9c2f0f6f5deb3df7.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/55cf9f2254a57a5151ac6181ea6b8fd6/8dd77d5efe4e14ee9c2f0f6f5deb3df7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/057741ce618afd8c8e3bbecf27cedc02/e98c12848b7488b1118a9af134378137.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/b3fabe6eef797a726de3517688ea2083/a4b1a9351a21b88ba544f2b98354fcbe.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/814a4469060bdba44dc1f0b20fdbffd4/4c6c676aeadb8521c8a7de73c64797c4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/300ccfef17eef1b5a7a78bc6e9d61a2b/95ab80db9babb02976214baa4b4d8d62.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dc740bb4c93bda5964afeb4d8f6b218c/8e464067a884a951bdb1ecb580832cbd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b4a2647d598f8803d80794be70e49242/943204cf86b5cca82269656b7ac01370.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/cc975348b958844b0d88f61af961e644/3045cf966ea453bba6f36c208ccd7a00.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3e2a8ebce5e36bd6a14bfe00ba59374c/f2c99994b13848a4ce3dac8655b380d4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b6a95307bae1977fdfdf9ba009555e38/bbeb581ca0d2f195a8968b6bb5bf7cef.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2ac5c7a03f5f127ed303b629818347fe/d5232f3b0be761c12a848653cda8c6cd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/495f6ed547b65e3c7587bfdfb3cc7d0c/fc76d26850292443519b7439b5a132cf.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4949fd6861e8ba115239f8bf6f3ba9cb/4665451cd5f524e9ce7f0b82dd936779.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b6d944934e725b9e35f820e017e2e968/b5ea69ace14463fe27c50cba4de7e0dd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/42c152107060af2676347f5a9b73c503/0d9f34bbb0e0b7e5608ad0ba7fa5194d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/eac2e7d86646f63cf68df9843dbc00c4/9eaaf82008fbb4abbbc975a4f2d6a2c7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7d4569c86824f5465cf0c6811555d996/38461c9cf3fec24116c8ba90631c162f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/525ae9f213c4694166a74f8c63ef1e52/1816ab4b0f0cdc860426c6969e50ac20.jpeg"
+      ],
+      "Videos": [
+        {
+          "VideoId": "WaVcNpNgiq0",
+          "EmbedUrl": "//www.youtube.com/embed/WaVcNpNgiq0?rel=0&wmode=opaque&controls=1&showinfo=0&enablejsapi=1&origin=https%3A%2F%2Fnew.shelterluv.com",
+          "YoutubeUrl": "https://www.youtube.com/watch?v=WaVcNpNgiq0",
+          "ThumbUrl": "https://img.youtube.com/vi/WaVcNpNgiq0/0.jpg"
+        }
+      ],
+      "Breed": "Terrier, Pit Bull/Mixed Breed (Medium)",
+      "Color": "White/Grey",
+      "Pattern": "Spotted",
+      "AdoptionFeeGroup": {
+        "Id": 67207,
+        "Name": "Puppy",
+        "Price": 400,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "All I Want for Christmas Is… MOO! 🎄🐮❤️\n\nMeet Moo! This adorable 5-month-old pup got the ultimate Christmas miracle! We pulled him from an Alabama shelter just hours before he was scheduled to be euthanized, and now he’s living his best life in Wisconsin! The video included is a very happy pup to be saved and on his way to a better life!  His wiggles are the best! \n\nMoo is a lovable, affectionate little guy who truly wants to make his people happy. He’s working on potty training and crate training and is catching on to new things VERY quickly. He’s eager to learn and would love a family willing to continue helping him grow into the best boy he can be.\n\nMoo has had some great introductions in his foster home:\n\nKids: Initial introductions to his 2- and 3-year-old human grandkids went well. He is still learning that kisses are better than little nibbles!\n\nDogs: He has played nicely with his two resident dogs, ages 4 and 7.\n\nCats: He met the resident cat respectfully through a gate, but his up-close enthusiasm was a little more than she appreciated! With slow introductions, gates, supervision, and crate management, he may learn to live successfully with cats.\n\nMoo loves his toys and enjoys every minute of his newfound freedom. He is still adjusting to crate life. He may bark initially when crated, but he does settle down. Because he’s still learning to be comfortable in his crate, shared-wall living (such as an apartment) may not be the best fit just yet. He slept through the night and is now choosing to relax in his crate so he adapts quickly. \n\nThis sweet boy has been given a second chance at life, and now he’s hoping for his very own forever family.\n\nCould your home be Moo's Christmas miracle? All he wants for Christmas is a family to love, a few toys to play with, and a lifetime of happily ever after! 🎅🐾",
+      "LastIntakeUnixTime": "1796998925",
+      "Attributes": [
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634880",
+          "AttributeName": "⚠ Unknown with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702283",
+          "AttributeName": "FP:  Linda",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "810935",
+          "AttributeName": "Has lived with kids",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797169253"
     },
     {
       "ID": "3776",
@@ -3160,7 +3167,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1796910699"
+      "LastUpdatedUnixTime": "1797173345"
     },
     {
       "ID": "3771",
@@ -3330,47 +3337,6 @@
       "LastUpdatedUnixTime": "1797113898"
     },
     {
-      "ID": "3775",
-      "Internal-ID": "215215613",
-      "Name": "Moo",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "15",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1784047990,
-      "Age": 4,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3cebf8e7c63e18fa8a7d44ed3a8905fb/b77ead013ccb6f0587bca7b35ddcebc1.jpg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/3cebf8e7c63e18fa8a7d44ed3a8905fb/b77ead013ccb6f0587bca7b35ddcebc1.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/bb28eb20c43cd1f498fa114a53528aba/0f029ec257d320767565e79d94570a2a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6ffa6a16b03d7d1e10039a9a142b433a/21aa50d0439c2393b418edfce38018d4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/76d78acca073b18bc637fbee7aab78c4/c5c270f15581e69a4c860eea9cf54fa7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/057741ce618afd8c8e3bbecf27cedc02/e98c12848b7488b1118a9af134378137.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b3fabe6eef797a726de3517688ea2083/a4b1a9351a21b88ba544f2b98354fcbe.jpg"
-      ],
-      "Videos": [],
-      "Breed": "Terrier, Pit Bull/Mixed Breed (Medium)",
-      "Color": "White/Grey",
-      "Pattern": "Spotted",
-      "AdoptionFeeGroup": {
-        "Id": 67207,
-        "Name": "Puppy",
-        "Price": 400,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "",
-      "LastIntakeUnixTime": "1796998925",
-      "Attributes": [],
-      "LastUpdatedUnixTime": "1797011586"
-    },
-    {
       "ID": "3579",
       "Internal-ID": "213704415",
       "Name": "Stacy",
@@ -3519,6 +3485,115 @@
         }
       ],
       "LastUpdatedUnixTime": "1796585948"
+    },
+    {
+      "ID": "3762",
+      "Internal-ID": "214990617",
+      "Name": "Dodger",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "16.6",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1788757200,
+      "Age": 3,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c8b62216d130e52a7e8adebd95517d4b/684c71d38440731d2386b4ef0c23f56d.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/c8b62216d130e52a7e8adebd95517d4b/684c71d38440731d2386b4ef0c23f56d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2c16aabc83e11d5b5d157f060e8b5734/068370fd560f2aa2e549f907eceb711f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c72313f53bfd7a1fb24918136a1ce26e/7097278928714adedb3e9b99abbbdd43.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/75042833d80f986509c9f684d7196f30/7093218331fd58d552f40249599b2779.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/6dfb76b2f71574151d6d79f51a37bd7d/174f9210f2abab1342ffaa79691d9534.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/59f5f1366b1277ff6d067d1ba166afa3/d295bcd7296f7a9a93239c44ea3ac400.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9ba35db7688596eeb0915c0f7a2e4351/e0b73bf1652387fac1ae823efc9c5c88.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/72f7a750d374daf5e99d9c3eea63104e/36cb62ef11f451e6137fb4f2506daab7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bb846793a09629b45fe83db848083114/cebf0205c98f74bbbb64a1ad35c74e91.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/55847de2de2187fb1d9eb2b6a6525b74/8ef5a6fcdc8f68df35466e880856b0ff.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/577396059e34324528b3edee09ace47d/ff8cbae277c28c903f9aa7aed3e32853.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f3eead86077486d71659260b850cb462/e3a8b71e2eefe29ac04488e6ca035a4f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b772dd2b85d58dcb014ca3530e6ab4de/b797930f8880578d0dfc8c7b1453e0a3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c00ea7e01f76c3b76fd44a5efa98bd22/35ee98376862b3d754d65590f6124db0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/434f1beec00e26a3fd624b2bb3c0a61e/a8e9a50ada99adca4132e5423a3a74ba.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/cce6d8fcd0792459d8f1a68350896b4c/4928aa7a4973815e91d18b2198a4cfa4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2aa058538c3eb590a239dbbfcfb2f0a3/d3dcefb3e02a2196378552337b84763a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1fb6fe01bfdf53b1775a7bc21e429335/57cc4b5e271134d3127659ee3f62d46a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7b52201175072795210a52a8d041afc1/ffb12c477845178012257fe88b5573f0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dfe3c3d23a88a882472db80469cad55c/708e988a0b0881520a0f8c1ac031b22e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/31d19b7f2a6f5acb2cfc9052120967a9/b2048c96b59b9b8d4028a2bf3c743a8b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fd12e5e14da2e72466cc91aca41b5a96/6c61170bf05985011da5dab1f789b3ce.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f8561743b188e652468b31a155666237/1cf2774c837705bdcfab3f8d3f218dad.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7e5328eddb1216edd97b99efab359d6e/0cd336813572feaf1c01ac5b4c677f7b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/77b111320acf3212392b55210d393d76/e9a70d9b0c9ad71c82a8c19482ec3c51.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9601cb81464b7a783f5921165219491c/a5e20d38cb3155f97c5f04fd20b6e255.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4dc5859cf69f6438909f3fbd99a6622e/7b18eed8762905f9374632df85f4e0d4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/d8f4ef56bdbd9e6db9a590c6ae8638d9/d3c4ab8c7e0878ed0f79f3bd797ec5a1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/58928b9fbdc5c45a1bd59753b636d23c/53561eaf5d26bf2156af040d9e2aaf97.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c65a3bcf104955f50195a7704ce2019f/e0b26f07b6ba016a5ff95fcf7a6eb11d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/58f7931f8c24012fc19d518aedf2f4ea/1af5a2dd73cd3b29d7f2d5ae17d41084.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/76426e375e20b995ab170c720d7cd7d2/eeef4c12210867533a818b7d03ae93d7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2b25917dc34bf4b21fdd965e3753e057/533122b8566bf929e2683b7a91289e16.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0f6ad0adb5228ddad36de773a567b7ef/640e36ab033836c041cb9f508f789820.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9cce59e97bd3bf4be3c92e3019a5fcc4/ac1e9c1dca273eace8056ba18d404ef4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2a7b55407574d7788d82c5795660ed28/9da278b57668972ae01a71bf43816cd5.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b47b8eebeb9a03539665b36039126e48/cbf238ae02e7ddde4c6a85d285f3671d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/94abd543f3ffac6ac3c08adffdc3f5ca/b8b185e4d60fd2f8605cf98dff83a9c7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c6448191df8d22c495c0396658910c17/591ffa34c6df47f881f4f49a8ee603a3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/88c404c69e76894c245a73f0b3d3c56b/9dd658dbb2ccd4e39759a86ddd67e8cd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/cca40c8f53a6f4aa54209a31e769542c/55ac3654baa5ee3eacc0b87861121212.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7ff6cb47116f839b3a99467ec22fbb9e/9aae6cea84a751f2d1a384d0a584eafe.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/93b3f9d4d788fd6fad83dc6c54508f83/22b3be163e4bfc6b428900cc0c7f0d09.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Terrier, American Pit Bull/Shepherd, German",
+      "Color": "Fawn",
+      "Pattern": "None",
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "- Dodger benefits from slow introductions. He’s skeptical of new people, but after a little while and treats he warms up.\n- Dodger is the sweetest little baby angel. He is still discovering the world and learning his body.\n- He loves humans, and snuggling. His favorite snuggle spot is right in his human’s neck. Especially if there is a pillow for him to also lay on.\n- We are working on potty training, and already at just two months he is catching on to letting me know when he has to potty by pacing at the door and giving a little whine.\n- He is a shadow for humans.\n- Dodger plays hard, and crashes even harder.\n- He is your typical, adorable, snuggly puppy.\n- Dodger loves the outdoors. He does not necessarily like being cold, but he loves the fallen leaves.\n- Good with cats. Curious about them, but takes their lead on if they should interact.\n- Good with babies and toddlers.\n- Good in car. He enjoys doing everything with his humans, so he learned to be a Passenger Prince very quickly.\n- GREAT with other dogs, and just wants to play. He will follow redirects from dogs who no longer want to play. He can start shy with dogs who have deep barks.\n- Started Day Care and has only received positive feedback. He’s made lots of puppy friends and the staff love him!",
+      "LastIntakeUnixTime": "1794013200",
+      "Attributes": [
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "621458",
+          "AttributeName": "❌ No apartments",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "715250",
+          "AttributeName": "NPOG pup",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797133180"
     },
     {
       "ID": "3767",
@@ -4161,73 +4236,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1793581852"
-    },
-    {
-      "ID": "3763",
-      "Internal-ID": "215009862",
-      "Name": "Nala",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "DiTC",
-      "InFoster": true,
-      "CurrentWeightPounds": "50",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1649394000,
-      "Age": 56,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4a19e612324c1afb2598ef0a5ef69f4e/9c893df176747d3542d65ee8f51454ad.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/4a19e612324c1afb2598ef0a5ef69f4e/9c893df176747d3542d65ee8f51454ad.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7e581dae81d4b3d4749d77a7340358e4/2f165f2f86ad5b18367cc89f2f872a88.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/365abfda7e64d7154dc318d1bc6a1f1a/53cf1d00a2aca5ad8b72a27839210b5c.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Poodle/Retriever, Labrador",
-      "Color": "Blond",
-      "Pattern": "None",
-      "AdoptionFeeGroup": null,
-      "Description": "Nala is kennel trained and she spends 9+ hours per day in the kennel when we are at work. Nala has free reign of the house when people are home. Nala loves to sleep and cuddle at night. Nala is active and loves daily walks and playing chase the ball.\n\nNala is a \"watcher\" out the window and will bark initially if someone is approaching that she doesn't know. She does great with kids and people of all ages in general. She does well with other dogs. She has stage 2 kidney disease and is on a kidney friendly dog food by her vet. Her prognosis we believe to be several years yet at this point.",
-      "LastIntakeUnixTime": "1794413870",
-      "Attributes": [
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "621458",
-          "AttributeName": "❌ No apartments",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634880",
-          "AttributeName": "⚠ Unknown with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1794414621"
     },
     {
       "ID": "3772",

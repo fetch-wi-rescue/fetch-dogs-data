@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:58:20Z",
+  "updated": "2026-12-13T16:20:32Z",
   "animals": [
     {
       "ID": "3458",
@@ -2339,6 +2339,15 @@
       "Status": "M&G",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-11T02:58:20Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3763",
+      "Name": "Nala",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4a19e612324c1afb2598ef0a5ef69f4e/9c893df176747d3542d65ee8f51454ad.jpeg",
+      "Status": "DiTC",
+      "reason": "other",
+      "disappearedDate": "2026-12-13T16:20:32Z",
       "status": "pending"
     }
   ]
