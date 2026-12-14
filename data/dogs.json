@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T16:20:32Z",
-  "count": 44,
+  "updated": "2026-12-14T06:35:34Z",
+  "count": 43,
   "animals": [
     {
       "ID": "2582",
@@ -103,145 +103,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1795888301"
-    },
-    {
-      "ID": "3200",
-      "Internal-ID": "213179741",
-      "Name": "Duke",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "43.8",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1724302800,
-      "Age": 27,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8af7ac248f3c34b2980915a7e4acbb48/4968234d6ba57ac12f9593cd893ea9c6.JPG",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/8af7ac248f3c34b2980915a7e4acbb48/4968234d6ba57ac12f9593cd893ea9c6.JPG",
-        "https://new-s3.shelterluv.com/profile-pictures/e58ec2acd393677bc73e242a749c9850/0533e284a240edd8b898ff7f26812cc3.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/edd6361092a1e6fdad80d13960408fc7/430daca5f8492dbe5300fc091d448ed4.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a6adbabc3b1af67b9c520340bd71ec58/b5c2431adea78a67e9cd952bdf3e2f4b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/c627535aadbfb12fca2d562339e07ecf/1d039201a3d2188c8f4b124dd6a461e9.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8b08e88551da8d546a01b50423514db2/91ff443de977bcd73d9d18e640e22a62.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/86770525e4cacf6e7786c6ea5dd03b24/f9e5e4b7ee627173360bfb8127cee04b.JPG",
-        "https://new-s3.shelterluv.com/profile-pictures/1ac74a38dc38ea705345cf2de84fb656/dd94c91054caa578f622009f99ea7fe3.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/673127216fad30b978f9c70bf1358e26/5a204eca5f7ad35b184e15d4aad79b3b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a8845cf2c6f861fb2db843c6ae6ba27b/ff53186adc111f4732f48740bf4771a2.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/32408038ccc9235c77fd407986636884/902f9f5550c859ca03781b2e04849a74.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/6db96cbb648445558926593b2054c0ea/eacf9e932cd3b10deb1a2d2dd797ec0c.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/0237883c1c8d3bdf3abd0a2e7e0d36c2/5becd8c53165acdede1df59207b31b58.jpg"
-      ],
-      "Videos": [],
-      "Breed": "Cattle Dog, Australian (Blue Heeler)",
-      "Color": "",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37341,
-        "Name": "Adult (1-7 years old)",
-        "Price": 350,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Meet Duke, a handsome adolescent cattle dog mix with a big personality and the most perfect ears. Duke loves everyone he’s met. He welcomes guests into our house and immediately asks for pets. He also currently lives with two dogs and loves to play with the younger one.\n\nSmart and extremely food-motivated, Duke is easy and fun to train. He apparently thinks kibble is the greatest thing that exists in this world. He has some classic cattle dog traits and adolescent behaviors, so he won’t be the right fit for every home, but for the right family or active individual, he’s an amazing companion.\n\nA day in Duke’s life:\n\nMorning: 45-minute walk to start the day\n\nPlaytime with resident dog, then breakfast\n\nCrated during the workday\n\nEvening: yard play, then free in the house with occasional playtime\n\nDinner\n\nNight: a chew and cozy hanging-out time\n\nDuke’s ideal home is active and consistent, and can provide daily exercise, mental stimulation, and continued training. Duke needs a home that’s more experienced with dogs of his breed mix and age, who can continue to guide him toward becoming a thoughtful adult who makes his own good choices. He can get overexcited when seeing dogs, but would love to live with compatible dogs after a proper introduction and if the dogs are consistently separated for food, as he can guard meals and chews. If you’re looking for a loyal, smart, and affectionate buddy and are ready for a lively young cattle-dog mix, Duke could be your perfect match.",
-      "LastIntakeUnixTime": "1724302800",
-      "Attributes": [
-        {
-          "Internal-ID": "294275",
-          "AttributeName": "Adult-Only Home Preferred",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294312",
-          "AttributeName": "Not Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "621458",
-          "AttributeName": "❌ No apartments",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "629389",
-          "AttributeName": "❌ No cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "630942",
-          "AttributeName": "Training check ins",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634897",
-          "AttributeName": "⚠ Dog Selective",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634898",
-          "AttributeName": "✅ Can free roam when humans are gone",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702281",
-          "AttributeName": "FP:  Jaden",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796866728"
     },
     {
       "ID": "3238",
@@ -1422,7 +1283,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "8.8",
+      "CurrentWeightPounds": "10.8",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1430,6 +1291,8 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ad63a6cf3726e4977a374a853a7ac86d/457eec2851dd299bac2a6c7290ee309b.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/ad63a6cf3726e4977a374a853a7ac86d/457eec2851dd299bac2a6c7290ee309b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ced12d30fe83c83305c76cc00cff1d6e/becc3f74eb45258803b13201f9a6c01e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fe542f5caa03ff902873ca2dd823f5ae/a5fd517dbcb5e65c7c30d4b1b5750a73.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/ac4ebcc1181716aaf5f134d1f2f13b5e/1bf12a74b772b2128011b2fc388067b0.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/58e5d5a29aebdadacc112d9ed24a3926/c358de68361841dc24c1c6cc7f7979a2.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/5f74f3b58cbd8be090431d4097cd4924/06dfc5bcc7db32637b56bebd0e35321f.jpeg",
@@ -1438,7 +1301,10 @@
         "https://new-s3.shelterluv.com/profile-pictures/1a0b74243c44b65f517ff2cc724cca74/b0a09bd9ec15801e55b356b49074f984.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/8a125765d10e5270344f2c50967483a5/89ee26dc08d31f9e159fdf7c1641ba8f.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/841735b640dabae334f6f40cd239dddf/c7ce5acc1935054d4a18d3b4b6d4bcb5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3f7bc0925d3e9fb431f8b6f59b489b35/3bfe989edaee441aa2f45c10e785b9a3.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/3f7bc0925d3e9fb431f8b6f59b489b35/3bfe989edaee441aa2f45c10e785b9a3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3f6792b36db9791c0ae824d734502ea0/0ea7d99c308c7d523b91c5d3b2f74e25.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/02bff9affa88158b2e11375a3c057b8f/071e17fc88cf0a54a15cff287c5eedec.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f61895ead816443b4ff97bb251511c12/c4ccfd1de8d88342463da57ee0829bad.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -1506,7 +1372,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797024010"
+      "LastUpdatedUnixTime": "1797209844"
     },
     {
       "ID": "3747",
@@ -1518,7 +1384,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "7.1",
+      "CurrentWeightPounds": "9.5",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1526,13 +1392,15 @@
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f0b9fd750498371c14c181aade3826d1/751c6ef70e0443b96a806c4022f2338b.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/f0b9fd750498371c14c181aade3826d1/751c6ef70e0443b96a806c4022f2338b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0ee79397e767fa8e426fe8f241e039c2/75485147e5c43db6db0c2d134937d8d7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e908e278f96e1851549571d00701d511/bf14e7f721be15f10dc33c1c97954aef.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/e5b13e45fbe256468ecf113a32ed94af/baf786d63fbe2e7f125191a68ed2eb35.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/f7bed44c25712e1998e8807052f5a552/db9e5ad26366b7327fd0946555b65451.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/cf7a598f99f9677c6dcc72e9abee7a44/e8476438b7ef149771d7e6be754808b0.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/0b1dc446f04f7c8e1799929b13539fe2/8e83c9ee34657ace19686b3f6dbe4f98.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c7d0900bc99e331bbea2016cf40f7081/a4844a620d8d065fd73decf9b91667a8.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/c7d0900bc99e331bbea2016cf40f7081/a4844a620d8d065fd73decf9b91667a8.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b3cf2b9560b95697654d4b4a4f876c4a/ea20d7dda8bdb322dc0630f528bdb03a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fbb10c48fea18dac39bf699229af2d47/d373289941096c17b66999cf7908eb94.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/d4994824929b4de8d3a68a5c8cc5a72f/d3bf2c1d44048551b512ae282f5d432b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0091dac991367ddf3ef3d5abc542612c/fd35ce8b2d99521b209392e5d246a485.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -1585,7 +1453,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797019026"
+      "LastUpdatedUnixTime": "1797209789"
     },
     {
       "ID": "3748",
@@ -1597,20 +1465,20 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "7.12",
+      "CurrentWeightPounds": "9.1",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
       "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/50807635ca1798c17d4ea6bb0f881232/a2aa8feb1a9f07d859e4479e5d8bfbb6.jpeg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/71f87edc14a9bb364255be6b39c5c07a/cd5f808d5e8e4b3b7c072606c43adaf9.jpeg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/50807635ca1798c17d4ea6bb0f881232/a2aa8feb1a9f07d859e4479e5d8bfbb6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/71f87edc14a9bb364255be6b39c5c07a/cd5f808d5e8e4b3b7c072606c43adaf9.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/114bcae323f76d0dad1c4f841d282913/e989ed1d37172ab9f2d82782de073f50.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/8175a31fb208623b51966b349d085e67/3b098de63e904de786648c760a14964f.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/9b9f4a8e590fa90859e1dd62e0178db1/8ef209e356e51c318cc443405f9a4ef9.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/4e33e2a831b5f98e5edb00ca1dc4c49c/304655ab8b7145526f016b4b368f20c0.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/52c423e7a5421c3f562d9d0caf9431ea/883b6b832caa688293e28b7b97065cdf.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/71f87edc14a9bb364255be6b39c5c07a/cd5f808d5e8e4b3b7c072606c43adaf9.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/50807635ca1798c17d4ea6bb0f881232/a2aa8feb1a9f07d859e4479e5d8bfbb6.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/c953735496f7b4fc7ce93857dabfe7a7/9da7571cf7f10d89e37481b7674cf9f8.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/0cf9db1363bd4be4fe37ffd8295ec45e/b68026020ddafa3aea3a1f3e23014c2c.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/b62e08e8f7ebd4bf487771a2fa8f03f9/6bb0e211961011be9a16bbb3c39d7af7.jpeg"
@@ -1681,7 +1549,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797018899"
+      "LastUpdatedUnixTime": "1797209721"
     },
     {
       "ID": "3749",
@@ -1693,7 +1561,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "8.9",
+      "CurrentWeightPounds": "10",
       "Size": "Medium (25-59)",
       "Altered": "Unknown",
       "DOBUnixTime": 1792731600,
@@ -1763,7 +1631,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797016897"
+      "LastUpdatedUnixTime": "1797209969"
     },
     {
       "ID": "3750",
@@ -1775,7 +1643,7 @@
       "Sex": "Female",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "7.1",
+      "CurrentWeightPounds": "9.1",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1857,7 +1725,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797021022"
+      "LastUpdatedUnixTime": "1797209904"
     },
     {
       "ID": "3751",
@@ -1869,7 +1737,7 @@
       "Sex": "Female",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "7.3",
+      "CurrentWeightPounds": "8.1",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1937,139 +1805,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015552"
-    },
-    {
-      "ID": "3755",
-      "Internal-ID": "214877402",
-      "Name": "Callie",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "28",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1691470800,
-      "Age": 40,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0c72ba82d96dbc4b8d962a6445a87634/bafa90cd778e3f8494ab93f1a4154757.png",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/0c72ba82d96dbc4b8d962a6445a87634/bafa90cd778e3f8494ab93f1a4154757.png",
-        "https://new-s3.shelterluv.com/profile-pictures/78b751cfd9663b3d0ed7e35f84d90634/7d62856f03a7d91fcce54eb054a6712a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4b94d4491e98ff9b7ba9b675f982b995/2a3b46db1425a8ded5fb38549313bdc3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c02a3c78b6f20c701089188d6d2a3f7f/89aeef3a1bd639d797997dd5617af2eb.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/baa99c5285549891aa8724870f0283c0/f6aa9bc833a7cde308e7674fe1f3169e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a6c7e013389d479d19803dc95e093689/08ac30b0b6df599c40dfae6fefa1c9f2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f85542156a0c79e4a071ea70f6129af2/35ec551ee710a9a795651a62cc4637d2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/20a5b33eafea6ff3fa3a439e888ceaf0/1be1f2c0c9981073335a1088f94ab251.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fbc9c7939235bfb555b2cd13cf50d944/45f63c2af47f10a1e27c6fc7ba018a8c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f36b95094d3bbf2ea33bfa6a8185bc4a/0459ec1f1881b14b39caf55f8ff39623.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8f03d4544b0be27a6985c1622a5ffe39/7516597b51440d26aa0c3470960f9fb1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8c3808ca3c6eb60e07095ac2eb11f361/18d7c72750b6dd8df92722e2f176c2fd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bea205d14d42db2713ff87274bb8800f/1e3097f9727c4d74e40292d283899af1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/15f27e72349a2500fcacfce82ab257c3/6717381f6e86ddf3f2b98b6fc25507df.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5134f462a3a8b01fe62ec1e971d4d575/1fc9686cb4d0b20be86c0c1c87d361d8.png",
-        "https://new-s3.shelterluv.com/profile-pictures/74be5b689d2e73bf1af9cbf636c3eadd/de67c287418edc3ac9dc65067f65e9e8.png"
-      ],
-      "Videos": [],
-      "Breed": "Collie, Border/Cattle Dog, Australian (Red Heeler)",
-      "Color": "Black/Red/Mahogany",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37341,
-        "Name": "Adult (1-7 years old)",
-        "Price": 350,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Callie is a 2-year-old Cattle Dog/Red Heeler beauty who is full of personality and spunk, with a medium+ energy level. She loves her people and those she meets on our daily walks, often rolling onto her back for a quick belly rub from a neighbor. Give her a basket of toys, and she will pull them out one by one, offering one of her favorites to you to play a good game of tug-of-war. You will tire out before she does! She likes chasing a ball, especially catching it on the fly. Perhaps agility training is in her future – she can leap 4 steps at a time, despite her petite size at 28 pounds. \n\nHer favorite activities are walks, running/chasing with our resident dog, and riding in the car. When she is ready to rest, she loves to snuggle with you. \n\nAn unusual trait is her ability to see television shows--she will notice and intently watch animals on screen. She reacts with barking to football games and commercials that have high-pitched sounds (bells, whistles, etc.). She is redirected with the command 'no barking' and then receives a high value treat for obeying. \n\nShe apparently has prior experience around young children and did well. There are no children in her current foster home. \n\nCallie's day begins around 6:30 am when we wake up . She goes outside for potty, then has breakfast. She plays with her toys for a bit after that until we leave for a few hours each morning. We allow her to free roam, and she does great. She is not destructive (does not chew shoes, socks, furniture or other such items). We are careful, though, to not leave people food where she could get to it. She goes outside again mid-to-late morning for potty and sniffing. If the weather is nice, she stays outside with the resident dog until she barks to come in. After a snack (frozen plain yogurt/peanut butter mix in a kong, a carrot, or beef jerky snack), she goes for a 30-40 minute walk. We use a harness with a ring on the front at her chest to ease her pulling tendencies, and her training in this area should continue. She is not reactive to dogs on walks. Once home, she might take a quick nap but more often plays with toys or chews on yaks or bully sticks. Suppertime is 4:30-5 pm, then outside again for playtime with her humans (ball chase, etc.). Bedtime is around 9:30-10 pm. After a few minutes of barking in her crate, she settles in for the night.\n\nThe best fit for sweet Callie is an active person/family willing to take her for walks, spend time in active play, and let her be part of your life. She wants to be your companion. Are you ready to be hers? \n\n",
-      "LastIntakeUnixTime": "1796692959",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634880",
-          "AttributeName": "⚠ Unknown with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810935",
-          "AttributeName": "Has lived with kids",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796935009"
+      "LastUpdatedUnixTime": "1797210258"
     },
     {
       "ID": "3764",
@@ -2923,7 +2659,7 @@
       "Description": "",
       "LastIntakeUnixTime": "1796998774",
       "Attributes": [],
-      "LastUpdatedUnixTime": "1797118353"
+      "LastUpdatedUnixTime": "1797183697"
     },
     {
       "ID": "3727",
@@ -3487,6 +3223,138 @@
       "LastUpdatedUnixTime": "1796585948"
     },
     {
+      "ID": "3755",
+      "Internal-ID": "214877402",
+      "Name": "Callie",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "28",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1691470800,
+      "Age": 40,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0c72ba82d96dbc4b8d962a6445a87634/bafa90cd778e3f8494ab93f1a4154757.png",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/0c72ba82d96dbc4b8d962a6445a87634/bafa90cd778e3f8494ab93f1a4154757.png",
+        "https://new-s3.shelterluv.com/profile-pictures/78b751cfd9663b3d0ed7e35f84d90634/7d62856f03a7d91fcce54eb054a6712a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4b94d4491e98ff9b7ba9b675f982b995/2a3b46db1425a8ded5fb38549313bdc3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c02a3c78b6f20c701089188d6d2a3f7f/89aeef3a1bd639d797997dd5617af2eb.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/baa99c5285549891aa8724870f0283c0/f6aa9bc833a7cde308e7674fe1f3169e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a6c7e013389d479d19803dc95e093689/08ac30b0b6df599c40dfae6fefa1c9f2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f85542156a0c79e4a071ea70f6129af2/35ec551ee710a9a795651a62cc4637d2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/20a5b33eafea6ff3fa3a439e888ceaf0/1be1f2c0c9981073335a1088f94ab251.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fbc9c7939235bfb555b2cd13cf50d944/45f63c2af47f10a1e27c6fc7ba018a8c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f36b95094d3bbf2ea33bfa6a8185bc4a/0459ec1f1881b14b39caf55f8ff39623.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8f03d4544b0be27a6985c1622a5ffe39/7516597b51440d26aa0c3470960f9fb1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8c3808ca3c6eb60e07095ac2eb11f361/18d7c72750b6dd8df92722e2f176c2fd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bea205d14d42db2713ff87274bb8800f/1e3097f9727c4d74e40292d283899af1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/15f27e72349a2500fcacfce82ab257c3/6717381f6e86ddf3f2b98b6fc25507df.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5134f462a3a8b01fe62ec1e971d4d575/1fc9686cb4d0b20be86c0c1c87d361d8.png",
+        "https://new-s3.shelterluv.com/profile-pictures/74be5b689d2e73bf1af9cbf636c3eadd/de67c287418edc3ac9dc65067f65e9e8.png"
+      ],
+      "Videos": [],
+      "Breed": "Collie, Border/Cattle Dog, Australian (Red Heeler)",
+      "Color": "Black/Red/Mahogany",
+      "Pattern": "None",
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Callie is a 2-year-old Cattle Dog/Red Heeler beauty who is full of personality and spunk, with a medium+ energy level. She loves her people and those she meets on our daily walks, often rolling onto her back for a quick belly rub from a neighbor. Give her a basket of toys, and she will pull them out one by one, offering one of her favorites to you to play a good game of tug-of-war. You will tire out before she does! She likes chasing a ball, especially catching it on the fly. Perhaps agility training is in her future – she can leap 4 steps at a time, despite her petite size at 28 pounds. \n\nHer favorite activities are walks, running/chasing with our resident dog, and riding in the car. When she is ready to rest, she loves to snuggle with you. \n\nAn unusual trait is her ability to see television shows--she will notice and intently watch animals on screen. She reacts with barking to football games and commercials that have high-pitched sounds (bells, whistles, etc.). She is redirected with the command 'no barking' and then receives a high value treat for obeying. \n\nShe apparently has prior experience around young children and did well. There are no children in her current foster home. \n\nCallie's day begins around 6:30 am when we wake up . She goes outside for potty, then has breakfast. She plays with her toys for a bit after that until we leave for a few hours each morning. We allow her to free roam, and she does great. She is not destructive (does not chew shoes, socks, furniture or other such items). We are careful, though, to not leave people food where she could get to it. She goes outside again mid-to-late morning for potty and sniffing. If the weather is nice, she stays outside with the resident dog until she barks to come in. After a snack (frozen plain yogurt/peanut butter mix in a kong, a carrot, or beef jerky snack), she goes for a 30-40 minute walk. We use a harness with a ring on the front at her chest to ease her pulling tendencies, and her training in this area should continue. She is not reactive to dogs on walks. Once home, she might take a quick nap but more often plays with toys or chews on yaks or bully sticks. Suppertime is 4:30-5 pm, then outside again for playtime with her humans (ball chase, etc.). Bedtime is around 9:30-10 pm. After a few minutes of barking in her crate, she settles in for the night.\n\nThe best fit for sweet Callie is an active person/family willing to take her for walks, spend time in active play, and let her be part of your life. She wants to be your companion. Are you ready to be hers? \n\n",
+      "LastIntakeUnixTime": "1796692959",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634880",
+          "AttributeName": "⚠ Unknown with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "810935",
+          "AttributeName": "Has lived with kids",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797206551"
+    },
+    {
       "ID": "3762",
       "Internal-ID": "214990617",
       "Name": "Dodger",
@@ -3629,7 +3497,14 @@
       "Breed": "Terrier, Pit Bull",
       "Color": "Brown",
       "Pattern": null,
-      "AdoptionFeeGroup": null,
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
       "Description": "This adorable 2-year-old gargoyle came all the way from Alabama in search of her forever family. Tilly is dog-friendly, loves people, and never turns down the chance to give a few sweet kisses.\n\nShe's a low-medium energy girlie who enjoys the simple things in life: snuggling close to her favorite humans, lounging by the fire, going on romps around the neighborhood, and soaking up all the love she can get. After everything she's been through, Tilly is more than ready to trade uncertainty for comfort and spend her days curled up beside you while you read a good book.\nIf you're looking for a loyal companion with a gentle soul and a heart full of love, Tilly may be your perfect match.",
       "LastIntakeUnixTime": "1795137933",
       "Attributes": [
@@ -3709,7 +3584,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1796933722"
+      "LastUpdatedUnixTime": "1797206422"
     },
     {
       "ID": "3745",
@@ -3721,7 +3596,7 @@
       "Sex": "Male",
       "Status": "Pending Adoption",
       "InFoster": true,
-      "CurrentWeightPounds": "8.4",
+      "CurrentWeightPounds": "9.3",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -3785,7 +3660,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015552"
+      "LastUpdatedUnixTime": "1797210127"
     },
     {
       "ID": "3752",
@@ -3797,7 +3672,7 @@
       "Sex": "Female",
       "Status": "Pending Adoption",
       "InFoster": true,
-      "CurrentWeightPounds": "7.2",
+      "CurrentWeightPounds": "8.8",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -3863,7 +3738,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015552"
+      "LastUpdatedUnixTime": "1797210329"
     },
     {
       "ID": "3753",
@@ -3875,7 +3750,7 @@
       "Sex": "Female",
       "Status": "Pending Adoption",
       "InFoster": true,
-      "CurrentWeightPounds": "7.8",
+      "CurrentWeightPounds": "9.2",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -3942,7 +3817,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797015553"
+      "LastUpdatedUnixTime": "1797210044"
     },
     {
       "ID": "763",
