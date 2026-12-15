@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:35:34Z",
+  "updated": "2026-12-15T03:01:29Z",
   "animals": [
     {
       "ID": "3458",
@@ -2357,6 +2357,24 @@
       "Status": "Available",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-14T06:35:34Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3762",
+      "Name": "Dodger",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c8b62216d130e52a7e8adebd95517d4b/684c71d38440731d2386b4ef0c23f56d.jpeg",
+      "Status": "M&G",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-15T03:01:29Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3767",
+      "Name": "Tilly",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/46400a8fb7b0d6acd8e6421b652917e2/1521c2806d65ed68e0d3818535c3f7db.jpg",
+      "Status": "M&G",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-15T03:01:29Z",
       "status": "pending"
     }
   ]
