@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:01:29Z",
+  "updated": "2026-12-15T23:33:45Z",
   "count": 41,
   "animals": [
     {
@@ -813,7 +813,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796312888"
+      "LastUpdatedUnixTime": "1797357765"
     },
     {
       "ID": "3664",
@@ -2058,158 +2058,6 @@
       "LastUpdatedUnixTime": "1797018816"
     },
     {
-      "ID": "3769",
-      "Internal-ID": "215121705",
-      "Name": "Roscoe",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "50.2",
-      "Size": "Large (60-99)",
-      "Altered": "Yes",
-      "DOBUnixTime": 1480140000,
-      "Age": 120,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8f877234e3766b8a776d1bb25286c618/5da676c51df8b39a849734405fdb28bb.jpg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/8f877234e3766b8a776d1bb25286c618/5da676c51df8b39a849734405fdb28bb.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/01b950687570002cff7d5779d43f48c6/5ce643ee40a838a3573173b5f51cd511.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/7032f874c52e5b0a5bc3fa0c8fbc06d6/adfdfef3b936e9487106b978701ae516.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/bb4aa836bab631aeb53764baaac38c80/c51608f0bccce883fcbbcc71ac6def1c.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a09d75d96afeb7098be4e1f41c9184df/76b99ed216f408a6f9acfa9739f9ccaa.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/c91d159238420b2ff0a0566d018d0b65/7c6906ff2ac3daa6a3ccef381b93cf8f.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/155c9543167a47b11d488f59e898b62a/d337e8bba498641a0ee96fc75feafb17.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/e2c46c0d382308886cdea58d3162b294/c9aea45b08a37c546cb8385148fe9fa8.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/84819707c934bdd705dd510fba78c7bf/5d0c727f82633dd8cd66b01ee6e688f7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/42fd4366e8cdbdb8049cf6cf2fd39a1e/77a383ca50f517d9710bb100cc8d6acd.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/1f5198ceacc1751c42486ec189108566/1b720ab655b70a4d1fb9e0411a184756.jpg"
-      ],
-      "Videos": [],
-      "Breed": "Great Dane/Mixed Breed (Large)",
-      "Color": "Grey/White",
-      "Pattern": "Spotted",
-      "AdoptionFeeGroup": {
-        "Id": 37343,
-        "Name": "Senior (7 years and older)",
-        "Price": 200,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Hi there, I'm Roscoe, and I'm a distinguished senior gentleman ready to meet my forever family! At 10 years young, I recently didn't have the best life, but my foster family is nursing me back to health while I wait for the retirement home of my dreams!\n\nThey say I'm extremely underweight; I've been thoroughly checked out by the vet and there doesn't seem to be anything majorly wrong - other than the normal things that anyone should expect from a senior large-breed dog - but I found myself impounded as a stray and my owners never came back for me. The nice people who had me before I came to Fetch said that if my owners did try to reclaim me, they probably wouldn't have been allowed to/would have been charged with cruelty. :(\n\nI'm currently only about 50 lbs, but I LOVE my meals! I don't have any prescription food or medications at this point - I just need to eat a few extra times a day. Think of it as a \"you snack, I snack\" kind of situation.\n\nMy dietary needs aside, I promise to be a very easygoing companion with a low-energy, snuggle-pup attitude. I'm neutered, housetrained, and crate-trained, I walk well on leash and ride well in the car, and I'm good with both cats and dogs, though I wouldn't mind being an only dog.\n\nThey asked me if I'd ever lived with kids - my current foster home doesn't have any of those - but it seems we're still speaking different languages... But what we do all know is I'm gentle, affectionate, and loyal, I'm ready to be your best friend, and I would LOVE to join you for your holiday festivities!",
-      "LastIntakeUnixTime": "1795709760",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294331",
-          "AttributeName": "Special Dietary needs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "295162",
-          "AttributeName": "Has lived with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634879",
-          "AttributeName": "⚠ Unknown with kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634893",
-          "AttributeName": "Senior dog",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634898",
-          "AttributeName": "✅ Can free roam when humans are gone",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637203",
-          "AttributeName": "Low energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810934",
-          "AttributeName": "Wouldn't mind being an only dog",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797027967"
-    },
-    {
       "ID": "3775",
       "Internal-ID": "215215613",
       "Name": "Moo",
@@ -2264,7 +2112,7 @@
         "Tax": 0,
         "IsVariable": false
       },
-      "Description": "All I Want for Christmas Is… MOO! 🎄🐮❤️\n\nMeet Moo! This adorable 5-month-old pup got the ultimate Christmas miracle! We pulled him from an Alabama shelter just hours before he was scheduled to be euthanized, and now he’s living his best life in Wisconsin! The video included is a very happy pup to be saved and on his way to a better life!  His wiggles are the best! \n\nMoo is a lovable, affectionate little guy who truly wants to make his people happy. He’s working on potty training and crate training and is catching on to new things VERY quickly. He’s eager to learn and would love a family willing to continue helping him grow into the best boy he can be.\n\nMoo has had some great introductions in his foster home:\n\nKids: Initial introductions to his 2- and 3-year-old human grandkids went well. He is still learning that kisses are better than little nibbles!\n\nDogs: He has played nicely with his two resident dogs, ages 4 and 7.\n\nCats: He met the resident cat respectfully through a gate, but his up-close enthusiasm was a little more than she appreciated! With slow introductions, gates, supervision, and crate management, he may learn to live successfully with cats.\n\nMoo loves his toys and enjoys every minute of his newfound freedom. He is still adjusting to crate life. He may bark initially when crated, but he does settle down. Because he’s still learning to be comfortable in his crate, shared-wall living (such as an apartment) may not be the best fit just yet. He slept through the night and is now choosing to relax in his crate so he adapts quickly. \n\nThis sweet boy has been given a second chance at life, and now he’s hoping for his very own forever family.\n\nCould your home be Moo's Christmas miracle? All he wants for Christmas is a family to love, a few toys to play with, and a lifetime of happily ever after! 🎅🐾",
+      "Description": "All I Want for Christmas Is… MOO! 🎄🐮❤️\n\nMeet Moo! This adorable 5-month-old pup got the ultimate Christmas miracle! We pulled him from an Alabama shelter just hours before he was scheduled to be euthanized, and now he’s living his best life in Wisconsin! The video included is a very happy pup to be saved and on his way to a better life!  His wiggles are the best! \n\nMoo is a lovable, affectionate little guy who truly wants to make his people happy. He’s working on potty training and crate training and is catching on to new things VERY quickly. He’s eager to learn and would love a family willing to continue helping him grow into the best boy he can be.\n\nMoo has had some great introductions in his foster home:\n\nKids: Initial introductions to his 10-,2- and 3-year-old human grandkids went well. He is still learning that kisses are better than little nibbles! \n\nDogs: He has played nicely with his two resident dogs, ages 4 and 7. He is learning to be respectful when they do not want to play.\n\nCats: He met the resident cat respectfully through a gate, but his up-close enthusiasm was a little more than she appreciated! With slow introductions, gates, supervision, and crate management, he may learn to live successfully with cats.\n\nMoo loves his toys and enjoys every minute of his newfound freedom. He is still adjusting to crate life. He may bark initially when crated, but he does settle down. Because he’s still learning to be comfortable in his crate, shared-wall living (such as an apartment) may not be the best fit just yet. He sleeps through the night and is now choosing to relax in his crate so he adapts quickly. \n\nThis sweet boy has been given a second chance at life, and now he’s hoping for his very own forever family.\n\nCould your home be Moo's Christmas miracle? All he wants for Christmas is a family to love, a few toys to play with, and a lifetime of happily ever after! 🎅🐾",
       "LastIntakeUnixTime": "1796998925",
       "Attributes": [
         {
@@ -2283,6 +2131,11 @@
           "Publish": "Yes"
         },
         {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "524022",
           "AttributeName": "Has lived with dogs",
           "Publish": "Yes"
@@ -2290,6 +2143,11 @@
         {
           "Internal-ID": "634880",
           "AttributeName": "⚠ Unknown with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
           "Publish": "Yes"
         },
         {
@@ -2323,7 +2181,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797169253"
+      "LastUpdatedUnixTime": "1797345926"
     },
     {
       "ID": "3776",
@@ -2654,8 +2512,14 @@
       "AdoptionFeeGroup": null,
       "Description": "",
       "LastIntakeUnixTime": "1796998774",
-      "Attributes": [],
-      "LastUpdatedUnixTime": "1797288393"
+      "Attributes": [
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797348290"
     },
     {
       "ID": "3727",
@@ -3349,6 +3213,158 @@
         }
       ],
       "LastUpdatedUnixTime": "1797206551"
+    },
+    {
+      "ID": "3769",
+      "Internal-ID": "215121705",
+      "Name": "Roscoe",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "50.2",
+      "Size": "Large (60-99)",
+      "Altered": "Yes",
+      "DOBUnixTime": 1480140000,
+      "Age": 120,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8f877234e3766b8a776d1bb25286c618/5da676c51df8b39a849734405fdb28bb.jpg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/8f877234e3766b8a776d1bb25286c618/5da676c51df8b39a849734405fdb28bb.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/01b950687570002cff7d5779d43f48c6/5ce643ee40a838a3573173b5f51cd511.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/7032f874c52e5b0a5bc3fa0c8fbc06d6/adfdfef3b936e9487106b978701ae516.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/bb4aa836bab631aeb53764baaac38c80/c51608f0bccce883fcbbcc71ac6def1c.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/a09d75d96afeb7098be4e1f41c9184df/76b99ed216f408a6f9acfa9739f9ccaa.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/c91d159238420b2ff0a0566d018d0b65/7c6906ff2ac3daa6a3ccef381b93cf8f.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/155c9543167a47b11d488f59e898b62a/d337e8bba498641a0ee96fc75feafb17.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/e2c46c0d382308886cdea58d3162b294/c9aea45b08a37c546cb8385148fe9fa8.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/84819707c934bdd705dd510fba78c7bf/5d0c727f82633dd8cd66b01ee6e688f7.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/42fd4366e8cdbdb8049cf6cf2fd39a1e/77a383ca50f517d9710bb100cc8d6acd.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/1f5198ceacc1751c42486ec189108566/1b720ab655b70a4d1fb9e0411a184756.jpg"
+      ],
+      "Videos": [],
+      "Breed": "Great Dane/Mixed Breed (Large)",
+      "Color": "Grey/White",
+      "Pattern": "Spotted",
+      "AdoptionFeeGroup": {
+        "Id": 37343,
+        "Name": "Senior (7 years and older)",
+        "Price": 200,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Hi there, I'm Roscoe, and I'm a distinguished senior gentleman ready to meet my forever family! At 10 years young, I recently didn't have the best life, but my foster family is nursing me back to health while I wait for the retirement home of my dreams!\n\nThey say I'm extremely underweight; I've been thoroughly checked out by the vet and there doesn't seem to be anything majorly wrong - other than the normal things that anyone should expect from a senior large-breed dog - but I found myself impounded as a stray and my owners never came back for me. The nice people who had me before I came to Fetch said that if my owners did try to reclaim me, they probably wouldn't have been allowed to/would have been charged with cruelty. :(\n\nI'm currently only about 50 lbs, but I LOVE my meals! I don't have any prescription food or medications at this point - I just need to eat a few extra times a day. Think of it as a \"you snack, I snack\" kind of situation.\n\nMy dietary needs aside, I promise to be a very easygoing companion with a low-energy, snuggle-pup attitude. I'm neutered, housetrained, and crate-trained, I walk well on leash and ride well in the car, and I'm good with both cats and dogs, though I wouldn't mind being an only dog.\n\nThey asked me if I'd ever lived with kids - my current foster home doesn't have any of those - but it seems we're still speaking different languages... But what we do all know is I'm gentle, affectionate, and loyal, I'm ready to be your best friend, and I would LOVE to join you for your holiday festivities!",
+      "LastIntakeUnixTime": "1795709760",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294331",
+          "AttributeName": "Special Dietary needs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "295162",
+          "AttributeName": "Has lived with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634879",
+          "AttributeName": "⚠ Unknown with kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634893",
+          "AttributeName": "Senior dog",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637203",
+          "AttributeName": "Low energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "810934",
+          "AttributeName": "Wouldn't mind being an only dog",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797346188"
     },
     {
       "ID": "3745",
