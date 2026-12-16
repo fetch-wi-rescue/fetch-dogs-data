@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:43:06Z",
+  "updated": "2026-12-16T20:06:27Z",
   "animals": [
     {
       "ID": "3458",
@@ -2384,6 +2384,33 @@
       "Status": "Not available",
       "reason": "other",
       "disappearedDate": "2026-12-16T10:43:06Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3632",
+      "Name": "Turtle",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2551c21af29a59f00d2f99a74bd52224/b31da7718da9bde286ce5906c6511fc2.jpg",
+      "Status": "Available",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-16T20:06:27Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3745",
+      "Name": "Chopper",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2b701e1d64c92299e7afbc0800c21ef7/e84ec9b1cbcadcfbccc97fb087691103.jpeg",
+      "Status": "Pending Adoption",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-16T20:06:27Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3753",
+      "Name": "Lexi",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
+      "Status": "Pending Adoption",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-16T20:06:27Z",
       "status": "pending"
     }
   ]

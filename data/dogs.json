@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T10:43:06Z",
-  "count": 40,
+  "updated": "2026-12-16T20:06:26Z",
+  "count": 37,
   "animals": [
     {
       "ID": "2582",
@@ -495,196 +495,6 @@
       "LastUpdatedUnixTime": "1796910082"
     },
     {
-      "ID": "3632",
-      "Internal-ID": "214068750",
-      "Name": "Turtle",
-      "LitterGroupId": 9549437,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "35",
-      "Size": "Medium (25-59)",
-      "Altered": "Yes",
-      "DOBUnixTime": 1769184489,
-      "Age": 10,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2551c21af29a59f00d2f99a74bd52224/b31da7718da9bde286ce5906c6511fc2.jpg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/2551c21af29a59f00d2f99a74bd52224/b31da7718da9bde286ce5906c6511fc2.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/4022cd52316d5af69f51dadd9ed68f4a/7027bdc09b3332fd6fa60e3cea06770b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/d0a7f7aa0539cf3da7a51bdac8976244/5fbeb4e3b49d568607db2957fb912a14.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/0eaf9d10554e41f7db674a32ab02f99a/ed4652020cfa753f2c17c9d8ae59ddee.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1d0e2f9219501d5a569fcff68709fa4d/6be456d022c4cd689491f1104ac5fc80.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f4cf643b8398ef9e9e30bc6e1d9de4e5/4d9308d41bd05703adc49b351b129335.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/037bdeeef44f7c0ece2e85293b26b8b9/c1c745c4c22337ec1e30e66a2dcc6207.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6daa0a559bdd3b2674a603338486fdec/f2bcc806658c43fc2e5de0ba89a51f54.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/46fcc070731bb9b9e60c00b706d9b467/b6eaf48fb449c576e5275037c79d20a5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7383c96748b7afeb657730bd190845ee/563bca3590a8d99ec1bbaccf06815c04.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/319dc1feaf995c5132931b312449452c/c71f4ff8ff98b2c91f4b078952e553e3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/608d4279c5dfe1a803e158ccb4aac4e1/0f5b63b4ffa89f4090ae92222480b070.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/35604d8c6c00a3f284fc9c172c1f4422/ea39fc1505bc5ebaaff12694ac296a37.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b1e7cc0fe56b49d9fc4a26616c97f344/2c9394ffe7391d1942f838e9216521c1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7a88803d370737592c00ae05133b3c35/e6b62eaebd4043a18d831dd9d10afaef.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a5ff567457409869bf6e7f78c051a064/d3a35b78c432ddcf6ac2d573d338fcd4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/170ab777bc09a9c86df8aa13ffd0963f/7b26b8aef52e576ba820abeb9517fdba.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b4e396b9b52d98f6819369f7fdf080c4/20b4029e0b5cbc2652ccca7c51272962.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8e3f69ff81e7bdb056b8b1dc7c06a8ec/67b5f4e6b2ba9cfe3ffa692b841572b8.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/0208820f045d07b014e50662706791b8/c9f1f14d500a54fb65b2ab6c7385e718.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/f5048c2351e065bf01aa9baa5c6e53c3/a644c365bba6c37436f9d51e96b6c084.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/f8e7c19597bba09feb2781ec8cba8516/ed131cce0c116b95c0ec6a4fb067ea4f.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/f3af375c4d5d5f51f9921cfcab953c76/35e8a5451d7036c7cebfdc6d141b1468.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/40a775538f951a67aac329d390c11405/9eefc401ca65feba977ab65c5c13771d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/7472ebda9b8955e94ec6a4111398fced/078b71b107a767ccc4886589a126d9c2.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/3ec9a973c4b8f0629ee98ff1fa5fb239/3eaa702a4faca7a2877d1f0e3db86b5f.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/d3b430b1d9c5e8e047e479651140d4e9/b14c1dfbea377a4664b9aeac902e2287.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/d7f2994299595c86203d743f9147cb84/a839f48328c29cdd1b88ccf2fd98da9d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/2ea0ffb33cfb17fef26c8684dcf4fe14/87710d680a4c3b3a7690c65a920b5f94.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/cd5807df0da2edcbbb622fa0a3def9f5/52719e684ce17e0c558f94ca161ead7b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/c0905fce53e91a3a026a96faf58b6c1c/4aa4c4f3c84077c317d5c0fe66dcb339.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/50062c3765dfa565892cd2420c806c72/c6c9df66a1740815ca391ee1fac1ec5e.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/6bbe052ec685fd82f12e26cc8d0a9221/c18a97b0b82c1e31aaf5530537ee35d9.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/edc244e230fcdfd38d708c6905638f06/f59265aa9084c3f7fd6ea084916cd0cc.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a6dafaa83cb0efd08ae51e8b98a9dcbf/74311fb8413d7700a3d2a4445f984f0d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/229658d0baaf7de5ac5e4da8eb525c16/49cbdb5ea0424a56d28789bc664754e2.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/103618430574f0f21b30817fbd23cbb1/f40c271356944878b650d3d6511f3351.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/9a7ff8dea6e308effdc68ee4db466caf/2a002547c142e2258823ea8a2073a632.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/fe4d80144eea64e05a9a4bbb6ef880ff/37594db3e1dbd469b17993dfe73f92f6.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/e5beb8fae16a33a73ea7a92055bca8eb/4d76ca4d5b04794fbeace26bb9c55a6a.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b4eba43781bcdb4557c10ba64ce23b60/3ebb608242fcb141f0a2647fc5ad8f5b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/560a5f995169ba26c67e818221d20224/b0629c78fb167f0f00f46b3be769c914.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/099c01ae07432149350d1c1f744aae84/bb75f05173d9c5db1665e9abee167a5d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/be93d47b04ba5dedaf1f7fb77c430970/1ce6b04113fe08f425b066ecdbb7efcb.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/61e5d7df60f53d7c8e6a77d31fe4c729/5510e4348bd77e4a140139fd43699ac7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b9f97adf9d1e2e349b30181248d59a55/311ae5d95dee5171588dfa4ab6c3725a.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/6a48e2ba20e137839d4d573e75445e38/62870dadc7149588df387a7d7d66e349.jpg"
-      ],
-      "Videos": [
-        {
-          "VideoId": "8mKQSkvYQ0I",
-          "EmbedUrl": "//www.youtube.com/embed/8mKQSkvYQ0I?rel=0&wmode=opaque&controls=1&showinfo=0&enablejsapi=1&origin=https%3A%2F%2Fnew.shelterluv.com",
-          "YoutubeUrl": "https://www.youtube.com/watch?v=8mKQSkvYQ0I",
-          "ThumbUrl": "https://img.youtube.com/vi/8mKQSkvYQ0I/0.jpg"
-        }
-      ],
-      "Breed": "Terrier, American Staffordshire/Boxer",
-      "Color": "Apricot",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Turtle’s story began in a rural Alabama shelter, where he and his nine siblings were rescued together. One by one, each pup found a home… except Turtle. While his brothers and sisters have all been adopted, Turtle is still patiently waiting for the family who will finally see him.\n\nTurtle is a joyful, toy‑loving sweetheart with a wonderful foundation of training. He is crate trained, house trained, walks nicely on a leash in familiar places, rides beautifully in the car, and has yet to meet a toy he doesn’t love. He’s currently thriving in a multi‑dog foster home, where he enjoys companionship, playtime, and the comfort of having another dog nearby.\n\nBecause Turtle was briefly adopted as an only dog and did not thrive, he must have a canine companion in his forever home. He gains confidence from other dogs and feels most secure with a buddy by his side. He’s not just dog‑friendly - he’s a dog who needs another dog to be his best self.\n\nIf you’ve been considering adopting two dogs together, Turtle and Kyle (https://fetchwi.org/dog#kyle) are currently sharing the same foster home and would make a fantastic duo. They aren’t a bonded pair, but they coexist beautifully, complement each other’s personalities, and would transition smoothly into a forever home together.\n\nTurtle has waited so long that he’s ready for a family who understands his gentle heart, his need for a dog companion, and his desire to finally be someone’s forever.",
-      "LastIntakeUnixTime": "1784675463",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "295162",
-          "AttributeName": "Has lived with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296945",
-          "AttributeName": "✅ Good with older kids (12+)",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634882",
-          "AttributeName": "✅ Attends Doggy Daycare",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810933",
-          "AttributeName": "Would prefer a doggo sibling",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "810935",
-          "AttributeName": "Has lived with kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "811189",
-          "AttributeName": "⚠ Needs another dog in the home",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796347343"
-    },
-    {
       "ID": "3644",
       "Internal-ID": "214152752",
       "Name": "Cain",
@@ -825,7 +635,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "72",
+      "CurrentWeightPounds": "70.6",
       "Size": "Large (60-99)",
       "Altered": "Unknown",
       "DOBUnixTime": 1660145419,
@@ -901,7 +711,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797020485"
+      "LastUpdatedUnixTime": "1797427867"
     },
     {
       "ID": "3737",
@@ -2067,10 +1877,9 @@
       "Altered": "Yes",
       "DOBUnixTime": 1784047990,
       "Age": 5,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/55cf9f2254a57a5151ac6181ea6b8fd6/8dd77d5efe4e14ee9c2f0f6f5deb3df7.jpeg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c4aa11938baa7397a69853afc7a38e94/0375198954b01e0a176bc76d53de21fe.jpeg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/55cf9f2254a57a5151ac6181ea6b8fd6/8dd77d5efe4e14ee9c2f0f6f5deb3df7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/057741ce618afd8c8e3bbecf27cedc02/e98c12848b7488b1118a9af134378137.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/c4aa11938baa7397a69853afc7a38e94/0375198954b01e0a176bc76d53de21fe.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/b3fabe6eef797a726de3517688ea2083/a4b1a9351a21b88ba544f2b98354fcbe.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/814a4469060bdba44dc1f0b20fdbffd4/4c6c676aeadb8521c8a7de73c64797c4.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/300ccfef17eef1b5a7a78bc6e9d61a2b/95ab80db9babb02976214baa4b4d8d62.jpeg",
@@ -2081,12 +1890,15 @@
         "https://new-s3.shelterluv.com/profile-pictures/b6a95307bae1977fdfdf9ba009555e38/bbeb581ca0d2f195a8968b6bb5bf7cef.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/2ac5c7a03f5f127ed303b629818347fe/d5232f3b0be761c12a848653cda8c6cd.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/495f6ed547b65e3c7587bfdfb3cc7d0c/fc76d26850292443519b7439b5a132cf.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/55cf9f2254a57a5151ac6181ea6b8fd6/8dd77d5efe4e14ee9c2f0f6f5deb3df7.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/4949fd6861e8ba115239f8bf6f3ba9cb/4665451cd5f524e9ce7f0b82dd936779.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/b6d944934e725b9e35f820e017e2e968/b5ea69ace14463fe27c50cba4de7e0dd.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/42c152107060af2676347f5a9b73c503/0d9f34bbb0e0b7e5608ad0ba7fa5194d.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/eac2e7d86646f63cf68df9843dbc00c4/9eaaf82008fbb4abbbc975a4f2d6a2c7.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/7d4569c86824f5465cf0c6811555d996/38461c9cf3fec24116c8ba90631c162f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/525ae9f213c4694166a74f8c63ef1e52/1816ab4b0f0cdc860426c6969e50ac20.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/525ae9f213c4694166a74f8c63ef1e52/1816ab4b0f0cdc860426c6969e50ac20.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f86f11be45b4d178238307ba736555a2/fe403f2cd2d90878cbcfca181f37e117.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3cd56a2811f2c74475851bf6c03e7f66/a6210ef7a934879d03230b5615764033.jpeg"
       ],
       "Videos": [
         {
@@ -2176,7 +1988,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797345926"
+      "LastUpdatedUnixTime": "1797435339"
     },
     {
       "ID": "3776",
@@ -2834,7 +2646,7 @@
       "Size": "Large (60-99)",
       "Altered": "Yes",
       "DOBUnixTime": 1781637566,
-      "Age": 5,
+      "Age": 6,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/504b6e181f2d4b015cc56fda9629d0e9/d820ec03abdc189dba1c10f38cb8460b.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/504b6e181f2d4b015cc56fda9629d0e9/d820ec03abdc189dba1c10f38cb8460b.jpeg",
@@ -3305,82 +3117,6 @@
       "LastUpdatedUnixTime": "1797346188"
     },
     {
-      "ID": "3745",
-      "Internal-ID": "214847680",
-      "Name": "Chopper",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Pending Adoption",
-      "InFoster": true,
-      "CurrentWeightPounds": "9.3",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2b701e1d64c92299e7afbc0800c21ef7/e84ec9b1cbcadcfbccc97fb087691103.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/2b701e1d64c92299e7afbc0800c21ef7/e84ec9b1cbcadcfbccc97fb087691103.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3cd3c22a2187e92e2adeb5da470ee2c0/410a4099d0ca46c396dfe212bb793591.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a3abc0e71fe0c934bb5a3afb9d9c5b1c/f45e5ebd1e6577f0132f7565fb7ab57f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cf07bd2ccf287820d16e2772a2d3a64a/976dc857597269b4daffc287d8970bb7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/eb0587b806d923a5b1a95d278bc1648c/8fd5846d6bbf90fdfb59aba25ec2a346.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Chopper\n\nMeet Chopper! This handsome German Shepherd mix puppy is ready to find his forever family. Chopper is a playful little guy who loves exploring the world, chasing toys, and making new friends. He's curious about everything and always eager to see what's around the next corner. When playtime is over, Chopper is happy to curl up for belly rubs and a nap. With his smart mind and loving heart, he's sure to grow into a loyal best friend.  Chopper will be ready to head home on December 18th and can't wait to find an active family ready to share adventures, learning opportunities, and endless love.  🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797390478"
-    },
-    {
       "ID": "3752",
       "Internal-ID": "214847695",
       "Name": "Layka",
@@ -3457,85 +3193,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1797390819"
-    },
-    {
-      "ID": "3753",
-      "Internal-ID": "214847696",
-      "Name": "Lexi",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Pending Adoption",
-      "InFoster": true,
-      "CurrentWeightPounds": "9.2",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e024eeba97fe0bbb26ea087c49e68fe2/104ae41cf617644bacd818f877e8f7e2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/aba93e319293f0a35a4a2b22d5473e91/416b3ed95451a3f06ef98384c7275817.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9ba4d9ed3c3ec2aad6c181a44d27c502/76c334d9f2190c8ca6b727ad4d20f6b2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ae33fa49cce5b70c9bf34974c88081c7/f18afb090dc37cb39d96cb2709aea0dc.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ee103888cc192ed047a29ea9b6407e40/976154ea8910ebcd2c8d7ca1ad204cbe.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a98465af96ad89eb76fb4a2740114860/837c1f24a610d220940b73b033446241.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/57c085ae29b1eb6609c42739a0aa3657/389c06bde7666622889c95b9f26d2a04.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Lexi\n\nIntroducing Lexi, a gorgeous German Shepherd mix puppy with a bright future ahead of her. Lexi is curious, intelligent, and always ready to learn something new. She loves playing with her siblings and exploring the world around her, but she's just as happy snuggled up beside her favorite people. Lexi is searching for a loving home where she can continue growing, learning, and sharing her sweet personality with her forever family.  Lexi will be ready for her forever family on December 18th and dreams of a home where she can build lasting bonds, learn new things, and be loved every day of her life. 🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797390653"
     },
     {
       "ID": "763",
