@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:01:29Z",
+  "updated": "2026-12-16T10:43:06Z",
   "animals": [
     {
       "ID": "3458",
@@ -2375,6 +2375,15 @@
       "Status": "M&G",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-15T03:01:29Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3727",
+      "Name": "Oscar",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/97e16b2a409cfe4dd782068068a53fcd/102d8f7961fdee2a4380534d4a4a57ba.jpeg",
+      "Status": "Not available",
+      "reason": "other",
+      "disappearedDate": "2026-12-16T10:43:06Z",
       "status": "pending"
     }
   ]

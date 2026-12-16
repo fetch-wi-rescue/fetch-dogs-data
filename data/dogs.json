@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T23:33:45Z",
-  "count": 41,
+  "updated": "2026-12-16T10:43:06Z",
+  "count": 40,
   "animals": [
     {
       "ID": "2582",
@@ -379,7 +379,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795054650"
+      "LastUpdatedUnixTime": "1797377727"
     },
     {
       "ID": "3592",
@@ -1119,11 +1119,6 @@
           "Publish": "No"
         },
         {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
           "Internal-ID": "702285",
           "AttributeName": "FP:  Kelsa",
           "Publish": "No"
@@ -1134,7 +1129,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797276949"
+      "LastUpdatedUnixTime": "1797380681"
     },
     {
       "ID": "3744",
@@ -2522,63 +2517,6 @@
       "LastUpdatedUnixTime": "1797348290"
     },
     {
-      "ID": "3727",
-      "Internal-ID": "214732436",
-      "Name": "Oscar",
-      "LitterGroupId": 9606924,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "0.8047",
-      "Size": "Small (0-24)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1790658000,
-      "Age": 2,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/97e16b2a409cfe4dd782068068a53fcd/102d8f7961fdee2a4380534d4a4a57ba.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/97e16b2a409cfe4dd782068068a53fcd/102d8f7961fdee2a4380534d4a4a57ba.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fd60f28d175544f31a54295b29fd47e5/ca36aa22a0a56b43d4238ab1d837fced.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b189f296c1f2a558cd619ae4b1606fd6/80ca88c9a75e06eb53622fafb5a7103b.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Chihuahua/Mix",
-      "Color": "Tan/White",
-      "Pattern": "None",
-      "AdoptionFeeGroup": null,
-      "Description": "Meet Oscar!\n\nOscar is a 7-week-old chihuahua mix with a big, friendly personality and a wagging tail for everyone he meets. He's usually the first to trot over and say hello, happy to chase a toy one minute and settle into a warm lap the next. Confident, playful, and affectionate, Oscar is a tiny pup with a whole lot of heart — and he's ready to find a lap to call his own.\n\nIf you're looking for a pint-sized companion to grow alongside, Oscar might be your perfect match.",
-      "LastIntakeUnixTime": "1791744780",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "715250",
-          "AttributeName": "NPOG pup",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1796933786"
-    },
-    {
       "ID": "3758",
       "Internal-ID": "214968201",
       "Name": "Milo",
@@ -2892,7 +2830,7 @@
       "Sex": "Male",
       "Status": "Not available",
       "InFoster": true,
-      "CurrentWeightPounds": "28",
+      "CurrentWeightPounds": "42.6",
       "Size": "Large (60-99)",
       "Altered": "Yes",
       "DOBUnixTime": 1781637566,
@@ -2930,7 +2868,7 @@
       "Description": "",
       "LastIntakeUnixTime": "1796998736",
       "Attributes": [],
-      "LastUpdatedUnixTime": "1797113898"
+      "LastUpdatedUnixTime": "1797389712"
     },
     {
       "ID": "3579",
@@ -3440,7 +3378,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797210127"
+      "LastUpdatedUnixTime": "1797390478"
     },
     {
       "ID": "3752",
@@ -3518,7 +3456,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797210329"
+      "LastUpdatedUnixTime": "1797390819"
     },
     {
       "ID": "3753",
@@ -3597,7 +3535,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797210044"
+      "LastUpdatedUnixTime": "1797390653"
     },
     {
       "ID": "763",
