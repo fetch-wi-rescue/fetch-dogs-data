@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:39:45Z",
+  "updated": "2026-12-17T14:46:40Z",
   "count": 37,
   "animals": [
     {
@@ -2747,7 +2747,7 @@
       "Sex": "Female",
       "Status": "Not available",
       "InFoster": true,
-      "CurrentWeightPounds": "",
+      "CurrentWeightPounds": "20.4",
       "Size": "Small (0-24)",
       "Altered": "Unknown",
       "DOBUnixTime": 1765692000,
@@ -2835,14 +2835,9 @@
           "Internal-ID": "637202",
           "AttributeName": "Medium energy",
           "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "810933",
-          "AttributeName": "Would prefer a doggo sibling",
-          "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797466059"
+      "LastUpdatedUnixTime": "1797518537"
     },
     {
       "ID": "3579",
@@ -3004,7 +2999,7 @@
       "Sex": "Female",
       "Status": "M&G",
       "InFoster": true,
-      "CurrentWeightPounds": "28",
+      "CurrentWeightPounds": "27.6",
       "Size": "",
       "Altered": "Yes",
       "DOBUnixTime": 1691470800,
@@ -3124,7 +3119,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797206551"
+      "LastUpdatedUnixTime": "1797513959"
     },
     {
       "ID": "3769",
