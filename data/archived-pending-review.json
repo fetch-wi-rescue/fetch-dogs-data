@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:06:27Z",
+  "updated": "2026-12-17T01:29:26Z",
   "animals": [
     {
       "ID": "3458",
@@ -2411,6 +2411,15 @@
       "Status": "Pending Adoption",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-16T20:06:27Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3752",
+      "Name": "Layka",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5f4dff219dcebd65ebce1cfc158c39f9/925fc5e0bb05e9d0730a12038aa7c9ae.jpeg",
+      "Status": "Pending Adoption",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-17T01:29:26Z",
       "status": "pending"
     }
   ]

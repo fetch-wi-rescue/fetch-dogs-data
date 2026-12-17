@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:06:26Z",
+  "updated": "2026-12-17T01:29:26Z",
   "count": 37,
   "animals": [
     {
@@ -1863,6 +1863,102 @@
       "LastUpdatedUnixTime": "1797018816"
     },
     {
+      "ID": "3774",
+      "Internal-ID": "215215608",
+      "Name": "Coco",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "14.8",
+      "Size": "Small (0-24)",
+      "Altered": "Unknown",
+      "DOBUnixTime": 1731440134,
+      "Age": 25,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9a461670e113653afb77b4dc5cb80844/e38fbe676b5c98b827e690a6513bd9a9.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/9a461670e113653afb77b4dc5cb80844/e38fbe676b5c98b827e690a6513bd9a9.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0449984b3e6b431fa3f16cd7d5f70fae/3e9c1b8fa2c0127b266cf06f0a63122d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/30b7714bbdd2e724f99e7e3603076d8a/e40d65fe0e2878b46eafe55ccd778ef2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b34341e423676cea6fa3afc885d297f9/31589152b5232f7b5b272411547e3de9.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dfefb92b2fb494c91edc2094048bf012/5cf4a265e27936a3da8045296fb08c04.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1ca67215c272aaff4f4caf6fbd43bd55/a234a65a2af527b232874f9fb295c0d7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dba20d62bb96a4dd3a16bcfb0b8b153f/d3cd0d42f39344e9e39520acb2c30a29.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Bulldog, French",
+      "Color": "Black/Grey",
+      "Pattern": "Merle",
+      "AdoptionFeeGroup": null,
+      "Description": "Coco is a pint-sized Southern belle with a heart way bigger than she is. This sweet girl came all the way from Alabama, and now she's looking for a family to snuggle up with forever.\n\n💕 Snuggle bug in chief: Coco's favorite place is right next to you. She'll curl up on your lap, tuck in beside you on the couch, and shower you with love whenever she can.\n\n🧥 Fashionista: When the weather turns cold, Coco is ready to bundle up. Sweaters, coats, jackets: she loves getting dressed up and wears every outfit with pride.\n\n🎾 Playtime pro: Coco loves chasing balls and chewing on toys. Toss one her way and watch her go!\n\n💪 Unstoppable spirit: Coco's back legs are a little weak, so she sometimes slips and slides on smooth floors. That doesn't slow her down one bit! A home with rugs or carpet would help her get around, but her can-do attitude is all her own. She has been seen by a Madison vet who said her weakness is likely due to a previous injury and is not degenerative. \n\nCoco does well in a crate, she whines for a few minutes then settles down easily. She has had a few accidents inside, but I'm still learning more about her potty habits.\n\nIf you're looking for a sweet, silly, cuddly companion who'll make every day brighter, Coco might be your girl. 🐶❤️",
+      "LastIntakeUnixTime": "1796998774",
+      "Attributes": [
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296943",
+          "AttributeName": "✅ Good for beginner dog owner",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637203",
+          "AttributeName": "Low energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702281",
+          "AttributeName": "FP:  Jaden",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797457944"
+    },
+    {
       "ID": "3775",
       "Internal-ID": "215215613",
       "Name": "Moo",
@@ -2288,47 +2384,6 @@
       "LastUpdatedUnixTime": "1797115623"
     },
     {
-      "ID": "3774",
-      "Internal-ID": "215215608",
-      "Name": "Coco",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Medical Hold",
-      "InFoster": true,
-      "CurrentWeightPounds": "18.2",
-      "Size": "Small (0-24)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1731440134,
-      "Age": 25,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9a461670e113653afb77b4dc5cb80844/e38fbe676b5c98b827e690a6513bd9a9.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/9a461670e113653afb77b4dc5cb80844/e38fbe676b5c98b827e690a6513bd9a9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0449984b3e6b431fa3f16cd7d5f70fae/3e9c1b8fa2c0127b266cf06f0a63122d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/30b7714bbdd2e724f99e7e3603076d8a/e40d65fe0e2878b46eafe55ccd778ef2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b34341e423676cea6fa3afc885d297f9/31589152b5232f7b5b272411547e3de9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dfefb92b2fb494c91edc2094048bf012/5cf4a265e27936a3da8045296fb08c04.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1ca67215c272aaff4f4caf6fbd43bd55/a234a65a2af527b232874f9fb295c0d7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dba20d62bb96a4dd3a16bcfb0b8b153f/d3cd0d42f39344e9e39520acb2c30a29.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Bulldog, French",
-      "Color": "Black/Grey",
-      "Pattern": "Merle",
-      "AdoptionFeeGroup": null,
-      "Description": "",
-      "LastIntakeUnixTime": "1796998774",
-      "Attributes": [
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797348290"
-    },
-    {
       "ID": "3758",
       "Internal-ID": "214968201",
       "Name": "Milo",
@@ -2681,6 +2736,113 @@
       "LastIntakeUnixTime": "1796998736",
       "Attributes": [],
       "LastUpdatedUnixTime": "1797389712"
+    },
+    {
+      "ID": "3779",
+      "Internal-ID": "215258044",
+      "Name": "Dottie",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Not available",
+      "InFoster": true,
+      "CurrentWeightPounds": "",
+      "Size": "Small (0-24)",
+      "Altered": "Unknown",
+      "DOBUnixTime": 1765692000,
+      "Age": 12,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c1c0781d87e9399ab8a17777e5ce4f1d/2546f76c9402589c2e499d856b702831.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/c1c0781d87e9399ab8a17777e5ce4f1d/2546f76c9402589c2e499d856b702831.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/551c1556a84e3267bc3020367038d9bf/fc83947a6bb311d0f28a60dc44c74263.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/3054a94e26480cbebbb5cff89ee51808/894cd67cac845a15a5982316ddad69bf.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e37a0e1cf60ef905b9041ec647c59bcc/ab570b00c481c156cff7eca4adf035b3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0dd1af4f6df4e68ab1f8c67757bc4296/fc0957d2dd69f328f8dac77a8b08be8a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/401939542ec400f77099c1e9cfc9bcd2/41106deaa2ab2ec9778dd523c93a57b6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/16dabc223fa4fef3230e2219a279aa9e/1b19d046f17ffc2875b9ed8a3f4d0109.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4fda51488f96ecdddee01e486b3ae05c/f268bc77dbd3e66a5ac1ebb7dc4b884f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/35ae87b2515ffd85ada63407e89cb3f1/d64de33eb93bd5f9335085903896b0e4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bd7d789c91804ea4ebf9188d1029d006/ebcf6f7c85e5f01d6dfdcac9ef72fcf2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ba7139c549c046a8ba61e06dcc879959/059b21e7b120f31e93cd7075a74616ba.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dffd9f878db08396d7434710c7175a9f/7947bac18e64c27019a6196f8378bf88.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bb2cf3267473f99346df3d0eaeb368ac/2b30aaa355ba8b47fb9890fbbae67bb8.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0b527645939f213388babdf6cbcb60bc/6b5dba956ac3755fb43696bba1fba759.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c0cb38e72888be93f3e1aec1d5ea6584/1feeeb2f14e2abb4c2cc4b2d3cad9f63.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/729bab7e94dda99f56f51e4b77662b9e/1167eda695d4d46b82fa9b99184f775b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9c2dd05f775e80f34de72096815347b8/1507b625a49c333de7af867a467947b7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2581725529009bfac478269529346de9/a09e254d6e8176e406dcdf61a36a5aef.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/68669f085c650b182041b30e17cc22d6/c717f42b0fd49b36551fb109849963c6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4f02946cc6e31a30de90077352222777/9a2e2b6b6970a50acd8c8378c2e476b6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3e0dfc0e9319dbbc504070a0ade0435f/b7c54c290dc2860b52af77a8fcb0883c.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Corgi, Pembroke Welsh/Mixed Breed (Small)",
+      "Color": "Apricot/White",
+      "Pattern": "Tick",
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Dottie is a darling little Dachshund mix, estimated to be around 1–2 years old, with a whole lot of love to give! \n\nThis sweet girl came to us from the Osceola area after being found as a stray, believed to have been dumped. Although her past is a bit of a mystery, we know she's had puppies before, and now it's Dottie's turn to be loved and spoiled! \n\nDottie is truly an all-around wonderful little lady! \n\nShe's potty trained, well-mannered, incredibly friendly, and eager to please her people. She's happiest when she's close to her humans, whether that means curling up in a lap for snuggles or soaking up all the affection she can get. She's also dog and cat friendly, making her a lovely companion for a variety of households!\nDottie also enjoys playing, chewing on her favorite bones, and going for walks, in addition to being part of the family.\n\nWhile being crated isn't exactly her favorite thing, she's proven to be respectful in the home and isn't destructive when left out.\n\nDottie is the perfect combination of playful, affectionate, and well-behaved. She's a genuinely lovely little dog who just wants to love her humans and be loved in return.\n\nAfter everything she's been through, this sweet mama deserves a forever home where she can finally be someone's baby. ",
+      "LastIntakeUnixTime": "1797460533",
+      "Attributes": [
+        {
+          "Internal-ID": "296943",
+          "AttributeName": "✅ Good for beginner dog owner",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "810933",
+          "AttributeName": "Would prefer a doggo sibling",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797466059"
     },
     {
       "ID": "3579",
@@ -3115,84 +3277,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1797346188"
-    },
-    {
-      "ID": "3752",
-      "Internal-ID": "214847695",
-      "Name": "Layka",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Pending Adoption",
-      "InFoster": true,
-      "CurrentWeightPounds": "8.8",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5f4dff219dcebd65ebce1cfc158c39f9/925fc5e0bb05e9d0730a12038aa7c9ae.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/5f4dff219dcebd65ebce1cfc158c39f9/925fc5e0bb05e9d0730a12038aa7c9ae.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9c40f96e3af668ad310bb29c718dad99/66bd23867f678bf6abd9c0f66388e207.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0b52ae5e6ffd09eac7b4ffff198e2fb6/61d84f8fa3d0639bf8ba0cc8f346a7a7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/094e00a2ca9e53ce7b7c7fa8ae6911d2/2bce7f0d84772fab7af7eb903c0ad621.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a15fb3ee48803090167344bea53a438b/3303b4a7e469130ee5f8cc2e9ff39ded.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8b6e004979fdbf359965738850276fb9/63dfa11cf276777a50f19a3680472195.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/efa6cd15fd7826f88ec347b0dd6d6fca/4307d6e9b9f29720e47582d0e474a1b4.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Layka\n\nBeautiful Layka is ready to steal some hearts! This German Shepherd mix puppy is sweet, loving, and eager to please. Layka enjoys spending time with people and is always happy to receive pets and cuddles. She has a wonderful balance of playful energy and affectionate charm. Layka is looking for a forever family that will cherish her and help her grow into a confident, loyal companion.  Starting December 18th, Layka will be seeking a forever home filled with affection, positive guidance, and all the love a sweet puppy deserves.  🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797390819"
     },
     {
       "ID": "763",
