@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T14:46:40Z",
-  "count": 37,
+  "updated": "2026-12-17T19:28:46Z",
+  "count": 39,
   "animals": [
     {
       "ID": "2582",
@@ -2489,7 +2489,7 @@
         "Tax": 0,
         "IsVariable": false
       },
-      "Description": "",
+      "Description": "Meet Queenie! Your Future Professional Cuddle Buddy!\nSweet as can be, full of love, and ready to dance her way into your heart!\nQueenie is the sweetest little lap dog you could ever meet! This lovely girl has mastered the art of cuddling and loves snuggling up next to you under a cozy blanket. She might even surprise you by perching on the back of the couch like a cat! And did we mention she’s quite the dancer? 💃\nWhy You'll Love Queenie:\n🐾 Gets along wonderfully with dogs, cats, and children!\n🏡 Housetrained!\n🦮 Walks nicely on a leash.\n💤 Sleeps happily in her crate overnight and while her foster family is at work.\n🌧️ Loves walks in all kinds of weather—even rain and snow!\n❤️ An excellent companion for a first-time dog owner.\n🥰 Professional-level cuddler and certified sweetheart!\n\nA Little About Her Story:\nQueenie had a rough beginning. She was seized from a severely neglectful home in Northern Wisconsin. But despite everything she has been through, she hasn't let her past dim her sweet spirit. She is full of love, affection, and happiness, and now she's ready for the wonderful life she has always deserved.\nHer Dream Home?\nA loving family who will give her cozy blankets, plenty of snuggles, leisurely walks, and a warm spot right next to them on the couch.\nQueenie has so much love to give. Could you be the one to give her the happily-ever-after she deserves? Apply to adopt Queenie today!\n",
       "LastIntakeUnixTime": "1795709760",
       "Attributes": [
         {
@@ -2568,7 +2568,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797173345"
+      "LastUpdatedUnixTime": "1797526941"
     },
     {
       "ID": "3771",
@@ -2838,6 +2838,64 @@
         }
       ],
       "LastUpdatedUnixTime": "1797518537"
+    },
+    {
+      "ID": "3780",
+      "Internal-ID": "215259826",
+      "Name": "Little Max",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Not available",
+      "InFoster": true,
+      "CurrentWeightPounds": "",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1472101200,
+      "Age": 123,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4b66cbea90ff3d24370e4544e9ac9c08/5d08bec918b2a6b0322084adcd31ee33.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/4b66cbea90ff3d24370e4544e9ac9c08/5d08bec918b2a6b0322084adcd31ee33.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Pomeranian",
+      "Color": "Brown/Tan",
+      "Pattern": "None",
+      "AdoptionFeeGroup": null,
+      "Description": "",
+      "LastIntakeUnixTime": "1797521625",
+      "Attributes": [],
+      "LastUpdatedUnixTime": "1797521869"
+    },
+    {
+      "ID": "3781",
+      "Internal-ID": "215259832",
+      "Name": "Hachi",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Not available",
+      "InFoster": true,
+      "CurrentWeightPounds": "",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1421301600,
+      "Age": 143,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f83b9b6598b9e410674167d73967da19/ceceae26034b8e4d426dac4589e7ea01.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/f83b9b6598b9e410674167d73967da19/ceceae26034b8e4d426dac4589e7ea01.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Terrier, Yorkshire, Yorkie",
+      "Color": "Black/Golden",
+      "Pattern": "None",
+      "AdoptionFeeGroup": null,
+      "Description": "",
+      "LastIntakeUnixTime": "1797521679",
+      "Attributes": [],
+      "LastUpdatedUnixTime": "1797521906"
     },
     {
       "ID": "3579",
