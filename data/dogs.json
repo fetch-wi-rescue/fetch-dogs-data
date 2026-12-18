@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:33:29Z",
+  "updated": "2026-12-18T19:23:57Z",
   "count": 39,
   "animals": [
     {
@@ -1083,7 +1083,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "10.8",
+      "CurrentWeightPounds": "11.6",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1172,7 +1172,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797209844"
+      "LastUpdatedUnixTime": "1797616197"
     },
     {
       "ID": "3747",
@@ -1184,7 +1184,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "9.5",
+      "CurrentWeightPounds": "10.6",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1253,7 +1253,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797209789"
+      "LastUpdatedUnixTime": "1797616121"
     },
     {
       "ID": "3748",
@@ -1265,7 +1265,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "9.1",
+      "CurrentWeightPounds": "11",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1349,7 +1349,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797209721"
+      "LastUpdatedUnixTime": "1797616040"
     },
     {
       "ID": "3749",
@@ -1361,7 +1361,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "10",
+      "CurrentWeightPounds": "11.8",
       "Size": "Medium (25-59)",
       "Altered": "Unknown",
       "DOBUnixTime": 1792731600,
@@ -1431,7 +1431,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797209969"
+      "LastUpdatedUnixTime": "1797616277"
     },
     {
       "ID": "3750",
@@ -1443,7 +1443,7 @@
       "Sex": "Female",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "9.1",
+      "CurrentWeightPounds": "11",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1525,7 +1525,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797209904"
+      "LastUpdatedUnixTime": "1797614391"
     },
     {
       "ID": "3751",
@@ -1537,7 +1537,7 @@
       "Sex": "Female",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "8.1",
+      "CurrentWeightPounds": "9.2",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
@@ -1605,7 +1605,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797210258"
+      "LastUpdatedUnixTime": "1797616353"
     },
     {
       "ID": "3764",
@@ -2096,16 +2096,21 @@
       "Sex": "Female",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "5",
+      "CurrentWeightPounds": "6.8",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1793077200,
       "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/cf8104de7fc82e6f0e99f467955b5296/01610f0d342d8d1e06e62fe7a91223e0.jpg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/765a127bf728a87e60dc90d75b35c350/12461d57594c69917e40431433822f87.jpg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/cf8104de7fc82e6f0e99f467955b5296/01610f0d342d8d1e06e62fe7a91223e0.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/765a127bf728a87e60dc90d75b35c350/12461d57594c69917e40431433822f87.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/1366ef835ab8dd9ec90ed5ee6f913710/18f648aa10d62947480691e14f735feb.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/df0bf91bd1590e0653728ebff6d07b0a/5200f34589c438b1053963d01bcf3a57.jpg"
+        "https://new-s3.shelterluv.com/profile-pictures/cf8104de7fc82e6f0e99f467955b5296/01610f0d342d8d1e06e62fe7a91223e0.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/df0bf91bd1590e0653728ebff6d07b0a/5200f34589c438b1053963d01bcf3a57.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/19ccc7219e276956e2165153c69c3b5e/54a354209620118e95564a59a246dc32.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/99118d69f6f69a8fd6e7aa094d111f71/663cc0db51aed858f53b7b7c69688adb.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/0ed9558a29b1c8f8d7cee8039650f1e0/800fc7dc8ee8e7cf5fa2b9aa7e1260f3.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/71300cb0376e93d6a79eeb5dddc477e2/3c0bebb95f00fff74cc9302f0548b722.jpg"
       ],
       "Videos": [],
       "Breed": "Boxer/Mixed Breed (Medium)",
@@ -2183,7 +2188,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797115623"
+      "LastUpdatedUnixTime": "1797621793"
     },
     {
       "ID": "3777",
@@ -2195,7 +2200,7 @@
       "Sex": "Female",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "5.12",
+      "CurrentWeightPounds": "8",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1793077200,
@@ -2283,7 +2288,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797115623"
+      "LastUpdatedUnixTime": "1797615596"
     },
     {
       "ID": "3778",
@@ -2295,7 +2300,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "6.5",
+      "CurrentWeightPounds": "8.6",
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792472400,
@@ -2381,7 +2386,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797115623"
+      "LastUpdatedUnixTime": "1797615528"
     },
     {
       "ID": "3758",
@@ -2752,9 +2757,9 @@
       "Altered": "Unknown",
       "DOBUnixTime": 1765692000,
       "Age": 12,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c1c0781d87e9399ab8a17777e5ce4f1d/2546f76c9402589c2e499d856b702831.jpeg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/1d599bc7dbe2bc178f6009d5e628b93d/0814c225e56dc219825cf128c39dbdc4.jpeg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c1c0781d87e9399ab8a17777e5ce4f1d/2546f76c9402589c2e499d856b702831.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1d599bc7dbe2bc178f6009d5e628b93d/0814c225e56dc219825cf128c39dbdc4.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/551c1556a84e3267bc3020367038d9bf/fc83947a6bb311d0f28a60dc44c74263.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/3054a94e26480cbebbb5cff89ee51808/894cd67cac845a15a5982316ddad69bf.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/e37a0e1cf60ef905b9041ec647c59bcc/ab570b00c481c156cff7eca4adf035b3.jpeg",
@@ -2774,6 +2779,7 @@
         "https://new-s3.shelterluv.com/profile-pictures/2581725529009bfac478269529346de9/a09e254d6e8176e406dcdf61a36a5aef.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/68669f085c650b182041b30e17cc22d6/c717f42b0fd49b36551fb109849963c6.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/4f02946cc6e31a30de90077352222777/9a2e2b6b6970a50acd8c8378c2e476b6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c1c0781d87e9399ab8a17777e5ce4f1d/2546f76c9402589c2e499d856b702831.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/3e0dfc0e9319dbbc504070a0ade0435f/b7c54c290dc2860b52af77a8fcb0883c.jpeg"
       ],
       "Videos": [],
@@ -2837,7 +2843,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797518537"
+      "LastUpdatedUnixTime": "1797610025"
     },
     {
       "ID": "3780",
