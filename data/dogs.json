@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T07:16:28Z",
-  "count": 39,
+  "updated": "2026-12-19T13:27:14Z",
+  "count": 40,
   "animals": [
     {
       "ID": "2582",
@@ -2934,6 +2934,62 @@
         }
       ],
       "LastUpdatedUnixTime": "1797545038"
+    },
+    {
+      "ID": "3782",
+      "Internal-ID": "215270081",
+      "Name": "Remington (Remy)",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Not available",
+      "InFoster": true,
+      "CurrentWeightPounds": "",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1741928400,
+      "Age": 21,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a3fe981c568ceaf6c8881b089d62af23/5d0a89f668bfd48db1659603ca3f0042.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/a3fe981c568ceaf6c8881b089d62af23/5d0a89f668bfd48db1659603ca3f0042.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/20513336acb1fdfc7fcf269ddc4000e9/3e3cd222049bf26f681d056744578f1f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/37e2ad07c63db6b70137118bd87f096e/37a99e8a8d7b0a6485368506ade40f8d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/69a9b3311737b389ce54607d484181ee/0e070db57acf4a562602c6138c8a3892.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2811b96093e8f686422a2cfab14ccf78/d997949734637f07df56246d58af90e1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3a40d3f5eb583ecfef08ba304e6581d1/01033e2ee7e8e329d2e38daf80443d05.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b0b386c7ecbe43b0cd36fe90a5cdd27c/1e80759708a8123ba252c843c0a89a77.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Pyrenees, Great/Retriever, Labrador",
+      "Color": "Golden/White",
+      "Pattern": "None",
+      "AdoptionFeeGroup": null,
+      "Description": "",
+      "LastIntakeUnixTime": "1797685435",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "295162",
+          "AttributeName": "Has lived with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702281",
+          "AttributeName": "FP:  Jaden",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797685969"
     },
     {
       "ID": "3579",
