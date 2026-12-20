@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:29:26Z",
+  "updated": "2026-12-20T03:01:30Z",
   "animals": [
     {
       "ID": "3458",
@@ -2421,6 +2421,15 @@
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-17T01:29:26Z",
       "status": "adopted"
+    },
+    {
+      "ID": "3747",
+      "Name": "Suma",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f0b9fd750498371c14c181aade3826d1/751c6ef70e0443b96a806c4022f2338b.jpeg",
+      "Status": "Available",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-20T03:01:30Z",
+      "status": "pending"
     }
   ]
 }

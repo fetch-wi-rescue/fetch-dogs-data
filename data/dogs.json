@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T23:40:13Z",
-  "count": 40,
+  "updated": "2026-12-20T03:01:30Z",
+  "count": 39,
   "animals": [
     {
       "ID": "2582",
@@ -1175,87 +1175,6 @@
       "LastUpdatedUnixTime": "1797616197"
     },
     {
-      "ID": "3747",
-      "Internal-ID": "214847683",
-      "Name": "Suma",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "10.6",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f0b9fd750498371c14c181aade3826d1/751c6ef70e0443b96a806c4022f2338b.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/f0b9fd750498371c14c181aade3826d1/751c6ef70e0443b96a806c4022f2338b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e5b13e45fbe256468ecf113a32ed94af/baf786d63fbe2e7f125191a68ed2eb35.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f7bed44c25712e1998e8807052f5a552/db9e5ad26366b7327fd0946555b65451.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cf7a598f99f9677c6dcc72e9abee7a44/e8476438b7ef149771d7e6be754808b0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0b1dc446f04f7c8e1799929b13539fe2/8e83c9ee34657ace19686b3f6dbe4f98.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c7d0900bc99e331bbea2016cf40f7081/a4844a620d8d065fd73decf9b91667a8.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b3cf2b9560b95697654d4b4a4f876c4a/ea20d7dda8bdb322dc0630f528bdb03a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fbb10c48fea18dac39bf699229af2d47/d373289941096c17b66999cf7908eb94.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d4994824929b4de8d3a68a5c8cc5a72f/d3bf2c1d44048551b512ae282f5d432b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0091dac991367ddf3ef3d5abc542612c/fd35ce8b2d99521b209392e5d246a485.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Suma\n\nBeautiful Suma is ready to start his next adventure! This German Shepherd mix puppy is full of personality, confidence, and puppy charm. He loves exploring new things and isn't afraid to lead the way. Suma enjoys playtime, cuddles, and making sure he knows what's happening around him. He's a smart little boy who will thrive with a family committed to training, socialization, and plenty of love.  Suma will be available for adoption on December 18th and is hoping for a family that will embrace his playful spirit while helping him become the best dog he can be.  🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797626223"
-    },
-    {
       "ID": "3748",
       "Internal-ID": "214847685",
       "Name": "Rex",
@@ -1525,7 +1444,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797711599"
+      "LastUpdatedUnixTime": "1797727129"
     },
     {
       "ID": "3751",
@@ -3271,7 +3190,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797513959"
+      "LastUpdatedUnixTime": "1797724187"
     },
     {
       "ID": "3769",
