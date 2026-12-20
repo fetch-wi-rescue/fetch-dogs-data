@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:29:21Z",
+  "updated": "2026-12-20T19:29:01Z",
   "count": 39,
   "animals": [
     {
@@ -1072,107 +1072,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1796591169"
-    },
-    {
-      "ID": "3746",
-      "Internal-ID": "214847681",
-      "Name": "Cairo",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "11.6",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ad63a6cf3726e4977a374a853a7ac86d/457eec2851dd299bac2a6c7290ee309b.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/ad63a6cf3726e4977a374a853a7ac86d/457eec2851dd299bac2a6c7290ee309b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ced12d30fe83c83305c76cc00cff1d6e/becc3f74eb45258803b13201f9a6c01e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fe542f5caa03ff902873ca2dd823f5ae/a5fd517dbcb5e65c7c30d4b1b5750a73.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ac4ebcc1181716aaf5f134d1f2f13b5e/1bf12a74b772b2128011b2fc388067b0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/58e5d5a29aebdadacc112d9ed24a3926/c358de68361841dc24c1c6cc7f7979a2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5f74f3b58cbd8be090431d4097cd4924/06dfc5bcc7db32637b56bebd0e35321f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ce94ba28caa3144ec3de241b76105291/2ccb6e5967c90726b7a0f32fb5041285.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d20b78c8d075e72ecfa127ed24fe909d/32cb36309c1353c73a335ac58a0ac2d7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1a0b74243c44b65f517ff2cc724cca74/b0a09bd9ec15801e55b356b49074f984.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8a125765d10e5270344f2c50967483a5/89ee26dc08d31f9e159fdf7c1641ba8f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/841735b640dabae334f6f40cd239dddf/c7ce5acc1935054d4a18d3b4b6d4bcb5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3f7bc0925d3e9fb431f8b6f59b489b35/3bfe989edaee441aa2f45c10e785b9a3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3f6792b36db9791c0ae824d734502ea0/0ea7d99c308c7d523b91c5d3b2f74e25.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/02bff9affa88158b2e11375a3c057b8f/071e17fc88cf0a54a15cff287c5eedec.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f61895ead816443b4ff97bb251511c12/c4ccfd1de8d88342463da57ee0829bad.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black/White",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Cairo\n\nSay hello to Cairo! Cairo is a sweet German Shepherd mix puppy with a gentle personality and soulful eyes that will melt your heart. He enjoys playing with his siblings, meeting new people, and soaking up all the attention he can get. Cairo has a calm, affectionate side and loves being close to his favorite humans. He's looking for a family that will help him learn, grow, and become the amazing companion he's meant to be.  Beginning December 18th, Cairo will be searching for a forever home where patience, kindness, and lots of cuddles help him grow into a confident companion.  🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797780429"
     },
     {
       "ID": "3748",
@@ -2903,6 +2802,33 @@
         }
       ],
       "LastUpdatedUnixTime": "1797704648"
+    },
+    {
+      "ID": "3783",
+      "Internal-ID": "215273556",
+      "Name": "Reese",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Not available",
+      "InFoster": true,
+      "CurrentWeightPounds": "40",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1486620000,
+      "Age": 118,
+      "CoverPhoto": "https://new-s3.shelterluv.com/public/img/profile_photo/default_dog.png",
+      "Photos": [],
+      "Videos": [],
+      "Breed": "Spaniel, American Cocker",
+      "Color": "Brown/Beige",
+      "Pattern": "None",
+      "AdoptionFeeGroup": null,
+      "Description": "",
+      "LastIntakeUnixTime": "1797782419",
+      "Attributes": [],
+      "LastUpdatedUnixTime": "1797784609"
     },
     {
       "ID": "3755",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:01:30Z",
+  "updated": "2026-12-20T19:29:01Z",
   "animals": [
     {
       "ID": "3458",
@@ -2429,6 +2429,15 @@
       "Status": "Available",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-20T03:01:30Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3746",
+      "Name": "Cairo",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ad63a6cf3726e4977a374a853a7ac86d/457eec2851dd299bac2a6c7290ee309b.jpeg",
+      "Status": "Available",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-20T19:29:01Z",
       "status": "pending"
     }
   ]
