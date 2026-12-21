@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T08:12:24Z",
-  "count": 38,
+  "updated": "2026-12-21T18:02:35Z",
+  "count": 37,
   "animals": [
     {
       "ID": "2582",
@@ -1682,6 +1682,124 @@
       "LastUpdatedUnixTime": "1797018816"
     },
     {
+      "ID": "3770",
+      "Internal-ID": "215121706",
+      "Name": "Queenie",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "11.2",
+      "Size": "Small (0-24)",
+      "Altered": "Yes",
+      "DOBUnixTime": 1637906400,
+      "Age": 60,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/641c9c2ad9633301c8fc4b2d44cc387c/63ca322baf056429a7c8f7be9b284083.jpg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/641c9c2ad9633301c8fc4b2d44cc387c/63ca322baf056429a7c8f7be9b284083.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/e343f56926001e3bcbdefe2ac6ffd4cb/e7b13229ce4e3f0b59b55ff5ac94df24.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/e416c94c6fe5e6d2cc4903fdae203119/b629c31fe6e01188a93c3b2b0a3e476e.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/180322e69a298e63521717d463ff52fb/91f0b91ba41f17aaf9b91f08c371f0a6.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/fbe654abc9f64833441b0bf986bb00c8/4013d0540744824a36748b1793270ca2.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/79722635fdaadfbfdd00beddecc99bf8/028acb21da11979d3d77d988aa148d78.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/d59b26b7efa5e2afec9d6d2449975d57/29320537d744f9295d98dd20fe4941a3.jpg"
+      ],
+      "Videos": [],
+      "Breed": "Pomeranian/Mixed Breed (Small)",
+      "Color": "White/Cream",
+      "Pattern": "None",
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Meet Queenie! Your Future Professional Cuddle Buddy!\nSweet as can be, full of love, and ready to dance her way into your heart!\nQueenie is the sweetest little lap dog you could ever meet! This lovely girl has mastered the art of cuddling and loves snuggling up next to you under a cozy blanket. She might even surprise you by perching on the back of the couch like a cat! And did we mention she’s quite the dancer? 💃\nWhy You'll Love Queenie:\n🐾 Gets along wonderfully with dogs, cats, and children!\n🏡 Housetrained!\n🦮 Walks nicely on a leash.\n💤 Sleeps happily in her crate overnight and while her foster family is at work.\n🌧️ Loves walks in all kinds of weather—even rain and snow!\n❤️ An excellent companion for a first-time dog owner.\n🥰 Professional-level cuddler and certified sweetheart!\n\nA Little About Her Story:\nQueenie had a rough beginning. She was seized from a severely neglectful home in Northern Wisconsin. But despite everything she has been through, she hasn't let her past dim her sweet spirit. She is full of love, affection, and happiness, and now she's ready for the wonderful life she has always deserved.\nHer Dream Home?\nA loving family who will give her cozy blankets, plenty of snuggles, leisurely walks, and a warm spot right next to them on the couch.\nQueenie has so much love to give. Could you be the one to give her the happily-ever-after she deserves? Apply to adopt Queenie today!\n",
+      "LastIntakeUnixTime": "1795709760",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "295162",
+          "AttributeName": "Has lived with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "810935",
+          "AttributeName": "Has lived with kids",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797862476"
+    },
+    {
       "ID": "3774",
       "Internal-ID": "215215608",
       "Name": "Coco",
@@ -1776,134 +1894,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1797457944"
-    },
-    {
-      "ID": "3775",
-      "Internal-ID": "215215613",
-      "Name": "Moo",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "15",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1784047990,
-      "Age": 5,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c4aa11938baa7397a69853afc7a38e94/0375198954b01e0a176bc76d53de21fe.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c4aa11938baa7397a69853afc7a38e94/0375198954b01e0a176bc76d53de21fe.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b3fabe6eef797a726de3517688ea2083/a4b1a9351a21b88ba544f2b98354fcbe.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/814a4469060bdba44dc1f0b20fdbffd4/4c6c676aeadb8521c8a7de73c64797c4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/300ccfef17eef1b5a7a78bc6e9d61a2b/95ab80db9babb02976214baa4b4d8d62.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dc740bb4c93bda5964afeb4d8f6b218c/8e464067a884a951bdb1ecb580832cbd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b4a2647d598f8803d80794be70e49242/943204cf86b5cca82269656b7ac01370.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cc975348b958844b0d88f61af961e644/3045cf966ea453bba6f36c208ccd7a00.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3e2a8ebce5e36bd6a14bfe00ba59374c/f2c99994b13848a4ce3dac8655b380d4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b6a95307bae1977fdfdf9ba009555e38/bbeb581ca0d2f195a8968b6bb5bf7cef.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2ac5c7a03f5f127ed303b629818347fe/d5232f3b0be761c12a848653cda8c6cd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/495f6ed547b65e3c7587bfdfb3cc7d0c/fc76d26850292443519b7439b5a132cf.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/55cf9f2254a57a5151ac6181ea6b8fd6/8dd77d5efe4e14ee9c2f0f6f5deb3df7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4949fd6861e8ba115239f8bf6f3ba9cb/4665451cd5f524e9ce7f0b82dd936779.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b6d944934e725b9e35f820e017e2e968/b5ea69ace14463fe27c50cba4de7e0dd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/42c152107060af2676347f5a9b73c503/0d9f34bbb0e0b7e5608ad0ba7fa5194d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/eac2e7d86646f63cf68df9843dbc00c4/9eaaf82008fbb4abbbc975a4f2d6a2c7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7d4569c86824f5465cf0c6811555d996/38461c9cf3fec24116c8ba90631c162f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/525ae9f213c4694166a74f8c63ef1e52/1816ab4b0f0cdc860426c6969e50ac20.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f86f11be45b4d178238307ba736555a2/fe403f2cd2d90878cbcfca181f37e117.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3cd56a2811f2c74475851bf6c03e7f66/a6210ef7a934879d03230b5615764033.jpeg"
-      ],
-      "Videos": [
-        {
-          "VideoId": "WaVcNpNgiq0",
-          "EmbedUrl": "//www.youtube.com/embed/WaVcNpNgiq0?rel=0&wmode=opaque&controls=1&showinfo=0&enablejsapi=1&origin=https%3A%2F%2Fnew.shelterluv.com",
-          "YoutubeUrl": "https://www.youtube.com/watch?v=WaVcNpNgiq0",
-          "ThumbUrl": "https://img.youtube.com/vi/WaVcNpNgiq0/0.jpg"
-        }
-      ],
-      "Breed": "Terrier, Pit Bull/Mixed Breed (Medium)",
-      "Color": "White/Grey",
-      "Pattern": "Spotted",
-      "AdoptionFeeGroup": {
-        "Id": 67207,
-        "Name": "Puppy",
-        "Price": 400,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "All I Want for Christmas Is… MOO! 🎄🐮❤️\n\nMeet Moo! This adorable 5-month-old pup got the ultimate Christmas miracle! We pulled him from an Alabama shelter just hours before he was scheduled to be euthanized, and now he’s living his best life in Wisconsin! The video included is a very happy pup to be saved and on his way to a better life!  His wiggles are the best! \n\nMoo is a lovable, affectionate little guy who truly wants to make his people happy. He’s working on potty training and crate training and is catching on to new things VERY quickly. He’s eager to learn and would love a family willing to continue helping him grow into the best boy he can be.\n\nMoo has had some great introductions in his foster home:\n\nKids: Initial introductions to his 10-,2- and 3-year-old human grandkids went well. He is still learning that kisses are better than little nibbles! \n\nDogs: He has played nicely with his two resident dogs, ages 4 and 7. He is learning to be respectful when they do not want to play.\n\nCats: He met the resident cat respectfully through a gate, but his up-close enthusiasm was a little more than she appreciated! With slow introductions, gates, supervision, and crate management, he may learn to live successfully with cats.\n\nMoo loves his toys and enjoys every minute of his newfound freedom. He is still adjusting to crate life. He may bark initially when crated, but he does settle down. Because he’s still learning to be comfortable in his crate, shared-wall living (such as an apartment) may not be the best fit just yet. He sleeps through the night and is now choosing to relax in his crate so he adapts quickly. \n\nThis sweet boy has been given a second chance at life, and now he’s hoping for his very own forever family.\n\nCould your home be Moo's Christmas miracle? All he wants for Christmas is a family to love, a few toys to play with, and a lifetime of happily ever after! 🎅🐾",
-      "LastIntakeUnixTime": "1796998925",
-      "Attributes": [
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634880",
-          "AttributeName": "⚠ Unknown with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702283",
-          "AttributeName": "FP:  Linda",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810935",
-          "AttributeName": "Has lived with kids",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797435339"
     },
     {
       "ID": "3776",
@@ -2300,120 +2290,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796701087"
-    },
-    {
-      "ID": "3770",
-      "Internal-ID": "215121706",
-      "Name": "Queenie",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "11.2",
-      "Size": "Small (0-24)",
-      "Altered": "Yes",
-      "DOBUnixTime": 1637906400,
-      "Age": 60,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/641c9c2ad9633301c8fc4b2d44cc387c/63ca322baf056429a7c8f7be9b284083.jpg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/641c9c2ad9633301c8fc4b2d44cc387c/63ca322baf056429a7c8f7be9b284083.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/e343f56926001e3bcbdefe2ac6ffd4cb/e7b13229ce4e3f0b59b55ff5ac94df24.jpg"
-      ],
-      "Videos": [],
-      "Breed": "Pomeranian/Mixed Breed (Small)",
-      "Color": "White/Cream",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37341,
-        "Name": "Adult (1-7 years old)",
-        "Price": 350,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Meet Queenie! Your Future Professional Cuddle Buddy!\nSweet as can be, full of love, and ready to dance her way into your heart!\nQueenie is the sweetest little lap dog you could ever meet! This lovely girl has mastered the art of cuddling and loves snuggling up next to you under a cozy blanket. She might even surprise you by perching on the back of the couch like a cat! And did we mention she’s quite the dancer? 💃\nWhy You'll Love Queenie:\n🐾 Gets along wonderfully with dogs, cats, and children!\n🏡 Housetrained!\n🦮 Walks nicely on a leash.\n💤 Sleeps happily in her crate overnight and while her foster family is at work.\n🌧️ Loves walks in all kinds of weather—even rain and snow!\n❤️ An excellent companion for a first-time dog owner.\n🥰 Professional-level cuddler and certified sweetheart!\n\nA Little About Her Story:\nQueenie had a rough beginning. She was seized from a severely neglectful home in Northern Wisconsin. But despite everything she has been through, she hasn't let her past dim her sweet spirit. She is full of love, affection, and happiness, and now she's ready for the wonderful life she has always deserved.\nHer Dream Home?\nA loving family who will give her cozy blankets, plenty of snuggles, leisurely walks, and a warm spot right next to them on the couch.\nQueenie has so much love to give. Could you be the one to give her the happily-ever-after she deserves? Apply to adopt Queenie today!\n",
-      "LastIntakeUnixTime": "1795709760",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "295162",
-          "AttributeName": "Has lived with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810935",
-          "AttributeName": "Has lived with kids",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797526941"
+      "LastUpdatedUnixTime": "1797863724"
     },
     {
       "ID": "3771",
