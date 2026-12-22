@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:02:35Z",
+  "updated": "2026-12-22T00:54:26Z",
   "animals": [
     {
       "ID": "3458",
@@ -2456,6 +2456,15 @@
       "Status": "Available",
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-21T18:02:35Z",
+      "status": "pending"
+    },
+    {
+      "ID": "3770",
+      "Name": "Queenie",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/641c9c2ad9633301c8fc4b2d44cc387c/63ca322baf056429a7c8f7be9b284083.jpg",
+      "Status": "Available",
+      "reason": "likely_adopted",
+      "disappearedDate": "2026-12-22T00:54:26Z",
       "status": "pending"
     }
   ]

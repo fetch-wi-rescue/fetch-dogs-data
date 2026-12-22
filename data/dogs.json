@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T18:02:35Z",
-  "count": 37,
+  "updated": "2026-12-22T00:54:25Z",
+  "count": 36,
   "animals": [
     {
       "ID": "2582",
@@ -1588,7 +1588,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796408730"
+      "LastUpdatedUnixTime": "1797876830"
     },
     {
       "ID": "3768",
@@ -1680,124 +1680,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1797018816"
-    },
-    {
-      "ID": "3770",
-      "Internal-ID": "215121706",
-      "Name": "Queenie",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "11.2",
-      "Size": "Small (0-24)",
-      "Altered": "Yes",
-      "DOBUnixTime": 1637906400,
-      "Age": 60,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/641c9c2ad9633301c8fc4b2d44cc387c/63ca322baf056429a7c8f7be9b284083.jpg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/641c9c2ad9633301c8fc4b2d44cc387c/63ca322baf056429a7c8f7be9b284083.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/e343f56926001e3bcbdefe2ac6ffd4cb/e7b13229ce4e3f0b59b55ff5ac94df24.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/e416c94c6fe5e6d2cc4903fdae203119/b629c31fe6e01188a93c3b2b0a3e476e.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/180322e69a298e63521717d463ff52fb/91f0b91ba41f17aaf9b91f08c371f0a6.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/fbe654abc9f64833441b0bf986bb00c8/4013d0540744824a36748b1793270ca2.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/79722635fdaadfbfdd00beddecc99bf8/028acb21da11979d3d77d988aa148d78.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/d59b26b7efa5e2afec9d6d2449975d57/29320537d744f9295d98dd20fe4941a3.jpg"
-      ],
-      "Videos": [],
-      "Breed": "Pomeranian/Mixed Breed (Small)",
-      "Color": "White/Cream",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37341,
-        "Name": "Adult (1-7 years old)",
-        "Price": 350,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Meet Queenie! Your Future Professional Cuddle Buddy!\nSweet as can be, full of love, and ready to dance her way into your heart!\nQueenie is the sweetest little lap dog you could ever meet! This lovely girl has mastered the art of cuddling and loves snuggling up next to you under a cozy blanket. She might even surprise you by perching on the back of the couch like a cat! And did we mention she’s quite the dancer? 💃\nWhy You'll Love Queenie:\n🐾 Gets along wonderfully with dogs, cats, and children!\n🏡 Housetrained!\n🦮 Walks nicely on a leash.\n💤 Sleeps happily in her crate overnight and while her foster family is at work.\n🌧️ Loves walks in all kinds of weather—even rain and snow!\n❤️ An excellent companion for a first-time dog owner.\n🥰 Professional-level cuddler and certified sweetheart!\n\nA Little About Her Story:\nQueenie had a rough beginning. She was seized from a severely neglectful home in Northern Wisconsin. But despite everything she has been through, she hasn't let her past dim her sweet spirit. She is full of love, affection, and happiness, and now she's ready for the wonderful life she has always deserved.\nHer Dream Home?\nA loving family who will give her cozy blankets, plenty of snuggles, leisurely walks, and a warm spot right next to them on the couch.\nQueenie has so much love to give. Could you be the one to give her the happily-ever-after she deserves? Apply to adopt Queenie today!\n",
-      "LastIntakeUnixTime": "1795709760",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "295162",
-          "AttributeName": "Has lived with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810935",
-          "AttributeName": "Has lived with kids",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797862476"
     },
     {
       "ID": "3774",
@@ -2002,7 +1884,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797809835"
+      "LastUpdatedUnixTime": "1797894810"
     },
     {
       "ID": "3777",
@@ -2555,7 +2437,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797766464"
+      "LastUpdatedUnixTime": "1797885340"
     },
     {
       "ID": "3780",
@@ -2590,12 +2472,12 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702283",
-          "AttributeName": "FP:  Linda",
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797545038"
+      "LastUpdatedUnixTime": "1797885315"
     },
     {
       "ID": "3781",
@@ -2635,12 +2517,12 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702283",
-          "AttributeName": "FP:  Linda",
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797545038"
+      "LastUpdatedUnixTime": "1797885230"
     },
     {
       "ID": "3782",
@@ -2696,7 +2578,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797704648"
+      "LastUpdatedUnixTime": "1797885213"
     },
     {
       "ID": "3783",
