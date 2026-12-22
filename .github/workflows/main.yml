@@ -13,17 +13,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      
+
       - name: Fetch all dogs from ShelterLuv
         env:
           API_KEY: ${{ secrets.SHELTERLUV_API_KEY }}
         run: |
           mkdir -p data
-          
+
           OFFSET=0
           LIMIT=100
           ALL_ANIMALS="[]"
-          
+
           while true; do
             RESPONSE=$(curl -s -H "Authorization: Bearer $API_KEY" \
               "https://new.shelterluv.com/api/v1/animals?status_type=in%20custody&limit=$LIMIT&offset=$OFFSET")
@@ -39,123 +39,180 @@ jobs:
 
             ANIMALS=$(echo "$RESPONSE" | jq '.animals // []')
             HAS_MORE=$(echo "$RESPONSE" | jq -r '.has_more // false')
-            
+
             ALL_ANIMALS=$(echo "$ALL_ANIMALS $ANIMALS" | jq -s 'add')
-            
+
             if [ "$HAS_MORE" != "true" ]; then
               break
             fi
-            
+
             OFFSET=$((OFFSET + LIMIT))
             sleep 1
           done
-          
-          # Filter to dogs only, AND strip sensitive fields
+
+          # Filter to dogs only, AND strip sensitive fields.
+          # NOTE: Internal-ID is kept — it's ShelterLuv's internal numeric id (not PII)
+          # and is required to look a dog's outcome up after it leaves custody.
           DOGS=$(echo "$ALL_ANIMALS" | jq '[.[] | select(.Type == "Dog") | del(.AssociatedPerson, .Microchips, .PreviousIds)]')
           COUNT=$(echo "$DOGS" | jq 'length')
           UPDATED=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
-          
+
           echo "{\"updated\":\"$UPDATED\",\"count\":$COUNT,\"animals\":$DOGS}" | jq '.' > data/dogs-current.json
-          
+
           echo "Fetched $COUNT dogs"
-      
-      - name: Detect disappeared dogs and update archive
+
+      - name: Detect disappeared dogs, look up real outcome, update archive
+        env:
+          API_KEY: ${{ secrets.SHELTERLUV_API_KEY }}
         run: |
+          BASE="https://new.shelterluv.com/api/v1"
+
+          # ShelterLuv post-departure statuses we treat as a CONFIRMED adoption.
+          # These dogs auto-publish to Happy Tails (status "adopted"). Anything not
+          # on this list stays "pending" for a human to confirm — so a transfer,
+          # death, or unknown outcome is NEVER auto-labeled as adopted. When you see
+          # a pending dog whose outcomeStatus is clearly an adoption, add that string
+          # here and it becomes automatic.
+          is_adopted_status () {
+            case "$1" in
+              "Healthy in Home") return 0 ;;
+              *) return 1 ;;
+            esac
+          }
+
           if [ -f data/dogs.json ]; then
             PREV_IDS=$(jq -r '.animals[].ID' data/dogs.json | sort)
             CURR_IDS=$(jq -r '.animals[].ID' data/dogs-current.json | sort)
-            
             DISAPPEARED_IDS=$(comm -23 <(echo "$PREV_IDS") <(echo "$CURR_IDS"))
-            
+
+            if [ ! -f data/archived-pending-review.json ]; then
+              echo '{"updated":"","animals":[]}' > data/archived-pending-review.json
+            fi
+
             if [ -n "$DISAPPEARED_IDS" ]; then
-              echo "Found disappeared dogs:"
-              echo "$DISAPPEARED_IDS"
-              
-              if [ ! -f data/archived-pending-review.json ]; then
-                echo '{"updated":"","animals":[]}' > data/archived-pending-review.json
-              fi
-              
+              echo "Disappeared dogs:"; echo "$DISAPPEARED_IDS"
+
               while IFS= read -r DOG_ID; do
-                if [ -z "$DOG_ID" ]; then continue; fi
-                
-                ALREADY_ARCHIVED=$(jq --arg id "$DOG_ID" '.animals | map(select(.ID == $id)) | length' data/archived-pending-review.json)
-                if [ "$ALREADY_ARCHIVED" -gt 0 ]; then
-                  echo "Dog $DOG_ID already in archive, skipping"
-                  continue
-                fi
-                
-                # Get the dog's last-known data and SLIM IT DOWN to only essentials
-                DOG_DATA=$(jq --arg id "$DOG_ID" '
-                  .animals[] | select(.ID == $id) | {
-                    ID,
-                    Name,
-                    CoverPhoto,
-                    Status
-                  }
-                ' data/dogs.json)
+                [ -z "$DOG_ID" ] && continue
+
+                ALREADY=$(jq --arg id "$DOG_ID" '.animals | map(select(.ID == $id)) | length' data/archived-pending-review.json)
+                if [ "$ALREADY" -gt 0 ]; then echo "Dog $DOG_ID already archived, skipping"; continue; fi
+
+                # Last-known in-custody snapshot (has Internal-ID + the pre-departure photo)
+                DOG_DATA=$(jq --arg id "$DOG_ID" '.animals[] | select(.ID == $id) | {ID, "Internal-ID", Name, CoverPhoto, Status}' data/dogs.json)
+                INTERNAL=$(echo "$DOG_DATA" | jq -r '."Internal-ID" // empty')
+                NAME=$(echo "$DOG_DATA" | jq -r '.Name')
                 LAST_STATUS=$(echo "$DOG_DATA" | jq -r '.Status')
-                
-                case "$LAST_STATUS" in
-                  "Available"|"M&G"|"Boarding"|"Pending Adoption"|"Foster to Adopt")
-                    REASON="likely_adopted"
-                    ;;
-                  "Hospice")
-                    REASON="hospice_passed"
-                    ;;
-                  *)
-                    REASON="other"
-                    ;;
-                esac
-                
-                DISAPPEARED_DATE=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
-                
-                ENRICHED=$(echo "$DOG_DATA" | jq \
-                  --arg reason "$REASON" \
-                  --arg date "$DISAPPEARED_DATE" \
-                  '. + {reason: $reason, disappearedDate: $date, status: "pending"}')
-                
-                jq --argjson dog "$ENRICHED" '.animals += [$dog]' data/archived-pending-review.json > data/archived-pending-review.tmp.json
-                mv data/archived-pending-review.tmp.json data/archived-pending-review.json
-                
-                echo "Archived $DOG_ID (last status: $LAST_STATUS, reason: $REASON)"
+                COVER=$(echo "$DOG_DATA" | jq -r '.CoverPhoto // empty')
+
+                # Look the dog up by Internal-ID to read its real outcome + freshest photo
+                OUTCOME_STATUS=""
+                if [ -n "$INTERNAL" ]; then
+                  RESP=$(curl -s -H "Authorization: Bearer $API_KEY" "$BASE/animals/$INTERNAL")
+                  if echo "$RESP" | jq -e 'type=="object"' >/dev/null 2>&1; then
+                    OUTCOME_STATUS=$(echo "$RESP" | jq -r '.Status // empty')
+                    LIVE_COVER=$(echo "$RESP" | jq -r '.CoverPhoto // empty')
+                    [ -n "$LIVE_COVER" ] && COVER="$LIVE_COVER"
+                  fi
+                  sleep 1
+                fi
+
+                # Classify from the real outcome status; fall back to a guess + review
+                if [ -n "$OUTCOME_STATUS" ] && is_adopted_status "$OUTCOME_STATUS"; then
+                  REVIEW="adopted"; REASON="adopted"
+                else
+                  case "$LAST_STATUS" in
+                    "Available"|"M&G"|"Boarding"|"Pending Adoption"|"Foster to Adopt") REASON="likely_adopted" ;;
+                    "Hospice") REASON="hospice_passed" ;;
+                    *) REASON="other" ;;
+                  esac
+                  REVIEW="pending"
+                fi
+
+                DDATE=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
+                ENTRY=$(jq -n \
+                  --arg ID "$DOG_ID" --arg Internal "$INTERNAL" --arg Name "$NAME" \
+                  --arg Cover "$COVER" --arg LastStatus "$LAST_STATUS" --arg Outcome "$OUTCOME_STATUS" \
+                  --arg reason "$REASON" --arg date "$DDATE" --arg review "$REVIEW" \
+                  '{ID:$ID, "Internal-ID":$Internal, Name:$Name, CoverPhoto:$Cover, Status:$LastStatus, outcomeStatus:$Outcome, reason:$reason, disappearedDate:$date, status:$review}')
+
+                jq --argjson e "$ENTRY" '.animals += [$e]' data/archived-pending-review.json > data/tmp.json && mv data/tmp.json data/archived-pending-review.json
+                echo "Archived $DOG_ID ($NAME): review=$REVIEW, outcomeStatus='$OUTCOME_STATUS', lastStatus='$LAST_STATUS'"
               done <<< "$DISAPPEARED_IDS"
-              
-              UPDATED=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
-              jq --arg updated "$UPDATED" '.updated = $updated' data/archived-pending-review.json > data/archived-pending-review.tmp.json
-              mv data/archived-pending-review.tmp.json data/archived-pending-review.json
             else
               echo "No disappeared dogs"
             fi
-            
-            if [ -f data/archived-pending-review.json ]; then
-              CURRENT_IDS=$(jq -r '.animals[].ID' data/dogs-current.json | sort -u)
-              CURRENT_IDS_JSON=$(echo "$CURRENT_IDS" | jq -R . | jq -s .)
-              
-              jq --argjson currentIds "$CURRENT_IDS_JSON" \
-                '.animals |= map(select(.ID as $id | $currentIds | index($id) | not))' \
-                data/archived-pending-review.json > data/archived-pending-review.tmp.json
-              mv data/archived-pending-review.tmp.json data/archived-pending-review.json
-            fi
+
+            # A dog that comes back into custody is removed from the archive (unchanged)
+            CURRENT_IDS=$(jq -r '.animals[].ID' data/dogs-current.json | sort -u)
+            CURRENT_IDS_JSON=$(echo "$CURRENT_IDS" | jq -R . | jq -s .)
+            jq --argjson currentIds "$CURRENT_IDS_JSON" \
+              '.animals |= map(select(.ID as $id | $currentIds | index($id) | not))' \
+              data/archived-pending-review.json > data/tmp.json && mv data/tmp.json data/archived-pending-review.json
+
+            jq --arg updated "$(date -u +"%Y-%m-%dT%H:%M:%SZ")" '.updated = $updated' \
+              data/archived-pending-review.json > data/tmp.json && mv data/tmp.json data/archived-pending-review.json
           fi
-          
+
           mv data/dogs-current.json data/dogs.json
-      
-      - name: Slim down existing archive entries
+
+      - name: Normalize archive entry shape
         run: |
-          # One-time cleanup: slim down existing archived entries to only essential fields
+          # Keep every entry to a known set of fields (adds Internal-ID + outcomeStatus
+          # for older entries as nulls; the Happy Tails page ignores unknown fields).
           if [ -f data/archived-pending-review.json ]; then
             jq '.animals |= map({
               ID,
+              "Internal-ID",
               Name,
               CoverPhoto,
               Status,
+              outcomeStatus,
               reason,
               disappearedDate,
               status
-            })' data/archived-pending-review.json > data/archived-pending-review.tmp.json
-            mv data/archived-pending-review.tmp.json data/archived-pending-review.json
+            })' data/archived-pending-review.json > data/tmp.json && mv data/tmp.json data/archived-pending-review.json
           fi
-      
+
+      - name: Refresh adopted-dog photos (once daily)
+        env:
+          API_KEY: ${{ secrets.SHELTERLUV_API_KEY }}
+        run: |
+          # The Happy Tails card shows the dog's current CoverPhoto. Adoption photos are
+          # often added AFTER the dog leaves custody, so re-pull the photo for recently
+          # adopted dogs so a later-added photo appears. Runs once/day (~08:00 UTC) and
+          # only for adoptions in the last 180 days, to keep API usage modest.
+          H=$(date -u +%H); M=$(date -u +%M)
+          if [ "$H" != "08" ] || [ "$M" -ge 30 ]; then
+            echo "Outside the daily photo-refresh window; skipping"; exit 0
+          fi
+          [ -f data/archived-pending-review.json ] || exit 0
+
+          BASE="https://new.shelterluv.com/api/v1"
+          CUTOFF=$(date -u -d '180 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          IDS=$(jq -r --arg cutoff "$CUTOFF" \
+            '.animals[] | select(.status=="adopted" and ((."Internal-ID")//"")!="" and (.disappearedDate > $cutoff)) | ."Internal-ID"' \
+            data/archived-pending-review.json)
+
+          CHANGED=0
+          for INTERNAL in $IDS; do
+            RESP=$(curl -s -H "Authorization: Bearer $API_KEY" "$BASE/animals/$INTERNAL")
+            if echo "$RESP" | jq -e 'type=="object"' >/dev/null 2>&1; then
+              NEWCOVER=$(echo "$RESP" | jq -r '.CoverPhoto // empty')
+              if [ -n "$NEWCOVER" ]; then
+                BEFORE=$(jq -r --arg i "$INTERNAL" '.animals[] | select(."Internal-ID"==$i) | .CoverPhoto' data/archived-pending-review.json | head -1)
+                if [ "$NEWCOVER" != "$BEFORE" ]; then
+                  jq --arg i "$INTERNAL" --arg c "$NEWCOVER" \
+                    '(.animals[] | select(."Internal-ID"==$i) | .CoverPhoto) |= $c' \
+                    data/archived-pending-review.json > data/tmp.json && mv data/tmp.json data/archived-pending-review.json
+                  CHANGED=$((CHANGED+1))
+                fi
+              fi
+            fi
+            sleep 1
+          done
+          echo "Refreshed CoverPhoto for $CHANGED adopted dog(s)"
+
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
