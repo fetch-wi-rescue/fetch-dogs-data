@@ -1,11 +1,12 @@
 name: Diagnostic — Outcome Lookup Check
 
 # One-off, read-only probe. Does NOT write or commit anything.
-# Goal: find out whether ShelterLuv's API exposes a dog's real OUTCOME
-# (e.g. Status "Adopted") once the dog has left custody. If it does, we can
-# auto-classify disappeared dogs and drop the weekly manual review.
+# Goal: find out whether ShelterLuv's API returns a dog's real OUTCOME
+# (e.g. Status "Adopted") once the dog has left custody, when queried by
+# Internal-ID. If it does, we can auto-classify disappeared dogs and drop
+# the weekly manual review.
 #
-# Safe for a public repo: it prints field NAMES, the Status enum, and HTTP
+# Safe for a public repo: prints field NAMES, the Status enum, and HTTP
 # codes only — never adopter names/emails/addresses or other record values.
 
 on:
@@ -19,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history, to recover departed dogs' Internal-IDs
 
       - name: Probe ShelterLuv API for outcome data
         env:
@@ -26,62 +29,51 @@ jobs:
         run: |
           BASE="https://new.shelterluv.com/api/v1"
 
-          # Print only non-sensitive diagnostics about a single-animal response.
           probe_animal () {
-            id="$1"; label="$2"
-            echo "----- $label : GET /animals/$id -----"
-            resp=$(curl -s -w $'\n%{http_code}' -H "Authorization: Bearer $API_KEY" "$BASE/animals/$id")
+            internal="$1"; label="$2"
+            echo "----- $label : GET /animals/$internal -----"
+            resp=$(curl -s -w $'\n%{http_code}' -H "Authorization: Bearer $API_KEY" "$BASE/animals/$internal")
             code=$(printf '%s' "$resp" | tail -n1)
             body=$(printf '%s' "$resp" | sed '$d')
             echo "HTTP $code"
-            if printf '%s' "$body" | jq empty 2>/dev/null; then
-              echo "top-level keys: $(printf '%s' "$body" | jq -c 'if type=="object" then keys else type end')"
-              echo "Status: $(printf '%s' "$body" | jq -r '(.Status // .animal.Status) // "(none)"')"
-              echo "outcome-ish key paths present: $(printf '%s' "$body" | jq -c '[paths | map(tostring) | join(".")] | map(select(test("outcome|adopt|dispos|event";"i"))) | unique')"
+            if printf '%s' "$body" | jq -e 'type=="object"' >/dev/null 2>&1; then
+              echo "Status: $(printf '%s' "$body" | jq -r '.Status // "(none)"')"
+              echo "outcome-ish key paths: $(printf '%s' "$body" | jq -c '[paths | map(tostring) | join(".")] | map(select(test("outcome|adopt|dispos|event|date";"i"))) | unique')"
             else
-              echo "non-JSON (first 200 chars): $(printf '%s' "$body" | head -c 200)"
+              echo "not a single object (likely 404/empty). First 120 chars: $(printf '%s' "$body" | head -c 120)"
             fi
             echo
           }
 
+          echo "=== Build short-ID -> Internal-ID map from dogs.json history ==="
+          : > /tmp/idmap.tsv
+          for sha in $(git log --format=%H -- data/dogs.json | head -150); do
+            git show "$sha:data/dogs.json" 2>/dev/null \
+              | jq -r '.animals[]? | [(.ID|tostring), ((."Internal-ID"//"")|tostring)] | @tsv' 2>/dev/null
+          done | awk -F'\t' '$2!="" && !seen[$1]++' > /tmp/idmap.tsv
+          echo "mapped $(wc -l < /tmp/idmap.tsv) unique dogs from history"
+          echo
+
           echo "=============================================="
-          echo "1) CONTROL — a current in-custody dog (sanity check the endpoint)"
+          echo "1) CONTROL — current in-custody dog, by Internal-ID (expect 200 / Available)"
           echo "=============================================="
-          CTRL_ID=$(jq -r '.animals[0].ID' data/dogs.json)
           CTRL_INTERNAL=$(jq -r '.animals[0]["Internal-ID"]' data/dogs.json)
-          echo "control ID=$CTRL_ID  Internal-ID=$CTRL_INTERNAL"
-          probe_animal "$CTRL_ID" "control by ID"
-          if [ "$CTRL_INTERNAL" != "null" ] && [ "$CTRL_INTERNAL" != "$CTRL_ID" ]; then
-            probe_animal "$CTRL_INTERNAL" "control by Internal-ID"
-          fi
+          probe_animal "$CTRL_INTERNAL" "control (in custody)"
 
           echo "=============================================="
-          echo "2) DEPARTED — recently likely-adopted dogs (the real question)"
+          echo "2) DEPARTED — recently likely-adopted dogs, by Internal-ID (THE question)"
           echo "=============================================="
-          IDS=$(jq -r '[.animals[] | select(.reason=="likely_adopted")] | sort_by(.disappearedDate) | reverse | .[0:3][].ID' data/archived-pending-review.json)
-          if [ -z "$IDS" ]; then echo "(no likely_adopted entries found in archive)"; fi
-          for id in $IDS; do
-            probe_animal "$id" "departed/likely-adopted"
-          done
-
-          echo "=============================================="
-          echo "3) LIST endpoint — can we pull outcomes directly by status_type?"
-          echo "=============================================="
-          for st in "adopted" "outcomed" "all"; do
-            echo "----- GET /animals?status_type=$st&limit=1 -----"
-            enc=$(printf '%s' "$st" | jq -sRr @uri)
-            resp=$(curl -s -w $'\n%{http_code}' -H "Authorization: Bearer $API_KEY" "$BASE/animals?status_type=$enc&limit=1")
-            code=$(printf '%s' "$resp" | tail -n1)
-            rb=$(printf '%s' "$resp" | sed '$d')
-            echo "HTTP $code"
-            if printf '%s' "$rb" | jq empty 2>/dev/null; then
-              echo "meta: $(printf '%s' "$rb" | jq -c '{success: (.success // null), has_more: (.has_more // null), total_count: (.total_count // null)}')"
-              echo "sample animal Status: $(printf '%s' "$rb" | jq -r '.animals[0].Status // "(no animals returned)"')"
-            else
-              echo "non-JSON (first 200 chars): $(printf '%s' "$rb" | head -c 200)"
+          IDS=$(jq -r '[.animals[] | select(.reason=="likely_adopted")] | sort_by(.disappearedDate) | reverse | .[0:5][].ID' data/archived-pending-review.json)
+          for shortid in $IDS; do
+            internal=$(awk -F'\t' -v id="$shortid" '$1==id{print $2; exit}' /tmp/idmap.tsv)
+            if [ -z "$internal" ]; then
+              echo "short ID $shortid: no Internal-ID found in recent history (skipping)"
+              echo
+              continue
             fi
-            echo
+            probe_animal "$internal" "departed/likely-adopted (short ID $shortid)"
           done
 
-          echo "Done. If the DEPARTED dogs come back with an Adopted/outcome Status"
-          echo "(or the status_type list call returns outcomed animals), auto-classify is viable."
+          echo "Done. If departed dogs return HTTP 200 with Status \"Adopted\" (or similar"
+          echo "outcome), auto-classify is viable: capture Internal-ID at archive time,"
+          echo "then look up each departed dog's real outcome instead of guessing."
