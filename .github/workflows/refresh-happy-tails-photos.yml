@@ -1,0 +1,65 @@
+name: Refresh Happy Tails Photos (manual)
+
+# Run anytime from the Actions tab to re-pull the current CoverPhoto for every
+# adopted dog that has an Internal-ID, so later-added adoption photos show up now
+# instead of waiting for the daily pass in the main pipeline. Read-mostly: only
+# updates CoverPhoto on archived-pending-review.json, nothing else.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh CoverPhoto for all adopted dogs
+        env:
+          API_KEY: ${{ secrets.SHELTERLUV_API_KEY }}
+        run: |
+          [ -f data/archived-pending-review.json ] || { echo "no archive file"; exit 0; }
+          BASE="https://new.shelterluv.com/api/v1"
+
+          IDS=$(jq -r '.animals[] | select(.status=="adopted" and ((."Internal-ID")//"")!="") | ."Internal-ID"' data/archived-pending-review.json)
+          TOTAL=$(printf '%s\n' "$IDS" | grep -c . || true)
+          echo "Refreshing photos for $TOTAL adopted dog(s) with an Internal-ID"
+
+          CHANGED=0
+          for INTERNAL in $IDS; do
+            RESP=$(curl -s -H "Authorization: Bearer $API_KEY" "$BASE/animals/$INTERNAL")
+            if echo "$RESP" | jq -e 'type=="object"' >/dev/null 2>&1; then
+              NEWCOVER=$(echo "$RESP" | jq -r '.CoverPhoto // empty')
+              if [ -n "$NEWCOVER" ]; then
+                BEFORE=$(jq -r --arg i "$INTERNAL" '.animals[] | select(."Internal-ID"==$i) | .CoverPhoto' data/archived-pending-review.json | head -1)
+                if [ "$NEWCOVER" != "$BEFORE" ]; then
+                  jq --arg i "$INTERNAL" --arg c "$NEWCOVER" \
+                    '(.animals[] | select(."Internal-ID"==$i) | .CoverPhoto) |= $c' \
+                    data/archived-pending-review.json > data/tmp.json && mv data/tmp.json data/archived-pending-review.json
+                  CHANGED=$((CHANGED+1))
+                fi
+              fi
+            fi
+            sleep 1
+          done
+          echo "Updated $CHANGED photo(s)"
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/archived-pending-review.json 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Refresh Happy Tails photos"
+            for i in 1 2 3; do
+              if git push; then exit 0; fi
+              echo "Push failed, pull-rebase retry $i..."
+              git pull --rebase origin main
+            done
+            exit 1
+          else
+            echo "No photo changes"
+          fi
