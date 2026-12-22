@@ -1,0 +1,59 @@
+name: Backfill Internal-IDs (one-time)
+
+# Run once by hand. Fills Internal-ID into existing adopted archive entries that
+# predate the pipeline capturing it, by reconstructing the short-ID -> Internal-ID
+# map from dogs.json history. This lets the daily photo-refresh keep the whole
+# Happy Tails back-catalog current, not just dogs adopted from now on.
+#
+# Safe: only ADDS Internal-ID to entries that are missing it; changes nothing else.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Backfill Internal-IDs from dogs.json history
+        run: |
+          [ -f data/archived-pending-review.json ] || { echo "no archive file"; exit 0; }
+
+          echo "Building short-ID -> Internal-ID map from dogs.json history..."
+          : > /tmp/idmap.tsv
+          for sha in $(git log --format=%H -- data/dogs.json); do
+            git show "$sha:data/dogs.json" 2>/dev/null \
+              | jq -r '.animals[]? | [(.ID|tostring), ((."Internal-ID"//"")|tostring)] | @tsv' 2>/dev/null
+          done | awk -F'\t' '$2!="" && !seen[$1]++' > /tmp/idmap.tsv
+          echo "mapped $(wc -l < /tmp/idmap.tsv) unique dogs from history"
+
+          # Turn the map into JSON for jq
+          jq -R -s 'split("\n") | map(select(length>0) | split("\t") | {(.[0]): .[1]}) | add' /tmp/idmap.tsv > /tmp/idmap.json
+
+          BEFORE=$(jq '[.animals[] | select(((."Internal-ID")//"")=="")] | length' data/archived-pending-review.json)
+          jq --slurpfile m /tmp/idmap.json '
+            .animals |= map(
+              if ((."Internal-ID")//"")=="" and ($m[0][.ID] != null)
+              then . + {"Internal-ID": $m[0][.ID]}
+              else . end
+            )' data/archived-pending-review.json > data/tmp.json && mv data/tmp.json data/archived-pending-review.json
+          AFTER=$(jq '[.animals[] | select(((."Internal-ID")//"")=="")] | length' data/archived-pending-review.json)
+          echo "entries still missing Internal-ID: before=$BEFORE after=$AFTER"
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/archived-pending-review.json 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Backfill Internal-IDs on existing archive entries"
+            git push
+          else
+            echo "nothing to backfill"
+          fi
