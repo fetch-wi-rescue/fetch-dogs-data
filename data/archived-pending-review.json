@@ -1,2745 +1,3019 @@
 {
-  "updated": "2026-12-22T00:54:26Z",
+  "updated": "2026-12-23T00:56:30Z",
   "animals": [
     {
       "ID": "3458",
+      "Internal-ID": "213355151",
       "Name": "Pecan",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/adc8b92d8c4bae4a28e7909c3a3ffce5/00dd1a6230782c10afa8be65501a8c57.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-08T16:03:05Z",
-      "status": "adopted",
-      "Internal-ID": "213355151"
+      "status": "adopted"
     },
     {
       "ID": "3463",
+      "Internal-ID": "213355164",
       "Name": "Mocha",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9670fbb0476bc9523eaf3be90bf28007/c1b2934825c13bd908695e977ba325e5.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-08T16:03:05Z",
-      "status": "adopted",
-      "Internal-ID": "213355164"
+      "status": "adopted"
     },
     {
       "ID": "1475",
+      "Internal-ID": "213179817",
       "Name": "Annie (fka Drip)",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/485a83e520b109bc8ca46f21b8bfd049/95de6a62c758e960f31da9d668f01ba4.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-08T20:16:45Z",
-      "status": "adopted",
-      "Internal-ID": "213179817"
+      "status": "adopted"
     },
     {
       "ID": "3455",
+      "Internal-ID": "213344915",
       "Name": "Mumford",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/aab29a43157d75a2e6ff9d9559c65a65/2921dfa985bc8d04f5e36b9c271357b5.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-08T20:16:45Z",
-      "status": "adopted",
-      "Internal-ID": "213344915"
+      "status": "adopted"
     },
     {
       "ID": "3460",
+      "Internal-ID": "213355158",
       "Name": "Oreo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/863de6c7d923c14e88729615c8a6047f/ccc1d2e4d54881f17ef3852929778170.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-08T23:41:38Z",
-      "status": "adopted",
-      "Internal-ID": "213355158"
+      "status": "adopted"
     },
     {
       "ID": "3488",
+      "Internal-ID": "213450859",
       "Name": "Darya",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/93cf1c6f445e51d79935e788d03fbb85/888d10515803293a1ece09cec56e9816.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-09T14:36:29Z",
-      "status": "adopted",
-      "Internal-ID": "213450859"
+      "status": "adopted"
     },
     {
       "ID": "3505",
+      "Internal-ID": "213471780",
       "Name": "Guac Norris",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/617d03eb4a996d2cd919c7b1451ad0fd/5367cd74d5d71c5f75859dfa5e58d52f.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-09T14:36:29Z",
-      "status": "adopted",
-      "Internal-ID": "213471780"
+      "status": "adopted"
     },
     {
       "ID": "3483",
+      "Internal-ID": "213450849",
       "Name": "Dave",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/57dd1bc5f3da1fe7b558c1337acb9e4a/f716a3792cd04d64e347230f73af5e80.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-09T18:05:15Z",
-      "status": "adopted",
-      "Internal-ID": "213450849"
+      "status": "adopted"
     },
     {
       "ID": "1402",
+      "Internal-ID": "213179089",
       "Name": "Compton",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/30367fdb1ff81134e7a62465ba30d46f/f0392bace35b33d1f5ec537eef6b2314.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-09T21:06:06Z",
-      "status": "adopted",
-      "Internal-ID": "213179089"
+      "status": "adopted"
     },
     {
       "ID": "3454",
+      "Internal-ID": "213344911",
       "Name": "Dogstar",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c44cb081cec141e34b5dde077f6140c4/053e3a20ee9cba7f0c91b8b63bb16f8c.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-11T10:49:26Z",
-      "status": "adopted",
-      "Internal-ID": "213344911"
+      "status": "adopted"
     },
     {
       "ID": "3486",
+      "Internal-ID": "213450854",
       "Name": "Roya",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3b9d89852eadae284e1869d8115c01a2/e8dcd5f3926592f63998662d4c62b32e.jpg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-12T21:52:21Z",
-      "status": "adopted",
-      "Internal-ID": "213450854"
+      "status": "adopted"
     },
     {
       "ID": "3497",
+      "Internal-ID": "213450894",
       "Name": "Dakota",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/70a67a2ce8b2553a8349ea2d646b54e1/466c210c1abd209af4dcc69a8490a986.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-13T16:41:40Z",
-      "status": "adopted",
-      "Internal-ID": "213450894"
+      "status": "adopted"
     },
     {
       "ID": "3499",
+      "Internal-ID": "213465511",
       "Name": "Matilda",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/736ef44c4925594a7d1ba16df534348c/4613a2081c95e2516f7314d4b6963b53.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-13T16:41:40Z",
-      "status": "adopted",
-      "Internal-ID": "213465511"
+      "status": "adopted"
     },
     {
       "ID": "2726",
+      "Internal-ID": "213180677",
       "Name": "Honey",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/253656fb4cc98d790e72fcd4d00dfd87/87c74274114b471481b8656eec47d5d5.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-13T21:57:44Z",
-      "status": "adopted",
-      "Internal-ID": "213180677"
+      "status": "adopted"
     },
     {
       "ID": "3522",
+      "Internal-ID": "213497189",
       "Name": "Rocky",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/815a7491c0588eabde7e4c24c4af00ae/5a428ed23d22bef016955b029432db49.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-14T08:12:14Z",
-      "status": "adopted",
-      "Internal-ID": "213497189"
+      "status": "adopted"
     },
     {
       "ID": "2519",
+      "Internal-ID": "213177864",
       "Name": "Zippy",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4ea5032e6b94a27adf1c5a0065282986/9150d1fd1cfc464eec7779ec642bcfc1.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-15T00:14:07Z",
-      "status": "adopted",
-      "Internal-ID": "213177864"
+      "status": "adopted"
     },
     {
       "ID": "2761",
+      "Internal-ID": "213177654",
       "Name": "Cutie Pie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/91e56d3036dcd0f5b793a59b6d9510d7/d8d281eae8c3823f7fa737d8a3f997c0.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-16T19:49:53Z",
-      "status": "adopted",
-      "Internal-ID": "213177654"
+      "status": "adopted"
     },
     {
       "ID": "3469",
+      "Internal-ID": "213392418",
       "Name": "Zella",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/dbb0bd8c9447d0f65f7918cca3113ba2/161514f67a8e10e657645779ce6c0c33.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-18T19:14:14Z",
-      "status": "adopted",
-      "Internal-ID": "213392418"
+      "status": "adopted"
     },
     {
       "ID": "3552",
+      "Internal-ID": "213684439",
       "Name": "Miller",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/059faa3d0b3478f95a84682cc1843141/fcfd472aa22b0838314a8828589dda85.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-19T18:19:17Z",
-      "status": "adopted",
-      "Internal-ID": "213684439"
+      "status": "adopted"
     },
     {
       "ID": "3515",
+      "Internal-ID": "213488336",
       "Name": "Cadbury",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3eb0d2c5a37993fc813b5afe44a4c03b/9fdfac56a1708484d1ac0e126b34e80b.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-20T10:36:15Z",
-      "status": "adopted",
-      "Internal-ID": "213488336"
+      "status": "adopted"
     },
     {
       "ID": "3517",
+      "Internal-ID": "213488338",
       "Name": "Peeps",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2bfe17085f1427e35a5a7d46a0d33ce1/414c0bafd2038a1501d59d721a1c8c92.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-20T10:36:15Z",
-      "status": "adopted",
-      "Internal-ID": "213488338"
+      "status": "adopted"
     },
     {
       "ID": "3511",
+      "Internal-ID": "213488331",
       "Name": "Amethyst",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/1de5562ff4f8bff813d2f218e849e78c/b9ab9083f7cb0f7b59c9dc53f1518d4e.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-20T19:35:22Z",
-      "status": "adopted",
-      "Internal-ID": "213488331"
+      "status": "adopted"
     },
     {
       "ID": "3537",
+      "Internal-ID": "213591736",
       "Name": "Stella",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e4d1db0d96910ca0464640e462697a9e/5f7d5796130b02d8885a6687b5337d4b.jpeg",
       "Status": "Not available",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-05-20T19:35:22Z",
-      "status": "adopted",
-      "Internal-ID": "213591736"
+      "status": "adopted"
     },
     {
       "ID": "3582",
+      "Internal-ID": "213704419",
       "Name": "Florence",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/350127fdff30d5f21c3d69dbe6509002/e9fdd99afcdc4a0e560bb8b712af6c18.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-20T19:35:22Z",
-      "status": "adopted",
-      "Internal-ID": "213704419"
+      "status": "adopted"
     },
     {
       "ID": "2533",
+      "Internal-ID": "213178095",
       "Name": "Bonnie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9a79f2ef3c23df0b9a6c6b730426ec21/3bcf71706c247598759a17decea6cea1.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-20T23:58:45Z",
-      "status": "adopted",
-      "Internal-ID": "213178095"
+      "status": "adopted"
     },
     {
       "ID": "2617",
+      "Internal-ID": "213179577",
       "Name": "Leena",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/449bed68058f295b989c43f81f985cbf/0d94760824a47db0ca77f68fdbec0be5.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-21T19:28:28Z",
-      "status": "adopted",
-      "Internal-ID": "213179577"
+      "status": "adopted"
     },
     {
       "ID": "3530",
+      "Internal-ID": "213575111",
       "Name": "Cobalt",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ad2343bfa013e3b0f4171892370b7b4b/c80b5c9f483e01c32d93f5c17623df54.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-22T10:36:48Z",
-      "status": "adopted",
-      "Internal-ID": "213575111"
+      "status": "adopted"
     },
     {
       "ID": "3555",
+      "Internal-ID": "213684442",
       "Name": "Elvis",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2a985c610e0324dd91f005861baa2577/c501872c0602ae5498ae53b1ffe63d12.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-22T10:36:48Z",
-      "status": "adopted",
-      "Internal-ID": "213684442"
+      "status": "adopted"
     },
     {
       "ID": "3508",
+      "Internal-ID": "213488328",
       "Name": "Royal",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e0a4145c536b55d4d903d4bd4e4271b1/eae0652a546e2a44abfa655a48057eb1.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-22T17:29:20Z",
-      "status": "adopted",
-      "Internal-ID": "213488328"
+      "status": "adopted"
     },
     {
       "ID": "3473",
+      "Internal-ID": "213392422",
       "Name": "Kip",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9503baa8729976856a5cc8106f2d1efd/370006982030a746fb15449e7a6fbb7b.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-23T11:46:21Z",
-      "status": "adopted",
-      "Internal-ID": "213392422"
+      "status": "adopted"
     },
     {
       "ID": "2705",
+      "Internal-ID": "213180547",
       "Name": "Ricardo (aka Ricardito)",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e8f15e7e13873ae68f429794e3e11db2/fdf56a9c9761078268fc73958651a3f0.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-24T16:14:23Z",
-      "status": "adopted",
-      "Internal-ID": "213180547"
+      "status": "adopted"
     },
     {
       "ID": "3518",
+      "Internal-ID": "213488339",
       "Name": "Chiquito",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4302d38279c7b933b7775500bda67906/e3d48aac4dc671aecf58668948516623.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-24T23:45:37Z",
-      "status": "adopted",
-      "Internal-ID": "213488339"
+      "status": "adopted"
     },
     {
       "ID": "3531",
+      "Internal-ID": "213587848",
       "Name": "Reuben",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c0e95972aaee0676176e272f78147289/83964465ff108f747c2fb04c9c875123.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-27T12:37:56Z",
-      "status": "adopted",
-      "Internal-ID": "213587848"
+      "status": "adopted"
     },
     {
       "ID": "3529",
+      "Internal-ID": "213534592",
       "Name": "Sonya",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/54a08372bfc74cf022520556b2bcf3cf/ff564aba0d3c2186d631bfa38875a08e.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-27T20:37:26Z",
-      "status": "adopted",
-      "Internal-ID": "213534592"
+      "status": "adopted"
     },
     {
       "ID": "3535",
+      "Internal-ID": "213587860",
       "Name": "Boomer",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8ef3c13e8ed3065a54f279fd118daed0/76245a9735f13d033bf62312690abd01.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-27T20:37:26Z",
-      "status": "adopted",
-      "Internal-ID": "213587860"
+      "status": "adopted"
     },
     {
       "ID": "3583",
+      "Internal-ID": "213704420",
       "Name": "Ladybug",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f409e65feb1e862cc364ffdf7092ee94/27bd777264d0af8e5312c6dd0211e691.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-30T07:50:00Z",
-      "status": "adopted",
-      "Internal-ID": "213704420"
+      "status": "adopted"
     },
     {
       "ID": "740",
+      "Internal-ID": "213180800",
       "Name": "Emmett",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/efee8e4a2c6f0ba2099d68f2386724b2/2bbbb64b4bf3a21745fcac8cb34fdaa1.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-30T12:01:08Z",
-      "status": "adopted",
-      "Internal-ID": "213180800"
+      "status": "adopted"
     },
     {
       "ID": "3584",
+      "Internal-ID": "213704421",
       "Name": "Fisher",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e600d20be7bd07716f64d97a0b8e02b6/48b1447401905380a5d0fdf6e0b1114b.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-05-31T19:52:38Z",
-      "status": "adopted",
-      "Internal-ID": "213704421"
+      "status": "adopted"
     },
     {
       "ID": "3586",
+      "Internal-ID": "213704423",
       "Name": "Otto",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/31b66c031e91e9440ec2a81b8497754d/86ae6ff01068f26358768e254855a5ae.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-02T00:00:08Z",
-      "status": "adopted",
-      "Internal-ID": "213704423"
+      "status": "adopted"
     },
     {
       "ID": "3482",
+      "Internal-ID": "213450846",
       "Name": "Lavender",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5e3945296c100b92a38b514c6c96d6e2/8dd84dd6bcd0ba3f85da6d1d37c7ea48.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-02T13:00:50Z",
-      "status": "adopted",
-      "Internal-ID": "213450846"
+      "status": "adopted"
     },
     {
       "ID": "3585",
+      "Internal-ID": "213704422",
       "Name": "Koda",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0aa1fd05bd87e37376a0d0bc91b4b66a/a58bdb9e25fa09997d431353ad6d46a0.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-02T13:00:50Z",
-      "status": "adopted",
-      "Internal-ID": "213704422"
+      "status": "adopted"
     },
     {
       "ID": "3036",
+      "Internal-ID": "213177950",
       "Name": "Duke",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/75edd2af4cd295274013fbf518964168/00b1a5e50ba1f2acf2fe7b64c00008a2.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-06-02T22:25:42Z",
-      "status": "other",
-      "Internal-ID": "213177950"
+      "status": "other"
     },
     {
       "ID": "3494",
+      "Internal-ID": "213450890",
       "Name": "Maverick",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/d32b487a2da6dc9108fa8f9a64eaa196/2b71888cefbf89743f463c88fc0498ed.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-02T22:25:42Z",
-      "status": "adopted",
-      "Internal-ID": "213450890"
+      "status": "adopted"
     },
     {
       "ID": "3533",
+      "Internal-ID": "213587856",
       "Name": "Indie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/957667f8526d089a28e7c56d4459a5d2/4caecd1dbee7ec440d8856f97b645182.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-04T11:27:10Z",
-      "status": "adopted",
-      "Internal-ID": "213587856"
+      "status": "adopted"
     },
     {
       "ID": "3534",
+      "Internal-ID": "213587858",
       "Name": "Arthur",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/365bb655445a8710f0b43e0c8b7553f3/f4774a95df19ce5fe22e7bd2f79512df.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-05T11:52:21Z",
-      "status": "adopted",
-      "Internal-ID": "213587858"
+      "status": "adopted"
     },
     {
       "ID": "3538",
+      "Internal-ID": "213591745",
       "Name": "Milo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2e519c6bc7c8edb67e321630df66597f/73a9f3bfbeb853c757e63a732a4bce6b.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-05T11:52:21Z",
-      "status": "adopted",
-      "Internal-ID": "213591745"
+      "status": "adopted"
     },
     {
       "ID": "3547",
+      "Internal-ID": "213603747",
       "Name": "Doug",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/60423441f0b75269427d0d4919540333/0e516063d48b85b5ee0a995aed952629.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-05T18:30:26Z",
-      "status": "adopted",
-      "Internal-ID": "213603747"
+      "status": "adopted"
     },
     {
       "ID": "3504",
+      "Internal-ID": "213468574",
       "Name": "Bongo ",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/1a2b5695b400d8cb7d48488cff13070e/cb392e07a84f4d2185a4cf5b23ec158f.JPG",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-06T16:43:03Z",
-      "status": "adopted",
-      "Internal-ID": "213468574"
+      "status": "adopted"
     },
     {
       "ID": "3540",
+      "Internal-ID": "213591751",
       "Name": "Pearl",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/dee8b61b8fc292153571064c7e1c2348/64a1b3a07cc5b09306a8e8929e601562.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-08T14:14:32Z",
-      "status": "adopted",
-      "Internal-ID": "213591751"
+      "status": "adopted"
     },
     {
       "ID": "3472",
+      "Internal-ID": "213392421",
       "Name": "Bix",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ac9f691820eebb8f7c84c8adb50a294b/d40d86737529aa9f1194656f01d25a30.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-08T20:04:49Z",
-      "status": "adopted",
-      "Internal-ID": "213392421"
+      "status": "adopted"
     },
     {
       "ID": "3500",
+      "Internal-ID": "213465530",
       "Name": "Lucas",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/492eeeec1b90a07d823fae19956f7ace/cc1c04ca110fdab30d81bb7fa4607f58.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-08T22:08:20Z",
-      "status": "adopted",
-      "Internal-ID": "213465530"
+      "status": "adopted"
     },
     {
       "ID": "3459",
+      "Internal-ID": "213355152",
       "Name": "Fudge",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b79780c5dab48e55b2fb0a14974af34a/439089c58589b2954edf65b4971488d7.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-09T06:32:42Z",
-      "status": "adopted",
-      "Internal-ID": "213355152"
+      "status": "adopted"
     },
     {
       "ID": "3544",
+      "Internal-ID": "213603731",
       "Name": "Barkeley",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f7ee6178f40885c4c046bda9230e8cb8/161d386f64e314583bd97779611e47c3.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-09T06:32:42Z",
-      "status": "adopted",
-      "Internal-ID": "213603731"
+      "status": "adopted"
     },
     {
       "ID": "3545",
+      "Internal-ID": "213603738",
       "Name": "Freddie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c17ad692b96f79df02eb6ae9c2af7c22/cf7a0854583367076f4626ba5ceab1af.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-09T13:39:46Z",
-      "status": "adopted",
-      "Internal-ID": "213603738"
+      "status": "adopted"
     },
     {
       "ID": "3588",
+      "Internal-ID": "213719620",
       "Name": "Pancake",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/bc2e592d437f46904bba0debe353b524/fe2768251778366037fc6a5f939ca258.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-10T22:24:47Z",
-      "status": "adopted",
-      "Internal-ID": "213719620"
+      "status": "adopted"
     },
     {
       "ID": "3481",
+      "Internal-ID": "213447550",
       "Name": "Sally",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2b33db8b72fb3b7d06c92f5dd4c5ea6c/37da7f01423da82de78d2ec6c37b988f.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-10T23:54:28Z",
-      "status": "adopted",
-      "Internal-ID": "213447550"
+      "status": "adopted"
     },
     {
       "ID": "3589",
+      "Internal-ID": "213725774",
       "Name": "Penelope ",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f48523510d91729d034dcad1473d107b/80d2c24d3e84edd246084efd80cdf205.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-11T02:52:23Z",
-      "status": "adopted",
-      "Internal-ID": "213725774"
+      "status": "adopted"
     },
     {
       "ID": "3523",
+      "Internal-ID": "213502312",
       "Name": "Ginger",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/44df501879ac8e8f6d96436a6db7e4f3/d0ea199ea83d47608eec8c5ece32769f.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-12T01:42:44Z",
-      "status": "adopted",
-      "Internal-ID": "213502312"
+      "status": "adopted"
     },
     {
       "ID": "3474",
+      "Internal-ID": "213392423",
       "Name": "Rocco",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/1975e1241eb13a681727642d45e224ec/3a87ce5ae88628ddc15da403af25f3cd.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-12T18:59:46Z",
-      "status": "adopted",
-      "Internal-ID": "213392423"
+      "status": "adopted"
     },
     {
       "ID": "873",
+      "Internal-ID": "213178888",
       "Name": "Smilie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/fbb17b6d371df46ddca50e5b3a7e9bfc/2365cfbaf5919fa2c5780466a0987441.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-12T22:54:52Z",
-      "status": "adopted",
-      "Internal-ID": "213178888"
+      "status": "adopted"
     },
     {
       "ID": "3453",
+      "Internal-ID": "213344907",
       "Name": "Sunday",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/bbc59506dd85f1402c0f73c4b401a328/54f5021d6ffee5e08f4a9fe03f6c6f69.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-13T04:57:42Z",
-      "status": "adopted",
-      "Internal-ID": "213344907"
+      "status": "adopted"
     },
     {
       "ID": "3451",
+      "Internal-ID": "213344881",
       "Name": "Joyce",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a227ceee9e192ed6425c230a10269f16/14a36c4b1bfda9b8ac92b070da1f51ea.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-13T17:51:14Z",
-      "status": "adopted",
-      "Internal-ID": "213344881"
+      "status": "adopted"
     },
     {
       "ID": "3560",
+      "Internal-ID": "213684448",
       "Name": "Rory",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9fdbaa9411a335c27db48ae013473d9c/a217b0112d5f3a63df16b5af65a2a60b.png",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-13T17:51:14Z",
-      "status": "adopted",
-      "Internal-ID": "213684448"
+      "status": "adopted"
     },
     {
       "ID": "3475",
+      "Internal-ID": "213392424",
       "Name": "Jaxen",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/af809e09bb1c6ef97cf6cf8ed3717360/5fd3ad3e35d651e3fc1b08b2803fc3a7.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-13T19:13:05Z",
-      "status": "adopted",
-      "Internal-ID": "213392424"
+      "status": "adopted"
     },
     {
       "ID": "3553",
+      "Internal-ID": "213684440",
       "Name": "Gilmore",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a0e2d60f0e30647e3c51bcb902d08c7b/2bb5c4d3591e20d49803d08d0bec99b2.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-13T19:13:05Z",
-      "status": "adopted",
-      "Internal-ID": "213684440"
+      "status": "adopted"
     },
     {
       "ID": "3490",
+      "Internal-ID": "213450869",
       "Name": "Pinkie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c702706001c7863e451c93b425890232/c92560c9435519c8dceb1c5734a70e6e.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-13T23:03:22Z",
-      "status": "adopted",
-      "Internal-ID": "213450869"
+      "status": "adopted"
     },
     {
       "ID": "3495",
+      "Internal-ID": "213450891",
       "Name": "Ranger",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/26ecc255b518a9b1639f61f0f58913c5/b63e5c0864a0aadb8503eee8758d3fd0.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-15T15:27:01Z",
-      "status": "adopted",
-      "Internal-ID": "213450891"
+      "status": "adopted"
     },
     {
       "ID": "3561",
+      "Internal-ID": "213684449",
       "Name": "Bogey",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/148eaa061e52a39d0c82acfa74ab9d79/555129b704030839e6f243d111cd4972.png",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-15T19:11:58Z",
-      "status": "adopted",
-      "Internal-ID": "213684449"
+      "status": "adopted"
     },
     {
       "ID": "3549",
+      "Internal-ID": "213641251",
       "Name": "Tigger",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/393bbab7d24df35e1b5795dbdea8bb9e/2adc231cf2780fce667d1faf977ab4f4.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-15T21:59:39Z",
-      "status": "adopted",
-      "Internal-ID": "213641251"
+      "status": "adopted"
     },
     {
       "ID": "3464",
+      "Internal-ID": "213355169",
       "Name": "Hannah",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f503a992be92da603d02d9d7eb064142/d6546608c1abc95f5ea7c8f4aed798d1.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-16T02:59:11Z",
-      "status": "adopted",
-      "Internal-ID": "213355169"
+      "status": "adopted"
     },
     {
       "ID": "3587",
+      "Internal-ID": "213704424",
       "Name": "Plum",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/acd12f3debd1b6e1b90edb6f49786723/e49cf2988c49a5ceb1273152d89908d9.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-16T02:59:11Z",
-      "status": "adopted",
-      "Internal-ID": "213704424"
+      "status": "adopted"
     },
     {
       "ID": "1140",
+      "Internal-ID": "213179020",
       "Name": "Jubilee",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a60d588ff88e643714f1062eccced3fc/8a4865e9098a6fa6b56c36a1b5bc93c6.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-17T16:10:23Z",
-      "status": "adopted",
-      "Internal-ID": "213179020"
+      "status": "adopted"
     },
     {
       "ID": "3498",
+      "Internal-ID": "213462926",
       "Name": "Peaches",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/251190bc8c08482a4cc937d33a51fd81/7232a5e5a09f9d859682368a82da0fb2.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-17T21:01:28Z",
-      "status": "adopted",
-      "Internal-ID": "213462926"
+      "status": "adopted"
     },
     {
       "ID": "3559",
+      "Internal-ID": "213684447",
       "Name": "Chip",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/03225215249e9cea1312e49f08e047aa/33e3fa2dc7de52f16cc455e52dac20e0.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-17T21:01:28Z",
-      "status": "adopted",
-      "Internal-ID": "213684447"
+      "status": "adopted"
     },
     {
       "ID": "3548",
+      "Internal-ID": "213603748",
       "Name": "George",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/329c06c53316d9893be8ecd03c37e964/34728f34204c143b42d24cc6f9fb44e5.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-18T18:40:09Z",
-      "status": "adopted",
-      "Internal-ID": "213603748"
+      "status": "adopted"
     },
     {
       "ID": "437",
+      "Internal-ID": "213180340",
       "Name": "Sunny",
       "CoverPhoto": "https://new-s3.shelterluv.com/public/img/profile_photo/default_dog.png",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-06-18T21:17:39Z",
-      "status": "other",
-      "Internal-ID": "213180340"
+      "status": "other"
     },
     {
       "ID": "3536",
+      "Internal-ID": "213588209",
       "Name": "Frankie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8261ea7145ae9d3e2b3cf50abdbf8168/eea9bc57ed91952d7a951e3ee00bbf7f.jpeg",
       "Status": "Not available",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-06-18T23:15:25Z",
-      "status": "other",
-      "Internal-ID": "213588209"
+      "status": "other"
     },
     {
       "ID": "3557",
+      "Internal-ID": "213684445",
       "Name": "Callie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/cbf37e9671d4375182de8e06335bc041/6195d9c5cda64c8ed5629dbb2bb14bc0.png",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-19T17:49:20Z",
-      "status": "adopted",
-      "Internal-ID": "213684445"
+      "status": "adopted"
     },
     {
       "ID": "3580",
+      "Internal-ID": "213704416",
       "Name": "Maxasaurus",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0a4132f9dd45218c39ff01d080d4a81f/a8c94674e304aec68c8b0cb2768bb2ba.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-20T06:14:14Z",
-      "status": "adopted",
-      "Internal-ID": "213704416"
+      "status": "adopted"
     },
     {
       "ID": "3502",
+      "Internal-ID": "213465535",
       "Name": "Deva",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/cb6577294da62105d92d2eb4278f23b5/a613270a0bce21e88426a0d088b6a201.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-22T18:04:49Z",
-      "status": "adopted",
-      "Internal-ID": "213465535"
+      "status": "adopted"
     },
     {
       "ID": "3554",
+      "Internal-ID": "213684441",
       "Name": "Elver",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b5e48e46a2659539233412af1921017f/92cdeccce0f620e07d169a2ccb7b6e2f.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-22T18:04:49Z",
-      "status": "adopted",
-      "Internal-ID": "213684441"
+      "status": "adopted"
     },
     {
       "ID": "3594",
+      "Internal-ID": "213786019",
       "Name": "Fern",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/62f851df74fb848a02eefe4edd5dfa44/94ca850158d61663083ac418ec1ad959.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-22T22:59:17Z",
-      "status": "adopted",
-      "Internal-ID": "213786019"
+      "status": "adopted"
     },
     {
       "ID": "3614",
+      "Internal-ID": "213946777",
       "Name": "6742",
       "CoverPhoto": "https://new-s3.shelterluv.com/public/img/profile_photo/default_dog.png",
       "Status": "Available In-Shelter",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-06-23T19:23:29Z",
-      "status": "other",
-      "Internal-ID": "213946777"
+      "status": "other"
     },
     {
       "ID": "3503",
+      "Internal-ID": "213465538",
       "Name": "Nola",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6170a3a75b0cca98da0968b5eeb10821/10d42e82c467fb1416234567f75fa896.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-24T19:11:34Z",
-      "status": "adopted",
-      "Internal-ID": "213465538"
+      "status": "adopted"
     },
     {
       "ID": "492",
+      "Internal-ID": "213180709",
       "Name": "Dallas",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8fea1d084203857c4b5b1c34181d256a/74fb1eff7428ecf58cd824613e6410bd.png",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-26T17:14:06Z",
-      "status": "adopted",
-      "Internal-ID": "213180709"
+      "status": "adopted"
     },
     {
       "ID": "3539",
+      "Internal-ID": "213591750",
       "Name": "Larry",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7b6f83809c479a1dea6cc2b4d90364dc/8678d0f9ce31c5efda47a0e7f53d3a42.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-29T17:30:04Z",
-      "status": "adopted",
-      "Internal-ID": "213591750"
+      "status": "adopted"
     },
     {
       "ID": "3501",
+      "Internal-ID": "213465531",
       "Name": "Kai",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/555f640768190cb639dbea95eb937dee/e157b05a3c52503da59e4d01b3a5a04e.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-06-30T19:15:28Z",
-      "status": "adopted",
-      "Internal-ID": "213465531"
+      "status": "adopted"
     },
     {
       "ID": "3597",
+      "Internal-ID": "213786022",
       "Name": "Rue",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/dc94cd83a45616c998b2e28326c75f2f/75912773c2b76016329770d679a9ef6f.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-01T17:26:41Z",
-      "status": "adopted",
-      "Internal-ID": "213786022"
+      "status": "adopted"
     },
     {
       "ID": "3462",
+      "Internal-ID": "213355162",
       "Name": "Cookie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9cc8682ce0d199f1d51fa1e141c99b9f/f45f0b6b91fa0d01b11bc4530ec5c28e.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-02T20:18:37Z",
-      "status": "adopted",
-      "Internal-ID": "213355162"
+      "status": "adopted"
     },
     {
       "ID": "3598",
+      "Internal-ID": "213786023",
       "Name": "Basil",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f54bdb74e51beb586eab6c154031da7e/f68c75fe59efa8fb595cadabe79e4f25.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-02T22:58:09Z",
-      "status": "adopted",
-      "Internal-ID": "213786023"
+      "status": "adopted"
     },
     {
       "ID": "3513",
+      "Internal-ID": "213488333",
       "Name": "Huck",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6960b6f2bbb5e67fab79abe1238431d2/02123341dc9e868f557e5fc76e213d94.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-03T00:06:06Z",
-      "status": "adopted",
-      "Internal-ID": "213488333"
+      "status": "adopted"
     },
     {
       "ID": "3608",
+      "Internal-ID": "213879445",
       "Name": "Snickers",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f0156a53fd90c0880dea2192813ba96c/d4ed6afc8b09fbd942a634242353d339.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-03T04:23:47Z",
-      "status": "adopted",
-      "Internal-ID": "213879445"
+      "status": "adopted"
     },
     {
       "ID": "3461",
+      "Internal-ID": "213355160",
       "Name": "Maple",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/aea9f2de78e4b123eb9829a24ef8bd5c/b5a601a49779fb93056c348e70d5e72e.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-04T20:27:52Z",
-      "status": "adopted",
-      "Internal-ID": "213355160"
+      "status": "adopted"
     },
     {
       "ID": "3604",
+      "Internal-ID": "213855265",
       "Name": "Sarah",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/43029a6102578ffaaa84cf26801242bc/ca0f1a40b53ea904609dd6e42e8ad6ca.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-06T22:59:50Z",
-      "status": "adopted",
-      "Internal-ID": "213855265"
+      "status": "adopted"
     },
     {
       "ID": "2774",
+      "Internal-ID": "213177791",
       "Name": "Minnie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/34d3cb9fbc33f661e01f376eef7ec606/60a29e12175fd1d6f6b8756e9883aa6a.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-08T01:58:27Z",
-      "status": "adopted",
-      "Internal-ID": "213177791"
+      "status": "adopted"
     },
     {
       "ID": "3527",
+      "Internal-ID": "213534590",
       "Name": "Edmond",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6aa19786507817e55e0f23ece6ac23c7/85bdf50ddea982583dca24ce24518c1b.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-08T20:41:25Z",
-      "status": "adopted",
-      "Internal-ID": "213534590"
+      "status": "adopted"
     },
     {
       "ID": "3601",
+      "Internal-ID": "213786026",
       "Name": "Rowena",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6441d6ec9e992452d3901e4ceee4e604/88c3d5c610695e61d5f9114b1fed33ee.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-09T16:11:23Z",
-      "status": "adopted",
-      "Internal-ID": "213786026"
+      "status": "adopted"
     },
     {
       "ID": "3550",
+      "Internal-ID": "213641494",
       "Name": "Madi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/818863d69c8bbdcfa834e56f6e5e342a/fe3684c8ab91056a3257d0e0d04cb850.jpeg",
       "Status": "Hospice",
+      "outcomeStatus": null,
       "reason": "hospice_passed",
       "disappearedDate": "2026-07-09T23:04:16Z",
-      "status": "hospice",
-      "Internal-ID": "213641494"
+      "status": "hospice"
     },
     {
       "ID": "3619",
+      "Internal-ID": "213991905",
       "Name": "June",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9529e2195cd13e25d568fb310a91f1fa/f60b97cd5a7f9ce611f71445ab90f15f.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-10T23:52:37Z",
-      "status": "adopted",
-      "Internal-ID": "213991905"
+      "status": "adopted"
     },
     {
       "ID": "3600",
+      "Internal-ID": "213786025",
       "Name": "Joe Pye",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/262c4cd5f197d6c6cbf5ec433fe89c48/b525190a1f50b28950e3dadaf0a7d179.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-11T01:56:34Z",
-      "status": "adopted",
-      "Internal-ID": "213786025"
+      "status": "adopted"
     },
     {
       "ID": "3624",
+      "Internal-ID": "213991913",
       "Name": "Dublin",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6315d295648b97171185e2358f3b887e/c1ef06bb161f64ad37fa5cd760f79aaa.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-11T01:56:34Z",
-      "status": "adopted",
-      "Internal-ID": "213991913"
+      "status": "adopted"
     },
     {
       "ID": "3622",
+      "Internal-ID": "213991909",
       "Name": "Lucky",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ef6f5b10668ebfcb68cb6f2a3c25eb63/98e9c298dd7a9fc3ba8c906189ae30e3.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-11T23:22:29Z",
-      "status": "adopted",
-      "Internal-ID": "213991909"
+      "status": "adopted"
     },
     {
       "ID": "3528",
+      "Internal-ID": "213534591",
       "Name": "Natalia",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/d73f4ad858eb3422154b0616fe7fa246/c8b1df8b017f483ba77235c0939d0e6f.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-13T21:50:03Z",
-      "status": "adopted",
-      "Internal-ID": "213534591"
+      "status": "adopted"
     },
     {
       "ID": "3607",
+      "Internal-ID": "213879443",
       "Name": "Uncle Waldrop",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e551b1aecd1c5ee3224be603ed19b7d2/fd14c45df8cdfd1fe72efcf220c14017.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-14T07:05:35Z",
-      "status": "adopted",
-      "Internal-ID": "213879443"
+      "status": "adopted"
     },
     {
       "ID": "3606",
+      "Internal-ID": "213855267",
       "Name": "Sunrise",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/45eada761d843473b70bf26ee808cd06/fe3be55ce32fefb1b0d9b340e4a65bd1.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-15T17:44:01Z",
-      "status": "adopted",
-      "Internal-ID": "213855267"
+      "status": "adopted"
     },
     {
       "ID": "3596",
+      "Internal-ID": "213786021",
       "Name": "Bonsai",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/28be20394e959fc40cf38f221841ac70/a7fec27255a0130a522957d3a26524d6.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-16T11:27:38Z",
-      "status": "adopted",
-      "Internal-ID": "213786021"
+      "status": "adopted"
     },
     {
       "ID": "3551",
+      "Internal-ID": "213678645",
       "Name": "Sebastian",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8dc6bac305370168f309b789c4c81c87/a71269b989b2c2b6978833d82937f585.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-07-16T15:05:46Z",
-      "status": "other",
-      "Internal-ID": "213678645"
+      "status": "other"
     },
     {
       "ID": "3558",
+      "Internal-ID": "213684446",
       "Name": "Breezy",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/baf208175dfa9fe38182b857930d022e/fa4535d1f7bf6d7c00b4d5a6859467f4.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-16T19:17:30Z",
-      "status": "adopted",
-      "Internal-ID": "213684446"
+      "status": "adopted"
     },
     {
       "ID": "3623",
+      "Internal-ID": "213991912",
       "Name": "Emerald",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f9f38179bad1e71a927f870c4c08c8f3/55fd3283f4c664adaad5e1b0d784140d.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-17T01:58:49Z",
-      "status": "adopted",
-      "Internal-ID": "213991912"
+      "status": "adopted"
     },
     {
       "ID": "3562",
+      "Internal-ID": "213684450",
       "Name": "Augusta",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7680bc14336f5fb1df0cdfda5b647936/909d71ca9aa99dc3fda9cafb575282a3.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-17T17:03:40Z",
-      "status": "adopted",
-      "Internal-ID": "213684450"
+      "status": "adopted"
     },
     {
       "ID": "3621",
+      "Internal-ID": "213991908",
       "Name": "Clover",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6e6d3038f6e4e8e19c96f8dc56b3ef6d/a058f850a2b5deee79ee7250b864f49d.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-18T23:44:28Z",
-      "status": "adopted",
-      "Internal-ID": "213991908"
+      "status": "adopted"
     },
     {
       "ID": "3633",
+      "Internal-ID": "214079918",
       "Name": "Aqua",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/636e4bec8a6aed3a14c45c562588303f/74dde18252537dd077c1776a4da76bee.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-19T01:57:37Z",
-      "status": "adopted",
-      "Internal-ID": "214079918"
+      "status": "adopted"
     },
     {
       "ID": "3609",
+      "Internal-ID": "213889507",
       "Name": "Arya",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/dc05426c3bd278c1a9cb2a2db359afba/ad3d92be1c9d150bcdb8a70a818845fc.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-07-20T15:45:45Z",
-      "status": "other",
-      "Internal-ID": "213889507"
+      "status": "other"
     },
     {
       "ID": "3605",
+      "Internal-ID": "213855266",
       "Name": "Skip",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/df2ea6ed61feacc0a2b140f458072573/4a947d1c204cc4eed46eb452ea51a595.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-21T05:18:51Z",
-      "status": "adopted",
-      "Internal-ID": "213855266"
+      "status": "adopted"
     },
     {
       "ID": "3542",
+      "Internal-ID": "213591754",
       "Name": "Chloe",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9771d7ea06c9b245d130a25b62d69510/1e47e180745f24fd7bdf4b9878691034.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-22T02:07:06Z",
-      "status": "adopted",
-      "Internal-ID": "213591754"
+      "status": "adopted"
     },
     {
       "ID": "1395",
+      "Internal-ID": "213179009",
       "Name": "Alfie (fka Blueberry)",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3b5816688e58e7ea1cbac281eaa2c039/d7298d3383527b79d355f16a3bb80908.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-22T21:59:18Z",
-      "status": "adopted",
-      "Internal-ID": "213179009"
+      "status": "adopted"
     },
     {
       "ID": "3599",
+      "Internal-ID": "213786024",
       "Name": "Sage",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/fc1522f90ebc3b42a112d5802a34506c/84115fc2fb0600d2c3cb9f0f1f59700d.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-22T21:59:18Z",
-      "status": "adopted",
-      "Internal-ID": "213786024"
+      "status": "adopted"
     },
     {
       "ID": "3630",
+      "Internal-ID": "214061040",
       "Name": "Alistair",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/11d4938196a74740260795cdd7a2ac2b/93ce21258e5bc323ec790a712b0d939a.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-24T17:57:24Z",
-      "status": "adopted",
-      "Internal-ID": "214061040"
+      "status": "adopted"
     },
     {
       "ID": "3620",
+      "Internal-ID": "213991906",
       "Name": "Penelope",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f67338dce86670a5425fd8ace389fcfe/22560bada2ff2311efb5c4d3bb66a51f.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-26T01:06:36Z",
-      "status": "adopted",
-      "Internal-ID": "213991906"
+      "status": "adopted"
     },
     {
       "ID": "1099",
+      "Internal-ID": "213178531",
       "Name": "Wish",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/cd2fbd5e559e21c9cc11f45666823950/967bc285801f3a25f5e7c02eb0af3f73.png",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-26T22:28:23Z",
-      "status": "adopted",
-      "Internal-ID": "213178531"
+      "status": "adopted"
     },
     {
       "ID": "3595",
+      "Internal-ID": "213786020",
       "Name": "Holly",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e8285b97012891817e0dbaecc2fa50c4/5f62b3cc3b9585333edc88b6d3746ba4.JPG",
       "Status": "With Sitter",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-07-30T15:46:05Z",
-      "status": "adopted",
-      "Internal-ID": "213786020"
+      "status": "adopted"
     },
     {
       "ID": "3645",
+      "Internal-ID": "214152753",
       "Name": "Rumi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e2aed4235be1a7a014c22abe60fcd45d/c531c0f3c671124b1764c19166aae2f3.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-07-30T22:57:43Z",
-      "status": "adopted",
-      "Internal-ID": "214152753"
+      "status": "adopted"
     },
     {
       "ID": "3637",
+      "Internal-ID": "214093705",
       "Name": "Cricket",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/be9da67a14e3fafea3b8ecfe42bb2813/47154468647024a0309e4b4e56bea156.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-01T21:24:03Z",
-      "status": "adopted",
-      "Internal-ID": "214093705"
+      "status": "adopted"
     },
     {
       "ID": "3602",
+      "Internal-ID": "213838881",
       "Name": "Apollo ",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a13a4bdbf1a20cfc741802176bfe85bb/b31c23744f356f3a16063237d5eae09e.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-08-02T04:49:09Z",
-      "status": "other",
-      "Internal-ID": "213838881"
+      "status": "other"
     },
     {
       "ID": "3626",
+      "Internal-ID": "213991915",
       "Name": "Jade",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b261840322885d35e2112d5eff80a175/3d80a407c91b41c697ba2131e831b59c.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-04T14:57:27Z",
-      "status": "adopted",
-      "Internal-ID": "213991915"
+      "status": "adopted"
     },
     {
       "ID": "3641",
+      "Internal-ID": "214138970",
       "Name": "Scout",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/74e9136f5b890e1bf72274aa37017441/514fc15c49e7499ee395a65272091dfc.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-08-04T20:06:55Z",
-      "status": "other",
-      "Internal-ID": "214138970"
+      "status": "other"
     },
     {
       "ID": "3634",
+      "Internal-ID": "214083631",
       "Name": "Brittany",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/340d799679ca665dd31b4fe12674f105/42db2a7a9e8357128eb9d0c4e36a111c.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-06T01:52:01Z",
-      "status": "adopted",
-      "Internal-ID": "214083631"
+      "status": "adopted"
     },
     {
       "ID": "3640",
+      "Internal-ID": "214127997",
       "Name": "Jasper",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/747c94d3e620d8a81646ce008ff3275b/e1b39ced1e138af9481092c7b99ee79e.png",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-06T01:52:01Z",
-      "status": "adopted",
-      "Internal-ID": "214127997"
+      "status": "adopted"
     },
     {
       "ID": "3452",
+      "Internal-ID": "213344900",
       "Name": "Inoha",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b124e751b6579736469c37159c9a1dab/ce4b4cef6cb6a20b28e844b6ddcc1eac.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-07T00:36:24Z",
-      "status": "adopted",
-      "Internal-ID": "213344900"
+      "status": "adopted"
     },
     {
       "ID": "3627",
+      "Internal-ID": "214031944",
       "Name": "Dahla",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/61f9095a5697b873033d9287acbb57ce/12acae5c539b86fbbb8549fb353c672b.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-07T00:36:24Z",
-      "status": "adopted",
-      "Internal-ID": "214031944"
+      "status": "adopted"
     },
     {
       "ID": "3638",
+      "Internal-ID": "214094994",
       "Name": "Ruby",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e7ca4f7ebe7b1bbaad7fcd6ce7e01615/f3bc5a4a11b5040e94be37b49d4dbc83.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-07T14:46:17Z",
-      "status": "adopted",
-      "Internal-ID": "214094994"
+      "status": "adopted"
     },
     {
       "ID": "3532",
+      "Internal-ID": "213587853",
       "Name": "Henry",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/32b6a5e35194b888debb06167b61e9a2/6c2dabc7fd0b7bbc856c2c572be20110.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-08T03:05:20Z",
-      "status": "adopted",
-      "Internal-ID": "213587853"
+      "status": "adopted"
     },
     {
       "ID": "3643",
+      "Internal-ID": "214152749",
       "Name": "KiKi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/947835a8876f976611bfcfb48c502a35/88ff8a079a520bd396000897ee3a1b9b.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-09T19:26:18Z",
-      "status": "adopted",
-      "Internal-ID": "214152749"
+      "status": "adopted"
     },
     {
       "ID": "3635",
+      "Internal-ID": "214092766",
       "Name": "Luna Beth",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8267216c2172a7a54c1a88aff8a45b31/af01064849aa89ef586130f95af68a7e.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-09T19:55:39Z",
-      "status": "adopted",
-      "Internal-ID": "214092766"
+      "status": "adopted"
     },
     {
       "ID": "3646",
+      "Internal-ID": "214152754",
       "Name": "Artemis",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/28f7d8e59c52813a592faf37ec95f98e/7f33827c648d5c1d58b47e21f3e85717.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-11T14:51:14Z",
-      "status": "adopted",
-      "Internal-ID": "214152754"
+      "status": "adopted"
     },
     {
       "ID": "3593",
+      "Internal-ID": "213786017",
       "Name": "Daisy",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e7aa60d607048149473158de046d0eac/fa079cb5984d379f97328e61f9e15780.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-11T23:31:43Z",
-      "status": "adopted",
-      "Internal-ID": "213786017"
+      "status": "adopted"
     },
     {
       "ID": "3625",
+      "Internal-ID": "213991914",
       "Name": "Finn",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/364e7ffc672f44711eb13ea1fe4b8c98/949ffd3f0731ed9a421b68c1d6543e99.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-11T23:31:43Z",
-      "status": "adopted",
-      "Internal-ID": "213991914"
+      "status": "adopted"
     },
     {
       "ID": "3647",
+      "Internal-ID": "214152755",
       "Name": "Leah",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/21aaf593b2a375ffd2f6fa116c0c0a5c/6bdffc6f04e6dfd5eb0c0ed664cede4d.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-13T12:52:09Z",
-      "status": "adopted",
-      "Internal-ID": "214152755"
+      "status": "adopted"
     },
     {
       "ID": "3653",
+      "Internal-ID": "214152762",
       "Name": "Zero",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/fd56c59d4ca95b2d62437897a1421d8f/fa16839237db48fba07376cf1d8c7d42.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-14T14:10:37Z",
-      "status": "adopted",
-      "Internal-ID": "214152762"
+      "status": "adopted"
     },
     {
       "ID": "3479",
+      "Internal-ID": "213447320",
       "Name": "Lilly",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/13fa41f966385fafdf6fdb9623a3ef25/46d02bd58601e501013f482f4e5a522f.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-14T15:13:01Z",
-      "status": "adopted",
-      "Internal-ID": "213447320"
+      "status": "adopted"
     },
     {
       "ID": "3611",
+      "Internal-ID": "213937628",
       "Name": "Obie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6c894c62f4b514359807cd30d5eba0f7/40ddbd4d632e4b6bfd20574b2785f46d.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-08-15T02:09:21Z",
-      "status": "other",
-      "Internal-ID": "213937628"
+      "status": "other"
     },
     {
       "ID": "3612",
+      "Internal-ID": "213937985",
       "Name": "Whiskey",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9680591b4183d7299050ae03712af0d7/531926b86d5b9bf41e2e43c814f4738a.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-16T18:53:10Z",
-      "status": "adopted",
-      "Internal-ID": "213937985"
+      "status": "adopted"
     },
     {
       "ID": "3610",
+      "Internal-ID": "213899765",
       "Name": "Sabo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/94ba1b71f3a68b58c2e239b82c4cb6a6/67293b984ab14df7f2ca7a8228127c22.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-08-18T15:34:59Z",
-      "status": "other",
-      "Internal-ID": "213899765"
+      "status": "other"
     },
     {
       "ID": "3660",
+      "Internal-ID": "214254189",
       "Name": "Morgan Riley",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/29b925eba4136a89f552afda76ea78cf/a4d45ef8e5c1abdac8e7577c819c4475.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-08-18T15:34:59Z",
-      "status": "other",
-      "Internal-ID": "214254189"
+      "status": "other"
     },
     {
       "ID": "3541",
+      "Internal-ID": "213591752",
       "Name": "Marigold",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9b9c418c243888b56678f1572fc3c96c/8c2eadb22abeffca0a6767dd40eb24b3.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-19T00:47:11Z",
-      "status": "adopted",
-      "Internal-ID": "213591752"
+      "status": "adopted"
     },
     {
       "ID": "3603",
+      "Internal-ID": "213855262",
       "Name": "Sheila",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/d40697917fcb71bfb061664c29678678/ebb95071719e7afd7b5549001ef6ac2d.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-19T22:48:09Z",
-      "status": "adopted",
-      "Internal-ID": "213855262"
+      "status": "adopted"
     },
     {
       "ID": "3654",
+      "Internal-ID": "214152766",
       "Name": "Lily",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/63fd28fbabe2672368f73917c83be7ef/2cf6ab3f1e5c6453204bd5388757281f.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-20T03:22:57Z",
-      "status": "adopted",
-      "Internal-ID": "214152766"
+      "status": "adopted"
     },
     {
       "ID": "3642",
+      "Internal-ID": "214152747",
       "Name": "Carlos",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/98fd024f3f293b455cd954e1f24f6bec/ed7be521338dd808425c358428f913c6.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-20T14:27:13Z",
-      "status": "adopted",
-      "Internal-ID": "214152747"
+      "status": "adopted"
     },
     {
       "ID": "2350",
+      "Internal-ID": "213178951",
       "Name": "Jane",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6c18b1cf063e1b195dafbbea29ac0d65/dd0662db9097ad9a15ed5476917a5235.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-20T22:52:03Z",
-      "status": "adopted",
-      "Internal-ID": "213178951"
+      "status": "adopted"
     },
     {
       "ID": "3657",
+      "Internal-ID": "214218207",
       "Name": "Emma",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/807159fa12505c2630daaeca8bea5550/c77816933eb7b576f30be7a45e805147.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-21T02:19:19Z",
-      "status": "adopted",
-      "Internal-ID": "214218207"
+      "status": "adopted"
     },
     {
       "ID": "3631",
+      "Internal-ID": "214061046",
       "Name": "Benedict",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/218956d3c4aef1786bbf9f80c9944513/d96e40d3f4a7ef28577e0b3eb26b9e49.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-21T17:53:35Z",
-      "status": "adopted",
-      "Internal-ID": "214061046"
+      "status": "adopted"
     },
     {
       "ID": "3556",
+      "Internal-ID": "213684443",
       "Name": "Birdie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/258c93d8c416e159b2878a6e818a8aa7/117b7807d913b5f6cc34269735ea0939.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-23T17:42:36Z",
-      "status": "adopted",
-      "Internal-ID": "213684443"
+      "status": "adopted"
     },
     {
       "ID": "3613",
+      "Internal-ID": "213937986",
       "Name": "Pete",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b990e3f6a6abd0cb324bdf37306c2ad3/72df844f128e3c535fb92296894bf0b6.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-24T22:17:06Z",
-      "status": "adopted",
-      "Internal-ID": "213937986"
+      "status": "adopted"
     },
     {
       "ID": "3692",
+      "Internal-ID": "214320097",
       "Name": "Lola May",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e1d31224c45570238aac56b69500446f/050ef57eefd6eb90128a434632890c1c.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-30T23:39:10Z",
-      "status": "adopted",
-      "Internal-ID": "214320097"
+      "status": "adopted"
     },
     {
       "ID": "3672",
+      "Internal-ID": "214319994",
       "Name": "Baloo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/13ab59adbbae4bb2c4c0631a6114da43/9dc47eab80a8de0c07b59b4570588380.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-31T21:57:41Z",
-      "status": "adopted",
-      "Internal-ID": "214319994"
+      "status": "adopted"
     },
     {
       "ID": "3694",
+      "Internal-ID": "214320112",
       "Name": "Mousse",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/eb811a96658e254b0b6e150151a7c38d/f93a0d8f821ef4cd3d959caf2046d3b7.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-08-31T21:57:42Z",
-      "status": "adopted",
-      "Internal-ID": "214320112"
+      "status": "adopted"
     },
     {
       "ID": "3650",
+      "Internal-ID": "214152758",
       "Name": "Creed",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/896d51aa6ec759535ebfb3783ca7db57/51eecd664a8b19cbcd950058a8fdf831.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-03T19:58:52Z",
-      "status": "adopted",
-      "Internal-ID": "214152758"
+      "status": "adopted"
     },
     {
       "ID": "3661",
+      "Internal-ID": "214255016",
       "Name": "Arlo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e9ad5dcbe7fb0e9adb2e212b7d5c4e62/9b0b28fa29111076bca2ff5c1126484a.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-05T18:42:13Z",
-      "status": "adopted",
-      "Internal-ID": "214255016"
+      "status": "adopted"
     },
     {
       "ID": "3685",
+      "Internal-ID": "214320071",
       "Name": "Mel",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/48c6734270f9b3f56f951e726a22cb18/1e90667b64484bd2fc89b9af48b42eea.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-06T16:21:22Z",
-      "status": "adopted",
-      "Internal-ID": "214320071"
+      "status": "adopted"
     },
     {
       "ID": "3688",
+      "Internal-ID": "214320084",
       "Name": "Mani",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ff533a75043ec88bac349c216a0adb66/a9a711fd50775e7ee6b7d91bd8e3f4e2.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-07T22:55:20Z",
-      "status": "adopted",
-      "Internal-ID": "214320084"
+      "status": "adopted"
     },
     {
       "ID": "3629",
+      "Internal-ID": "214061017",
       "Name": "Fenwick",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a36980e4fe92a1a9c49db368ea77bfb5/e74792d10ccd1defbe5d18b133a8c10d.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-08T00:50:53Z",
-      "status": "adopted",
-      "Internal-ID": "214061017"
+      "status": "adopted"
     },
     {
       "ID": "3649",
+      "Internal-ID": "214152757",
       "Name": "Rockelle",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3e5213d44c2a12c70b29e0e15a3ca706/3c54dbbe6bda0906f594966fd2938769.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-08T14:17:04Z",
-      "status": "adopted",
-      "Internal-ID": "214152757"
+      "status": "adopted"
     },
     {
       "ID": "3662",
+      "Internal-ID": "214281445",
       "Name": "Sirus",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2396895f5d519a9ad4330d796758acb5/580b2411a9a06ebc6fa82c97a53c5d1e.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-09T01:20:25Z",
-      "status": "adopted",
-      "Internal-ID": "214281445"
+      "status": "adopted"
     },
     {
       "ID": "3693",
+      "Internal-ID": "214320100",
       "Name": "Scarlet",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/47f6da62431a6fbe9a3c31e4980656bd/c266079571a1b4f920199dea3730554a.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-09T06:13:59Z",
-      "status": "adopted",
-      "Internal-ID": "214320100"
+      "status": "adopted"
     },
     {
       "ID": "3666",
+      "Internal-ID": "214302659",
       "Name": "Gunner",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4ad62741448ee6dfe098e399cbf39ae5/cc2f89ba4498928ca8f101a1f75f66cb.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-09T15:40:55Z",
-      "status": "adopted",
-      "Internal-ID": "214302659"
+      "status": "adopted"
     },
     {
       "ID": "3639",
+      "Internal-ID": "214119790",
       "Name": "Simon Says",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/75299d473d0a5b7a9aec37cebdb797e1/b6f262ff408bafc5932f1c58ed792f1b.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-09T23:43:03Z",
-      "status": "adopted",
-      "Internal-ID": "214119790"
+      "status": "adopted"
     },
     {
       "ID": "3699",
+      "Internal-ID": "214327205",
       "Name": "Fluffykins",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/089a48fccb2a6aa9a087af32a7516c9c/f5b702033e94382f26eadd8bf3a37fe1.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-09T23:43:03Z",
-      "status": "adopted",
-      "Internal-ID": "214327205"
+      "status": "adopted"
     },
     {
       "ID": "3655",
+      "Internal-ID": "214207698",
       "Name": "Roo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/807900400cbaf2057b1a99bec98572c3/8130ba779247dffcd15f9410b696cf0c.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-10T16:33:56Z",
-      "status": "adopted",
-      "Internal-ID": "214207698"
+      "status": "adopted"
     },
     {
       "ID": "3591",
+      "Internal-ID": "213772138",
       "Name": "Moka",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ffa13da72e5d09ab9444abc313ee25b4/e98f25e2cdd14499f3c90050c8236dcc.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-11T02:19:46Z",
-      "status": "adopted",
-      "Internal-ID": "213772138"
+      "status": "adopted"
     },
     {
       "ID": "3674",
+      "Internal-ID": "214320059",
       "Name": "Porter",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ce798f6260318cff544b1e30e298be4f/fc1c82ecefdfb04b8afae5a109323aa6.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-12T17:34:29Z",
-      "status": "adopted",
-      "Internal-ID": "214320059"
+      "status": "adopted"
     },
     {
       "ID": "3686",
+      "Internal-ID": "214320076",
       "Name": "Syd",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a056a38d5429d37884dc4ac9eb679ded/64d52f3611eb0132128e3ea74b88bbe6.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-12T17:34:29Z",
-      "status": "adopted",
-      "Internal-ID": "214320076"
+      "status": "adopted"
     },
     {
       "ID": "3689",
+      "Internal-ID": "214320088",
       "Name": "Cosmo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b46c134bb94c4d6c09ac23a4f58e579e/230bfc488cef376c457a48bf4ba09761.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-12T17:34:29Z",
-      "status": "adopted",
-      "Internal-ID": "214320088"
+      "status": "adopted"
     },
     {
       "ID": "3701",
+      "Internal-ID": "214398346",
       "Name": "Toby",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/93bd64e6f7ae273ac2d27d4eaf4efe50/9fd3c5686354b79bbe0b9c181a3fbc17.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-12T17:34:29Z",
-      "status": "adopted",
-      "Internal-ID": "214398346"
+      "status": "adopted"
     },
     {
       "ID": "3670",
+      "Internal-ID": "214319988",
       "Name": "Ginger",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/28e47e5fa51518c81d8a0f901eeadabe/141ee5319fee6dfb2dd0dda3d2ded178.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-12T19:58:01Z",
-      "status": "adopted",
-      "Internal-ID": "214319988"
+      "status": "adopted"
     },
     {
       "ID": "3691",
+      "Internal-ID": "214320095",
       "Name": "Clay",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/587db3b71d98dc6e1fd1313adc9320e6/deea2df3eaf683ea71bb51f0b3dcc32a.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-12T19:58:01Z",
-      "status": "adopted",
-      "Internal-ID": "214320095"
+      "status": "adopted"
     },
     {
       "ID": "3697",
+      "Internal-ID": "214322341",
       "Name": "Ripple",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7fb4e194adc9bf000780291eb7d3f301/613b1175014847ba7ee835e9e9d37ed2.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-13T02:25:31Z",
-      "status": "adopted",
-      "Internal-ID": "214322341"
+      "status": "adopted"
     },
     {
       "ID": "3696",
+      "Internal-ID": "214320157",
       "Name": "Bindi Sue",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5cfd5307eda445b107deb59dfae87928/bcce90f255776f300bee5e068511e2e5.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-13T23:49:07Z",
-      "status": "adopted",
-      "Internal-ID": "214320157"
+      "status": "adopted"
     },
     {
       "ID": "3521",
+      "Internal-ID": "213497174",
       "Name": "Maya",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/007cbecc5d53a35749f416dd24c38f5a/8e37f4bf7f879983b88347d24dfe2f81.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-15T16:15:56Z",
-      "status": "adopted",
-      "Internal-ID": "213497174"
+      "status": "adopted"
     },
     {
       "ID": "3636",
+      "Internal-ID": "214093513",
       "Name": "Skye",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/18f32d3f8bf6753d237494685dd3368c/182b2a46b95193674360b16a372d65f7.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-15T22:34:47Z",
-      "status": "adopted",
-      "Internal-ID": "214093513"
+      "status": "adopted"
     },
     {
       "ID": "3667",
+      "Internal-ID": "214317250",
       "Name": "Minnie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f80e1d8605597144823f0cfe5e96b6b5/82df1f2faa800d7ed89dc6fbc8d42587.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-16T21:57:04Z",
-      "status": "adopted",
-      "Internal-ID": "214317250"
+      "status": "adopted"
     },
     {
       "ID": "3675",
+      "Internal-ID": "214320060",
       "Name": "Jethro",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9ab880c81e15329c63471fb34e26d6e0/f1e3c0ebb8de4a623925fa03e0f75503.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-17T00:04:16Z",
-      "status": "adopted",
-      "Internal-ID": "214320060"
+      "status": "adopted"
     },
     {
       "ID": "3684",
+      "Internal-ID": "214320070",
       "Name": "Addie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ce9982967cad16ce731aec71e9d6c0cf/fd1af4237aa5ca4123bbd8e7663ae672.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-17T10:11:31Z",
-      "status": "adopted",
-      "Internal-ID": "214320070"
+      "status": "adopted"
     },
     {
       "ID": "2754",
+      "Internal-ID": "213177575",
       "Name": "Twinkle Toes",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7fb789bda7dfb47524a435bfaf00d21b/4e37ce9aa1dfe08b3756f9c6fce2176f.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-17T22:18:23Z",
-      "status": "adopted",
-      "Internal-ID": "213177575"
+      "status": "adopted"
     },
     {
       "ID": "3581",
+      "Internal-ID": "213704418",
       "Name": "Ruthie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/053512e637b48f1fe0b395659a260a10/7fe73a76eb55f21a47423334e23b8564.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-17T22:18:23Z",
-      "status": "adopted",
-      "Internal-ID": "213704418"
+      "status": "adopted"
     },
     {
       "ID": "3648",
+      "Internal-ID": "214152756",
       "Name": "Belle",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0143b827260408c3cadfe6ecfdf39332/2b309f849d594b1cbf95f86749c4b0fb.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-17T22:18:23Z",
-      "status": "adopted",
-      "Internal-ID": "214152756"
+      "status": "adopted"
     },
     {
       "ID": "3628",
+      "Internal-ID": "214042195",
       "Name": "Callie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a798d243f24bae4679ecc2fa9d669ac4/57c2d73790cb7c405ca376a9ba946e28.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-25T08:24:02Z",
-      "status": "adopted",
-      "Internal-ID": "214042195"
+      "status": "adopted"
     },
     {
       "ID": "3480",
+      "Internal-ID": "213447472",
       "Name": "Nellie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/85a0abf16bd9fd517aeeb8d71f538392/0d4b500ca96308da271075234c398269.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-25T14:00:43Z",
-      "status": "adopted",
-      "Internal-ID": "213447472"
+      "status": "adopted"
     },
     {
       "ID": "3695",
+      "Internal-ID": "214320115",
       "Name": "Pixie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ae48af0b5a9df3c5e001f61dd264b84c/6bdffdb6b64c4e44543ab9126764a2f0.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-25T18:46:04Z",
-      "status": "adopted",
-      "Internal-ID": "214320115"
+      "status": "adopted"
     },
     {
       "ID": "3590",
+      "Internal-ID": "213765756",
       "Name": "Cash",
       "CoverPhoto": "https://new-s3.shelterluv.com/public/img/profile_photo/default_dog.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-25T21:54:48Z",
-      "status": "adopted",
-      "Internal-ID": "213765756"
+      "status": "adopted"
     },
     {
       "ID": "3702",
+      "Internal-ID": "214435034",
       "Name": "Apache",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5c6e8f27954a6db82c6121c2f6cca451/405f15441015cd11bb39c2f8ccfcdd06.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-26T05:14:23Z",
-      "status": "adopted",
-      "Internal-ID": "214435034"
+      "status": "adopted"
     },
     {
       "ID": "3668",
+      "Internal-ID": "214319985",
       "Name": "Bob",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/a32bb29bca9c79b0ea315c9dbe3d3d39/191fa8a8124640fd6f36d1f0228d5719.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-26T18:11:38Z",
-      "status": "adopted",
-      "Internal-ID": "214319985"
+      "status": "adopted"
     },
     {
       "ID": "3683",
+      "Internal-ID": "214320069",
       "Name": "Taz",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0800c7f7f9d57b4f7249b4ba5237556f/d03e47135365f6cfb4aeabdff1c96f61.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-30T18:29:55Z",
-      "status": "adopted",
-      "Internal-ID": "214320069"
+      "status": "adopted"
     },
     {
       "ID": "3687",
+      "Internal-ID": "214320081",
       "Name": "Bane ",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/bcf410d5a570a61e20d431df231e28ee/5e2f2afb05197e57b5a5c5312a1b6257.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-30T18:29:55Z",
-      "status": "adopted",
-      "Internal-ID": "214320081"
+      "status": "adopted"
     },
     {
       "ID": "3669",
+      "Internal-ID": "214319986",
       "Name": "Baxter",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0a76482d1fe8d6ed3d8b8ad23c6151c3/baf82867a75fad083a7c9590345ce998.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-09-30T22:30:12Z",
-      "status": "adopted",
-      "Internal-ID": "214319986"
+      "status": "adopted"
     },
     {
       "ID": "3671",
+      "Internal-ID": "214319991",
       "Name": "Esthi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/584d1152737f45241583d3bc010fea5b/969ac14cd17c8ae199218da7a7320de0.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-01T01:43:26Z",
-      "status": "adopted",
-      "Internal-ID": "214319991"
+      "status": "adopted"
     },
     {
       "ID": "3673",
+      "Internal-ID": "214319996",
       "Name": "Fifi Noelle",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/aee8517579353657e19d1ded2e04e383/a167cc1f66c3a28551d940c168b2088d.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-01T01:43:26Z",
-      "status": "adopted",
-      "Internal-ID": "214319996"
+      "status": "adopted"
     },
     {
       "ID": "3676",
+      "Internal-ID": "214320061",
       "Name": "Queso Blanco",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/d1d648a03cc34b1a6fa49c24236fc591/9b7cd2bac2db93074cd8fafef762f5e9.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-01T01:43:26Z",
-      "status": "adopted",
-      "Internal-ID": "214320061"
+      "status": "adopted"
     },
     {
       "ID": "3651",
+      "Internal-ID": "214152759",
       "Name": "Malibu",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3d46480ade429323d127997c665b6ded/e7a6169774073dd7e390228f273cc2cf.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-02T00:22:36Z",
-      "status": "adopted",
-      "Internal-ID": "214152759"
+      "status": "adopted"
     },
     {
       "ID": "3705",
+      "Internal-ID": "214562569",
       "Name": "Moose ",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/36b11c6b313b9ee10a91606d3ef076c5/7420f7bc433e401b1af3e561d5ca433e.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-02T00:22:36Z",
-      "status": "adopted",
-      "Internal-ID": "214562569"
+      "status": "adopted"
     },
     {
       "ID": "3700",
+      "Internal-ID": "214385491",
       "Name": "Teddy",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/d63172b84b550f79cdef895fc2feb836/9e6dd2d494c826392c9bf03373f39e1c.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-02T05:56:38Z",
-      "status": "adopted",
-      "Internal-ID": "214385491"
+      "status": "adopted"
     },
     {
       "ID": "3576",
+      "Internal-ID": "213697575",
       "Name": "Buddy the Hound",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b4c4c36d34813177eb57a3c3e89321c2/c49ae73a85b6a4a4f59f2300b6f64828.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-10-04T06:07:16Z",
-      "status": "other",
-      "Internal-ID": "213697575"
+      "status": "other"
     },
     {
       "ID": "3707",
+      "Internal-ID": "214615676",
       "Name": "Barkley",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6490d547f3e302f23b9078c8531432e3/e76a9a4bf2153e2fcbead155bde01375.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-04T17:12:48Z",
-      "status": "adopted",
-      "Internal-ID": "214615676"
+      "status": "adopted"
     },
     {
       "ID": "3708",
+      "Internal-ID": "214615678",
       "Name": "Mimi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/918d8f77119085dfb6e6d9cfdd981622/99a4f1b70d2b33e3e32853105db27da6.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-04T17:12:48Z",
-      "status": "adopted",
-      "Internal-ID": "214615678"
+      "status": "adopted"
     },
     {
       "ID": "3698",
+      "Internal-ID": "214327204",
       "Name": "Heath",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c99e0b27cfe579eab21b5cf3f70a2b7c/fed744101a97c030dd8b1658346088ca.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-05T18:39:48Z",
-      "status": "adopted",
-      "Internal-ID": "214327204"
+      "status": "adopted"
     },
     {
       "ID": "3710",
+      "Internal-ID": "214615682",
       "Name": "Betsy",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/cb123ed9cc2e5e470b55c07978a684a3/4e93142cdbd4b12bc83d9097671cedae.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-08T16:41:36Z",
-      "status": "adopted",
-      "Internal-ID": "214615682"
+      "status": "adopted"
     },
     {
       "ID": "3681",
+      "Internal-ID": "214320067",
       "Name": "Sir Nils Olav",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/70cbea78bc463e512988859d8b7eee03/8433e914ea00b96456af9d85faa3e9d9.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-11T00:05:33Z",
-      "status": "adopted",
-      "Internal-ID": "214320067"
+      "status": "adopted"
     },
     {
       "ID": "3722",
+      "Internal-ID": "214728430",
       "Name": "Marley",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c8534e6b28980a2480062797fc4597bf/a62f72169608660b5eb8a147497e5804.jpeg",
       "Status": "Not available",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-10-11T00:05:33Z",
-      "status": "other",
-      "Internal-ID": "214728430"
+      "status": "other"
     },
     {
       "ID": "3711",
+      "Internal-ID": "214615683",
       "Name": "Caprese",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/20f055dadd127c98a6f6ba5fdbb823c7/b7de2ef69573a37feb1bc49b0373e1a4.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-12T01:28:10Z",
-      "status": "adopted",
-      "Internal-ID": "214615683"
+      "status": "adopted"
     },
     {
       "ID": "3713",
+      "Internal-ID": "214615685",
       "Name": "Biscotti",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8ec9e11d77fd5b0089ca88fea3960fc1/baf79b5323f8eb038e91f9e244602b3f.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-12T23:41:21Z",
-      "status": "adopted",
-      "Internal-ID": "214615685"
+      "status": "adopted"
     },
     {
       "ID": "3677",
+      "Internal-ID": "214320062",
       "Name": "Parker",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/72e7a35a26e962b629ed519208b4c734/c79718721eccdf89fdeaa1d565bf51aa.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-13T19:24:36Z",
-      "status": "adopted",
-      "Internal-ID": "214320062"
+      "status": "adopted"
     },
     {
       "ID": "3712",
+      "Internal-ID": "214615684",
       "Name": "Espresso",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/47d117009ffbaee13f5d6af2e1dc65ea/145e814379020649763eae576bf69c3b.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-14T21:50:40Z",
-      "status": "adopted",
-      "Internal-ID": "214615684"
+      "status": "adopted"
     },
     {
       "ID": "3665",
+      "Internal-ID": "214291180",
       "Name": "Bailey",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ae793c7c60ffb7fef712253ea2b12806/abd8508eaba2904f508dca02287520fe.JPG",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-15T04:56:35Z",
-      "status": "adopted",
-      "Internal-ID": "214291180"
+      "status": "adopted"
     },
     {
       "ID": "3714",
+      "Internal-ID": "214615686",
       "Name": "Cannoli",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b28191f58b04bef26621b780062f4221/b792abc743d8c9b25022dca23549df31.png",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-15T18:47:45Z",
-      "status": "adopted",
-      "Internal-ID": "214615686"
+      "status": "adopted"
     },
     {
       "ID": "3717",
+      "Internal-ID": "214615691",
       "Name": "Tiramisu",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3c8df61269a302df7584b5f4c33ba6e0/d72045d406507ec4014f3de32f3fa9d0.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-16T17:45:30Z",
-      "status": "adopted",
-      "Internal-ID": "214615691"
+      "status": "adopted"
     },
     {
       "ID": "3678",
+      "Internal-ID": "214320063",
       "Name": "Alfredo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/113ad8770e72c760ece494d2ea51f235/6f728ad9699a274bd251630f9ae71c26.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-17T16:32:56Z",
-      "status": "adopted",
-      "Internal-ID": "214320063"
+      "status": "adopted"
     },
     {
       "ID": "3709",
+      "Internal-ID": "214615680",
       "Name": "Banjo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/727b8c043ca473e84f8640017b547cec/7744211a872cee051a3654386b33d1da.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-18T14:44:50Z",
-      "status": "adopted",
-      "Internal-ID": "214615680"
+      "status": "adopted"
     },
     {
       "ID": "2636",
+      "Internal-ID": "213179858",
       "Name": "Bailey",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/e013b637d7a11c19d2df6bf0d5d8462e/19cb798ad5adf1146183c488f3e2b2ad.png",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-10-18T19:54:55Z",
-      "status": "other",
-      "Internal-ID": "213179858"
+      "status": "other"
     },
     {
       "ID": "1442",
+      "Internal-ID": "213179490",
       "Name": "Sugar",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ddc23e1ec2a72b4554beea44c425c104/8d29079f79204a8d85f2cdcfe5651b7c.png",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-10-21T12:07:49Z",
-      "status": "other",
-      "Internal-ID": "213179490"
+      "status": "other"
     },
     {
       "ID": "3721",
+      "Internal-ID": "214728114",
       "Name": "Piglet",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4d25c8256c52c8f781a825a722ab2233/559a25a9d290e7cb25c770c46ddaff4b.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-21T23:50:20Z",
-      "status": "adopted",
-      "Internal-ID": "214728114"
+      "status": "adopted"
     },
     {
       "ID": "3656",
+      "Internal-ID": "214218202",
       "Name": "Rosie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/eb07d1d8ad4091c5c630b58d975481af/dc4747700e39c6137d4d4445a701037d.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-24T17:07:21Z",
-      "status": "adopted",
-      "Internal-ID": "214218202"
+      "status": "adopted"
     },
     {
       "ID": "3658",
+      "Internal-ID": "214229995",
       "Name": "Brutus",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/36eac79060b994b5c7c1e5bdecf3a082/648f501469b13a87f82980894114da62.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-25T05:01:31Z",
-      "status": "adopted",
-      "Internal-ID": "214229995"
+      "status": "adopted"
     },
     {
       "ID": "3659",
+      "Internal-ID": "214230074",
       "Name": "Otis",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/52d590d56051351d0d6173d05875976b/2686a2b6359cb9fb74722c124fa57d16.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-25T05:01:31Z",
-      "status": "adopted",
-      "Internal-ID": "214230074"
+      "status": "adopted"
     },
     {
       "ID": "3740",
+      "Internal-ID": "214818360",
       "Name": "Inara",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/1ccaa8bbfe1a253e05c65f56041e137a/38c25b4f188eead8a3ed08a897e0433a.JPG",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-26T00:54:23Z",
-      "status": "adopted",
-      "Internal-ID": "214818360"
+      "status": "adopted"
     },
     {
       "ID": "3715",
+      "Internal-ID": "214615689",
       "Name": "Meatball",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8115b9cc34344ed43775a823d988f36c/d663337e67fa4b0e8a0f12166a589fb8.png",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-26T22:57:37Z",
-      "status": "adopted",
-      "Internal-ID": "214615689"
+      "status": "adopted"
     },
     {
       "ID": "3723",
+      "Internal-ID": "214732432",
       "Name": "Java",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9b8b8c0859d753bb3a50ea05247c727d/c18ffacd740333371c539b5703b08973.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-26T22:57:37Z",
-      "status": "adopted",
-      "Internal-ID": "214732432"
+      "status": "adopted"
     },
     {
       "ID": "3652",
+      "Internal-ID": "214152760",
       "Name": "Kyle",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/fc7543675b90d4bbdb9471231e476e74/26ad4b69f18defbe7901abefa9ff657c.jpg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-27T22:47:05Z",
-      "status": "adopted",
-      "Internal-ID": "214152760"
+      "status": "adopted"
     },
     {
       "ID": "3730",
+      "Internal-ID": "214732439",
       "Name": "Sasha",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/99271cd88e5ee0451b6d297c100e0c8f/17ab3c794a196365b201d2c19588bcbe.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-27T22:47:05Z",
-      "status": "adopted",
-      "Internal-ID": "214732439"
+      "status": "adopted"
     },
     {
       "ID": "3718",
+      "Internal-ID": "214695886",
       "Name": "Ringo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/bfab258fd7c9b4fd00134af8af12170d/44701d0c559cd95f101b7d085aa21f8b.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-28T23:57:04Z",
-      "status": "adopted",
-      "Internal-ID": "214695886"
+      "status": "adopted"
     },
     {
       "ID": "3729",
+      "Internal-ID": "214732438",
       "Name": "Loki",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/06bbc415f4cc913593a2c17dd9ea67fb/51eb099165c7557ef783d8047a13c64e.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-29T04:22:29Z",
-      "status": "adopted",
-      "Internal-ID": "214732438"
+      "status": "adopted"
     },
     {
       "ID": "3704",
+      "Internal-ID": "214485671",
       "Name": "Little Bear",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c7055d62a951465cbbc69305bad4b873/69dca087a8124aeb688ef201be00ac6a.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-30T07:36:14Z",
-      "status": "adopted",
-      "Internal-ID": "214485671"
+      "status": "adopted"
     },
     {
       "ID": "3716",
+      "Internal-ID": "214615690",
       "Name": "Pesto",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/301129eb3505a36e5490899753ae304f/dc2774b71b520b0d4561f633586c8588.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-10-30T14:43:29Z",
-      "status": "adopted",
-      "Internal-ID": "214615690"
+      "status": "adopted"
     },
     {
       "ID": "3734",
+      "Internal-ID": "214732443",
       "Name": "Cherokee",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7ebdd1d0c8ade2f4c8c066b9649adc49/3d5a0ba7e0cdd8ef5ffd26f375f01897.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-04T02:50:29Z",
-      "status": "adopted",
-      "Internal-ID": "214732443"
+      "status": "adopted"
     },
     {
       "ID": "3706",
+      "Internal-ID": "214615675",
       "Name": "Berry",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/43a7c02a52f0ff6d1a986e98f0ce2e66/c86a5cd3e01ad0d66efbcc7f301fb92b.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-06T21:40:49Z",
-      "status": "adopted",
-      "Internal-ID": "214615675"
+      "status": "adopted"
     },
     {
       "ID": "3679",
+      "Internal-ID": "214320064",
       "Name": "Monona",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/30af1fe2b78bf9d29bb6c941dcbca859/2df67b4a4f15baf9d3930f663fa43746.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-08T20:03:27Z",
-      "status": "adopted",
-      "Internal-ID": "214320064"
+      "status": "adopted"
     },
     {
       "ID": "3739",
+      "Internal-ID": "214818337",
       "Name": "Reno",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3a0662540f91d5bbd86d47087eac6086/bfbeaa193bc99cb6cf318eb17953205c.JPG",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-09T22:35:11Z",
-      "status": "adopted",
-      "Internal-ID": "214818337"
+      "status": "adopted"
     },
     {
       "ID": "3680",
+      "Internal-ID": "214320066",
       "Name": "McQueen",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/31c403e60288849689062f4e4260d2a6/648e9e6be91a27a9832175d483cca8fd.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-14T15:14:25Z",
-      "status": "adopted",
-      "Internal-ID": "214320066"
+      "status": "adopted"
     },
     {
       "ID": "3690",
+      "Internal-ID": "214320091",
       "Name": "Frenchi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/3e71d1e6d766aaa9ac88fb7cf0e16967/f5e7fdfe8f884f5fb2af798245951c1c.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-15T18:59:39Z",
-      "status": "adopted",
-      "Internal-ID": "214320091"
+      "status": "adopted"
     },
     {
       "ID": "3736",
+      "Internal-ID": "214807297",
       "Name": "Eevee ",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/40294615c3a1d567ff500009ee544e86/6c05ff3b8d50277ed0fb702527745d0f.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-11-17T21:09:28Z",
-      "status": "other",
-      "Internal-ID": "214807297"
+      "status": "other"
     },
     {
       "ID": "3720",
+      "Internal-ID": "214728111",
       "Name": "Simba",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/da2e58b5e844eda8fbf86d5eb52775f7/1bd2457cec0a9595868caacd7f35e6fa.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-20T07:55:56Z",
-      "status": "adopted",
-      "Internal-ID": "214728111"
+      "status": "adopted"
     },
     {
       "ID": "3732",
+      "Internal-ID": "214732441",
       "Name": "Kasey",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b62578b0bffa0c195a690d587b376be7/36a83d6e7a9eb15af8e3ed9c1a80e24e.jpg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-20T16:36:55Z",
-      "status": "adopted",
-      "Internal-ID": "214732441"
+      "status": "adopted"
     },
     {
       "ID": "3756",
+      "Internal-ID": "214942609",
       "Name": "Kai",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/6a387270ac47fc4a8c489b6e260b084a/d6bf2aed237c28174a0f895808b618cf.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-20T16:36:55Z",
-      "status": "adopted",
-      "Internal-ID": "214942609"
+      "status": "adopted"
     },
     {
       "ID": "3663",
+      "Internal-ID": "214287416",
       "Name": "Ciabatta",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/12ed93cd75ce60b88176ac2f215f05ba/3c005816359df02832804e445e64f763.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-21T03:40:05Z",
-      "status": "adopted",
-      "Internal-ID": "214287416"
+      "status": "adopted"
     },
     {
       "ID": "3682",
+      "Internal-ID": "214320068",
       "Name": "Cyndi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7508e3ed71a551c30d89e4a06e3fc847/28604f337be292071469952c85e692d4.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-21T11:56:22Z",
-      "status": "adopted",
-      "Internal-ID": "214320068"
+      "status": "adopted"
     },
     {
       "ID": "3761",
+      "Internal-ID": "214988661",
       "Name": "Maple",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7f16733495b004cd0a57489b7c7fe64b/ca6573e3ffef37e9515e867932449443.JPG",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-21T23:39:10Z",
-      "status": "adopted",
-      "Internal-ID": "214988661"
+      "status": "adopted"
     },
     {
       "ID": "3703",
+      "Internal-ID": "214435037",
       "Name": "Seymour",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/afd19bc37436a9d87f331742a5e962b6/f068c490715a0793f9445f930dd2197c.jpg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-24T05:04:49Z",
-      "status": "adopted",
-      "Internal-ID": "214435037"
+      "status": "adopted"
     },
     {
       "ID": "3738",
+      "Internal-ID": "214817114",
       "Name": "Lucky",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/196465e2188544d7ad1479fa4fedfef8/3abf7b8ea593a70ad059b3b7709ed413.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-11-25T00:57:03Z",
-      "status": "adopted",
-      "Internal-ID": "214817114"
+      "status": "adopted"
     },
     {
       "ID": "3742",
+      "Internal-ID": "214824044",
       "Name": "Emma",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5cba996d26cfd189ed3aa40bb13f7146/f26eba5095ccbc5a53560d61d985d6cb.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-12-01T11:23:17Z",
-      "status": "other",
-      "Internal-ID": "214824044"
+      "status": "other"
     },
     {
       "ID": "3765",
+      "Internal-ID": "215061288",
       "Name": "Sisko",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5b61a7bb97480e929701036913c392ae/460890e92493e77fae003c27f696595f.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-01T11:23:17Z",
-      "status": "adopted",
-      "Internal-ID": "215061288"
+      "status": "adopted"
     },
     {
       "ID": "3733",
+      "Internal-ID": "214732442",
       "Name": "Callum",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8ee2bf6560208eed93740fd0dc1b5849/73cae09893f58cc444a646c8d7fa540e.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-02T09:14:49Z",
-      "status": "adopted",
-      "Internal-ID": "214732442"
+      "status": "adopted"
     },
     {
       "ID": "3279",
+      "Internal-ID": "213177967",
       "Name": "Demo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/21be7e6db17fe9c8b813f8d19bb56089/42a671f88134b397733e3ec681888d57.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-03T11:51:00Z",
-      "status": "adopted",
-      "Internal-ID": "213177967"
+      "status": "adopted"
     },
     {
       "ID": "3743",
+      "Internal-ID": "214825568",
       "Name": "Athena ",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b0f74db9eea7c0c4d5e5bc26f09b13ec/821ef38b4d352acf6aa4b21e0c5df5a1.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-03T11:51:00Z",
-      "status": "adopted",
-      "Internal-ID": "214825568"
+      "status": "adopted"
     },
     {
       "ID": "3754",
+      "Internal-ID": "214848253",
       "Name": "Hunter",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/83a09f69d3cbafc104001f4e611df309/9406b81d30bb838bc66d65856ba8d004.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-03T11:51:00Z",
-      "status": "adopted",
-      "Internal-ID": "214848253"
+      "status": "adopted"
     },
     {
       "ID": "3759",
+      "Internal-ID": "214981278",
       "Name": "Dolly Parton",
       "CoverPhoto": "https://new-s3.shelterluv.com/public/img/profile_photo/default_dog.png",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-03T11:51:00Z",
-      "status": "adopted",
-      "Internal-ID": "214981278"
+      "status": "adopted"
     },
     {
       "ID": "3760",
+      "Internal-ID": "214988489",
       "Name": "Stella",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/eb81217240a404a29780a15674dcf34d/a18be6a1808a0514bc5b0526d0208090.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-04T07:27:30Z",
-      "status": "adopted",
-      "Internal-ID": "214988489"
+      "status": "adopted"
     },
     {
       "ID": "3735",
+      "Internal-ID": "214803601",
       "Name": "Peanut",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/95b4395f66fcdd74a3bd821f7bb30384/335916fb1caa5c2692d68bab4523c179.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-06T19:25:52Z",
-      "status": "adopted",
-      "Internal-ID": "214803601"
+      "status": "adopted"
     },
     {
       "ID": "3728",
+      "Internal-ID": "214732437",
       "Name": "Kimi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f6f91ce44e5021a06b272ef19ca41807/579971d501265c33cfb2469345844f76.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-08T21:29:10Z",
-      "status": "adopted",
-      "Internal-ID": "214732437"
+      "status": "adopted"
     },
     {
       "ID": "3725",
+      "Internal-ID": "214732434",
       "Name": "Susie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b1c26978ef015110bece1accc12e0a9f/81b05ee0df232e04cdcf8ac86b6e4cce.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-10T09:52:28Z",
-      "status": "adopted",
-      "Internal-ID": "214732434"
+      "status": "adopted"
     },
     {
       "ID": "3724",
+      "Internal-ID": "214732433",
       "Name": "Lou",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/547a5966ef4d24aa0c6b991c71aed265/653d06b47d46ab1ee7e1b9593aae2f87.jpeg",
       "Status": "Foster to Adopt",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-11T02:58:20Z",
-      "status": "adopted",
-      "Internal-ID": "214732433"
+      "status": "adopted"
     },
     {
       "ID": "3726",
+      "Internal-ID": "214732435",
       "Name": "Lando",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/932f98eba1eabe3b46b0eddf76293de5/78f6558c9e1f22e1198c5d9833f07bbc.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-11T02:58:20Z",
-      "status": "adopted",
-      "Internal-ID": "214732435"
+      "status": "adopted"
     },
     {
       "ID": "3731",
+      "Internal-ID": "214732440",
       "Name": "Bengie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/aa535cc31666f26a7c0ee2bb58592448/17cd729db0bf4f299bf077042c3afad1.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-11T02:58:20Z",
-      "status": "adopted",
-      "Internal-ID": "214732440"
+      "status": "adopted"
     },
     {
       "ID": "3763",
+      "Internal-ID": "215009862",
       "Name": "Nala",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/4a19e612324c1afb2598ef0a5ef69f4e/9c893df176747d3542d65ee8f51454ad.jpeg",
       "Status": "DiTC",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-12-13T16:20:32Z",
-      "status": "other",
-      "Internal-ID": "215009862"
+      "status": "other"
     },
     {
       "ID": "3200",
+      "Internal-ID": "213179741",
       "Name": "Duke",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8af7ac248f3c34b2980915a7e4acbb48/4968234d6ba57ac12f9593cd893ea9c6.JPG",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-14T06:35:34Z",
-      "status": "other",
-      "Internal-ID": "213179741"
+      "status": "other"
     },
     {
       "ID": "3762",
+      "Internal-ID": "214990617",
       "Name": "Dodger",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c8b62216d130e52a7e8adebd95517d4b/684c71d38440731d2386b4ef0c23f56d.jpeg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-15T03:01:29Z",
-      "status": "adopted",
-      "Internal-ID": "214990617"
+      "status": "adopted"
     },
     {
       "ID": "3767",
+      "Internal-ID": "215089735",
       "Name": "Tilly",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/46400a8fb7b0d6acd8e6421b652917e2/1521c2806d65ed68e0d3818535c3f7db.jpg",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-15T03:01:29Z",
-      "status": "adopted",
-      "Internal-ID": "215089735"
+      "status": "adopted"
     },
     {
       "ID": "3727",
+      "Internal-ID": "214732436",
       "Name": "Oscar",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/97e16b2a409cfe4dd782068068a53fcd/102d8f7961fdee2a4380534d4a4a57ba.jpeg",
       "Status": "Not available",
+      "outcomeStatus": null,
       "reason": "other",
       "disappearedDate": "2026-12-16T10:43:06Z",
-      "status": "other",
-      "Internal-ID": "214732436"
+      "status": "other"
     },
     {
       "ID": "3632",
+      "Internal-ID": "214068750",
       "Name": "Turtle",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2551c21af29a59f00d2f99a74bd52224/b31da7718da9bde286ce5906c6511fc2.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-16T20:06:27Z",
-      "status": "adopted",
-      "Internal-ID": "214068750"
+      "status": "adopted"
     },
     {
       "ID": "3745",
+      "Internal-ID": "214847680",
       "Name": "Chopper",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2b701e1d64c92299e7afbc0800c21ef7/e84ec9b1cbcadcfbccc97fb087691103.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-16T20:06:27Z",
-      "status": "adopted",
-      "Internal-ID": "214847680"
+      "status": "adopted"
     },
     {
       "ID": "3753",
+      "Internal-ID": "214847696",
       "Name": "Lexi",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c24679d91e48a378fa09bc23bc5e0778/d5ece311f9321863629e0779b59f0481.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-16T20:06:27Z",
-      "status": "adopted",
-      "Internal-ID": "214847696"
+      "status": "adopted"
     },
     {
       "ID": "3752",
+      "Internal-ID": "214847695",
       "Name": "Layka",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/5f4dff219dcebd65ebce1cfc158c39f9/925fc5e0bb05e9d0730a12038aa7c9ae.jpeg",
       "Status": "Pending Adoption",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-17T01:29:26Z",
-      "status": "adopted",
-      "Internal-ID": "214847695"
+      "status": "adopted"
     },
     {
       "ID": "3747",
+      "Internal-ID": "214847683",
       "Name": "Suma",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f0b9fd750498371c14c181aade3826d1/751c6ef70e0443b96a806c4022f2338b.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-20T03:01:30Z",
-      "status": "pending",
-      "Internal-ID": "214847683"
+      "status": "pending"
     },
     {
       "ID": "3746",
+      "Internal-ID": "214847681",
       "Name": "Cairo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ad63a6cf3726e4977a374a853a7ac86d/457eec2851dd299bac2a6c7290ee309b.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-20T19:29:01Z",
-      "status": "pending",
-      "Internal-ID": "214847681"
+      "status": "pending"
     },
     {
       "ID": "3755",
+      "Internal-ID": "214877402",
       "Name": "Callie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0c72ba82d96dbc4b8d962a6445a87634/bafa90cd778e3f8494ab93f1a4154757.png",
       "Status": "M&G",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-21T01:44:49Z",
-      "status": "pending",
-      "Internal-ID": "214877402"
+      "status": "pending"
     },
     {
       "ID": "3775",
+      "Internal-ID": "215215613",
       "Name": "Moo",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c4aa11938baa7397a69853afc7a38e94/0375198954b01e0a176bc76d53de21fe.jpeg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-21T18:02:35Z",
-      "status": "pending",
-      "Internal-ID": "215215613"
+      "status": "pending"
     },
     {
       "ID": "3770",
+      "Internal-ID": "215121706",
       "Name": "Queenie",
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/641c9c2ad9633301c8fc4b2d44cc387c/63ca322baf056429a7c8f7be9b284083.jpg",
       "Status": "Available",
+      "outcomeStatus": null,
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-22T00:54:26Z",
-      "status": "pending",
-      "Internal-ID": "215121706"
+      "status": "pending"
     }
   ]
 }

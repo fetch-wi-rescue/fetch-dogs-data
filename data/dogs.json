@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:55:43Z",
+  "updated": "2026-12-23T00:56:30Z",
   "count": 36,
   "animals": [
     {
@@ -1088,18 +1088,20 @@
       "Altered": "No",
       "DOBUnixTime": 1792731600,
       "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/71f87edc14a9bb364255be6b39c5c07a/cd5f808d5e8e4b3b7c072606c43adaf9.jpeg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ff0197187c0158bec193ce186949a484/04cc89dbbbb66a94dd2a5bac25d0f6f6.jpeg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/71f87edc14a9bb364255be6b39c5c07a/cd5f808d5e8e4b3b7c072606c43adaf9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/114bcae323f76d0dad1c4f841d282913/e989ed1d37172ab9f2d82782de073f50.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ff0197187c0158bec193ce186949a484/04cc89dbbbb66a94dd2a5bac25d0f6f6.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/8175a31fb208623b51966b349d085e67/3b098de63e904de786648c760a14964f.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/9b9f4a8e590fa90859e1dd62e0178db1/8ef209e356e51c318cc443405f9a4ef9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4e33e2a831b5f98e5edb00ca1dc4c49c/304655ab8b7145526f016b4b368f20c0.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/52c423e7a5421c3f562d9d0caf9431ea/883b6b832caa688293e28b7b97065cdf.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/71f87edc14a9bb364255be6b39c5c07a/cd5f808d5e8e4b3b7c072606c43adaf9.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/50807635ca1798c17d4ea6bb0f881232/a2aa8feb1a9f07d859e4479e5d8bfbb6.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/c953735496f7b4fc7ce93857dabfe7a7/9da7571cf7f10d89e37481b7674cf9f8.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/0cf9db1363bd4be4fe37ffd8295ec45e/b68026020ddafa3aea3a1f3e23014c2c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b62e08e8f7ebd4bf487771a2fa8f03f9/6bb0e211961011be9a16bbb3c39d7af7.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/b62e08e8f7ebd4bf487771a2fa8f03f9/6bb0e211961011be9a16bbb3c39d7af7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a399e1dec16b2e94d162f59f099e70ef/af84a8276166bb92d8b745541e8c1913.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5b61f87a98e7400c26020cab1b6a94c9/649525728a7d5904d1e4b6e12b477885.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3ff61f478760c92a308af22e34697680/2ee70b47aebae3e9a7ac441983a46fc1.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -1167,7 +1169,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797809667"
+      "LastUpdatedUnixTime": "1797982122"
     },
     {
       "ID": "3749",
@@ -2005,6 +2007,104 @@
       "LastUpdatedUnixTime": "1797818270"
     },
     {
+      "ID": "3779",
+      "Internal-ID": "215258044",
+      "Name": "Dottie",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "20.4",
+      "Size": "Small (0-24)",
+      "Altered": "Unknown",
+      "DOBUnixTime": 1765692000,
+      "Age": 12,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/1d599bc7dbe2bc178f6009d5e628b93d/0814c225e56dc219825cf128c39dbdc4.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/1d599bc7dbe2bc178f6009d5e628b93d/0814c225e56dc219825cf128c39dbdc4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/551c1556a84e3267bc3020367038d9bf/fc83947a6bb311d0f28a60dc44c74263.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/3054a94e26480cbebbb5cff89ee51808/894cd67cac845a15a5982316ddad69bf.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e37a0e1cf60ef905b9041ec647c59bcc/ab570b00c481c156cff7eca4adf035b3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0dd1af4f6df4e68ab1f8c67757bc4296/fc0957d2dd69f328f8dac77a8b08be8a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/401939542ec400f77099c1e9cfc9bcd2/41106deaa2ab2ec9778dd523c93a57b6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/16dabc223fa4fef3230e2219a279aa9e/1b19d046f17ffc2875b9ed8a3f4d0109.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4fda51488f96ecdddee01e486b3ae05c/f268bc77dbd3e66a5ac1ebb7dc4b884f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/35ae87b2515ffd85ada63407e89cb3f1/d64de33eb93bd5f9335085903896b0e4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bd7d789c91804ea4ebf9188d1029d006/ebcf6f7c85e5f01d6dfdcac9ef72fcf2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ba7139c549c046a8ba61e06dcc879959/059b21e7b120f31e93cd7075a74616ba.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dffd9f878db08396d7434710c7175a9f/7947bac18e64c27019a6196f8378bf88.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bb2cf3267473f99346df3d0eaeb368ac/2b30aaa355ba8b47fb9890fbbae67bb8.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0b527645939f213388babdf6cbcb60bc/6b5dba956ac3755fb43696bba1fba759.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c0cb38e72888be93f3e1aec1d5ea6584/1feeeb2f14e2abb4c2cc4b2d3cad9f63.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/729bab7e94dda99f56f51e4b77662b9e/1167eda695d4d46b82fa9b99184f775b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9c2dd05f775e80f34de72096815347b8/1507b625a49c333de7af867a467947b7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2581725529009bfac478269529346de9/a09e254d6e8176e406dcdf61a36a5aef.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/68669f085c650b182041b30e17cc22d6/c717f42b0fd49b36551fb109849963c6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4f02946cc6e31a30de90077352222777/9a2e2b6b6970a50acd8c8378c2e476b6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c1c0781d87e9399ab8a17777e5ce4f1d/2546f76c9402589c2e499d856b702831.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3e0dfc0e9319dbbc504070a0ade0435f/b7c54c290dc2860b52af77a8fcb0883c.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Corgi, Pembroke Welsh/Mixed Breed (Small)",
+      "Color": "Apricot/White",
+      "Pattern": "Tick",
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Dottie is a darling little Dachshund mix, estimated to be around 1–2 years old, with a whole lot of love to give!\n\nThis sweet girl came to us from the Osceola area after being found as a stray, believed to have been dumped. Although her past is a bit of a mystery, we know she's already had puppies, despite her young age! Now it's her turn to be loved and spoiled!\n\nDottie is truly an all-around wonderful little lady!\nShe's well-mannered, incredibly friendly, and eager to please her people. She's happiest when she's close to her humans, whether that means curling up in a lap for snuggles or soaking up all the affection she can get. She's also dog and cat friendly, making her a lovely companion for a variety of households!\n\nDottie enjoys playing, chewing on her favorite bones, going for walks, and simply being part of the family.\n\nThere are a few things Dottie's future family should know to help her feel comfortable and successful in her new home. Dottie is not a candidate for crating, as being confined causes her anxiety to increase to the point that she'll scratch up her little nose trying to get out. Thankfully, she's proven to be respectful in the home and isn't destructive when left out, so she's much happier having the freedom to relax outside of a crate.\n\nDottie also does best with a consistent potty routine and prefers to be let outside every few hours to prevent accidents in the home. She does experience some separation anxiety and may bark when her people leave. It’s very manageable, but something to know for awareness!\n\nMore than anything, Dottie just wants to feel safe, secure, and loved.\n\nShe's a genuinely lovely little dog with so much love to give, and she's just waiting for someone who will love her every bit as much in return. If you're looking for a loyal little shadow, a snuggle buddy, and a sweet companion to share your days with, Dottie might just be your girl!",
+      "LastIntakeUnixTime": "1797460533",
+      "Attributes": [
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797983102"
+    },
+    {
       "ID": "3758",
       "Internal-ID": "214968201",
       "Name": "Milo",
@@ -2246,104 +2346,6 @@
       "LastUpdatedUnixTime": "1797476049"
     },
     {
-      "ID": "3779",
-      "Internal-ID": "215258044",
-      "Name": "Dottie",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "20.4",
-      "Size": "Small (0-24)",
-      "Altered": "Unknown",
-      "DOBUnixTime": 1765692000,
-      "Age": 12,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/1d599bc7dbe2bc178f6009d5e628b93d/0814c225e56dc219825cf128c39dbdc4.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/1d599bc7dbe2bc178f6009d5e628b93d/0814c225e56dc219825cf128c39dbdc4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/551c1556a84e3267bc3020367038d9bf/fc83947a6bb311d0f28a60dc44c74263.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/3054a94e26480cbebbb5cff89ee51808/894cd67cac845a15a5982316ddad69bf.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e37a0e1cf60ef905b9041ec647c59bcc/ab570b00c481c156cff7eca4adf035b3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0dd1af4f6df4e68ab1f8c67757bc4296/fc0957d2dd69f328f8dac77a8b08be8a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/401939542ec400f77099c1e9cfc9bcd2/41106deaa2ab2ec9778dd523c93a57b6.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/16dabc223fa4fef3230e2219a279aa9e/1b19d046f17ffc2875b9ed8a3f4d0109.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4fda51488f96ecdddee01e486b3ae05c/f268bc77dbd3e66a5ac1ebb7dc4b884f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/35ae87b2515ffd85ada63407e89cb3f1/d64de33eb93bd5f9335085903896b0e4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bd7d789c91804ea4ebf9188d1029d006/ebcf6f7c85e5f01d6dfdcac9ef72fcf2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ba7139c549c046a8ba61e06dcc879959/059b21e7b120f31e93cd7075a74616ba.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dffd9f878db08396d7434710c7175a9f/7947bac18e64c27019a6196f8378bf88.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bb2cf3267473f99346df3d0eaeb368ac/2b30aaa355ba8b47fb9890fbbae67bb8.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0b527645939f213388babdf6cbcb60bc/6b5dba956ac3755fb43696bba1fba759.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c0cb38e72888be93f3e1aec1d5ea6584/1feeeb2f14e2abb4c2cc4b2d3cad9f63.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/729bab7e94dda99f56f51e4b77662b9e/1167eda695d4d46b82fa9b99184f775b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9c2dd05f775e80f34de72096815347b8/1507b625a49c333de7af867a467947b7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2581725529009bfac478269529346de9/a09e254d6e8176e406dcdf61a36a5aef.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/68669f085c650b182041b30e17cc22d6/c717f42b0fd49b36551fb109849963c6.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4f02946cc6e31a30de90077352222777/9a2e2b6b6970a50acd8c8378c2e476b6.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c1c0781d87e9399ab8a17777e5ce4f1d/2546f76c9402589c2e499d856b702831.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3e0dfc0e9319dbbc504070a0ade0435f/b7c54c290dc2860b52af77a8fcb0883c.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Corgi, Pembroke Welsh/Mixed Breed (Small)",
-      "Color": "Apricot/White",
-      "Pattern": "Tick",
-      "AdoptionFeeGroup": {
-        "Id": 37341,
-        "Name": "Adult (1-7 years old)",
-        "Price": 350,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Dottie is a darling little Dachshund mix, estimated to be around 1–2 years old, with a whole lot of love to give!\n\nThis sweet girl came to us from the Osceola area after being found as a stray, believed to have been dumped. Although her past is a bit of a mystery, we know she's already had puppies, despite her young age! Now it's her turn to be loved and spoiled!\n\nDottie is truly an all-around wonderful little lady!\nShe's well-mannered, incredibly friendly, and eager to please her people. She's happiest when she's close to her humans, whether that means curling up in a lap for snuggles or soaking up all the affection she can get. She's also dog and cat friendly, making her a lovely companion for a variety of households!\n\nDottie enjoys playing, chewing on her favorite bones, going for walks, and simply being part of the family.\n\nThere are a few things Dottie's future family should know to help her feel comfortable and successful in her new home. Dottie is not a candidate for crating, as being confined causes her anxiety to increase to the point that she'll scratch up her little nose trying to get out. Thankfully, she's proven to be respectful in the home and isn't destructive when left out, so she's much happier having the freedom to relax outside of a crate.\n\nDottie also does best with a consistent potty routine and prefers to be let outside every few hours to prevent accidents in the home. She does experience some separation anxiety and may bark when her people leave. It’s very manageable, but something to know for awareness!\n\nMore than anything, Dottie just wants to feel safe, secure, and loved.\n\nShe's a genuinely lovely little dog with so much love to give, and she's just waiting for someone who will love her every bit as much in return. If you're looking for a loyal little shadow, a snuggle buddy, and a sweet companion to share your days with, Dottie might just be your girl!",
-      "LastIntakeUnixTime": "1797460533",
-      "Attributes": [
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634898",
-          "AttributeName": "✅ Can free roam when humans are gone",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797885340"
-    },
-    {
       "ID": "3780",
       "Internal-ID": "215259826",
       "Name": "Little Max",
@@ -2509,11 +2511,18 @@
       "Breed": "Spaniel, American Cocker",
       "Color": "Brown/Beige",
       "Pattern": "None",
-      "AdoptionFeeGroup": null,
+      "AdoptionFeeGroup": {
+        "Id": 37343,
+        "Name": "Senior (7 years and older)",
+        "Price": 200,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
       "Description": "",
       "LastIntakeUnixTime": "1797782419",
       "Attributes": [],
-      "LastUpdatedUnixTime": "1797955928"
+      "LastUpdatedUnixTime": "1797976006"
     },
     {
       "ID": "3769",
