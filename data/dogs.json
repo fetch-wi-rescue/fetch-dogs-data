@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T00:56:30Z",
-  "count": 36,
+  "updated": "2026-12-23T06:51:32Z",
+  "count": 37,
   "animals": [
     {
       "ID": "2582",
@@ -134,7 +134,14 @@
       "Breed": "Terrier, Pit Bull",
       "Color": "Grey/White",
       "Pattern": "None",
-      "AdoptionFeeGroup": null,
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
       "Description": "Meet Princess Diamond: A Snuggly, Dazzling Girl Looking for Her Forever Home!\n\nDiamond is one of the most affectionate dogs you’ll be lucky to meet. Though she needs patient introductions to new humans, she adores every human her foster family has brought into her circle! Diamond is a cuddly girl, and loves to lay on top of you or by your feet. Your heart will melt when she rests her chin on your chest.  She will bond deeply with whoever is lucky enough to adopt her.\n\nRescued in Arkansas, Diamond spent several months with a local rescue before making her way to the Midwest. She’s adapted exceptionally well to Wisconsin living!\n\nDiamond is polite and relaxed inside her home. She rarely barks, never chews on items she shouldn’t, and loves to laze around in her favorite cozy spots! She has never shown any kind of resource guarding with humans, and is gentle when taking treats. She loves toys and will happily play fetch or tug with her humans.\n\nDiamond is fully potty-trained and crate-trained. She’s never had an accident inside the house. Diamond is a smart girl and will go into her crate on command! She will happily snooze in her crate for up to 4 hours at a time. Diamond can also be left to free-roam.\n\nDiamond walks well on leash, and prefers leisurely strolls with lots of sniffing and joyful rolling in the grass. She’s a curious girl, and will occasionally lunge at a squirrel or bird. Diamond is working through leash reactivity towards other pups, but can be redirected with treats.\n\nBecause of her past behavior towards other dogs, Diamond must be the only pet in her home. This is ideal so she can give you all her love and attention!\n\nDiamond would do well in an adult-only home or in a home with older, quieter kids.\n\nDiamond is looking for a loving adopter who is willing to take things slowly as she adjusts to her new home. If you're the kind of person who appreciates a sweet, affectionate dog with a big heart, Diamond is the dog for you.",
       "LastIntakeUnixTime": "1726376400",
       "Attributes": [
@@ -184,7 +191,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1795225943"
+      "LastUpdatedUnixTime": "1797991866"
     },
     {
       "ID": "3543",
@@ -1087,21 +1094,21 @@
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
-      "Age": 1,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/ff0197187c0158bec193ce186949a484/04cc89dbbbb66a94dd2a5bac25d0f6f6.jpeg",
+      "Age": 2,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/dcab653f5a696cefaf4e85af87ff3f65/7b989690f56bbb5dc7c56fb349106a45.jpeg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/ff0197187c0158bec193ce186949a484/04cc89dbbbb66a94dd2a5bac25d0f6f6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dcab653f5a696cefaf4e85af87ff3f65/7b989690f56bbb5dc7c56fb349106a45.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/8175a31fb208623b51966b349d085e67/3b098de63e904de786648c760a14964f.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/9b9f4a8e590fa90859e1dd62e0178db1/8ef209e356e51c318cc443405f9a4ef9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/52c423e7a5421c3f562d9d0caf9431ea/883b6b832caa688293e28b7b97065cdf.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/71f87edc14a9bb364255be6b39c5c07a/cd5f808d5e8e4b3b7c072606c43adaf9.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/50807635ca1798c17d4ea6bb0f881232/a2aa8feb1a9f07d859e4479e5d8bfbb6.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/c953735496f7b4fc7ce93857dabfe7a7/9da7571cf7f10d89e37481b7674cf9f8.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/0cf9db1363bd4be4fe37ffd8295ec45e/b68026020ddafa3aea3a1f3e23014c2c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b62e08e8f7ebd4bf487771a2fa8f03f9/6bb0e211961011be9a16bbb3c39d7af7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ff0197187c0158bec193ce186949a484/04cc89dbbbb66a94dd2a5bac25d0f6f6.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/a399e1dec16b2e94d162f59f099e70ef/af84a8276166bb92d8b745541e8c1913.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/5b61f87a98e7400c26020cab1b6a94c9/649525728a7d5904d1e4b6e12b477885.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3ff61f478760c92a308af22e34697680/2ee70b47aebae3e9a7ac441983a46fc1.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/3ff61f478760c92a308af22e34697680/2ee70b47aebae3e9a7ac441983a46fc1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/984a5b909e2d9ec997e6ad859cfdb33c/534d5f08c63f34804a109904c3e51c5d.jpeg"
       ],
       "Videos": [],
       "Breed": "Shepherd, German/Mixed Breed (Medium)",
@@ -1169,7 +1176,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797982122"
+      "LastUpdatedUnixTime": "1797989476"
     },
     {
       "ID": "3749",
@@ -1185,7 +1192,7 @@
       "Size": "Medium (25-59)",
       "Altered": "Unknown",
       "DOBUnixTime": 1792731600,
-      "Age": 1,
+      "Age": 2,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f6abba9ef7a3abbddd4b341f4eeb011a/1e1325071487af6851c6e36062054887.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/f6abba9ef7a3abbddd4b341f4eeb011a/1e1325071487af6851c6e36062054887.jpeg",
@@ -1269,7 +1276,7 @@
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
-      "Age": 1,
+      "Age": 2,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
@@ -1361,7 +1368,7 @@
       "Size": "Medium (25-59)",
       "Altered": "No",
       "DOBUnixTime": 1792731600,
-      "Age": 1,
+      "Age": 2,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/d520495e42e70c37c75de80369b2e029/d1163cf3561786e4e0d473763e355bfe.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/d520495e42e70c37c75de80369b2e029/d1163cf3561786e4e0d473763e355bfe.jpeg",
@@ -2440,7 +2447,7 @@
       "Sex": "Male",
       "Status": "Not available",
       "InFoster": true,
-      "CurrentWeightPounds": "",
+      "CurrentWeightPounds": "87",
       "Size": "",
       "Altered": "Yes",
       "DOBUnixTime": 1741928400,
@@ -2459,7 +2466,14 @@
       "Breed": "Pyrenees, Great/Retriever, Labrador",
       "Color": "Golden/White",
       "Pattern": "None",
-      "AdoptionFeeGroup": null,
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
       "Description": "",
       "LastIntakeUnixTime": "1797685435",
       "Attributes": [
@@ -2484,7 +2498,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797953189"
+      "LastUpdatedUnixTime": "1797990260"
     },
     {
       "ID": "3783",
@@ -3268,6 +3282,69 @@
         }
       ],
       "LastUpdatedUnixTime": "1796321210"
+    },
+    {
+      "ID": "3784",
+      "Internal-ID": "215285178",
+      "Name": "Chilli",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "DiTC",
+      "InFoster": true,
+      "CurrentWeightPounds": "50",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1667106000,
+      "Age": 49,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/edc84ab17d86b77600bf8b44b09f45b8/4a6214450d6264d6b37a1b448e9f550e.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/edc84ab17d86b77600bf8b44b09f45b8/4a6214450d6264d6b37a1b448e9f550e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1d8b45506c7b3eb59d92fac15912c854/3adc9fa63dc36b00ed7a995eb8581768.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/6787f844a17fa2f3605e53ac60d608ef/a965600c43b63ac2437e3bbd3845b70b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/d92ea735282ffd24190add6bb35905e8/d5895826ce6d94a6c79b84b5103947cb.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1f56fd9e9463516b3033acc8506c8619/601e1b8b9e9c97363f58522801cd2449.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/efac92979e85e2ba6188c82b4b9c7e78/c0fa4e369778a88581c7319f3a9ab1ac.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/dff717b1487bd03389c71a6daa3ea577/d64a3043f83b25aadbe2b22c16d76512.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b18c6a9a4b29394f6594e316200d3807/1c32b2a8b323632be47a75a900b6e83d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/941cac2d91a66bf3ddf73e280a143c0a/62250b0097fe4988be2fb162faee8a71.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Hound",
+      "Color": "Brown",
+      "Pattern": "None",
+      "AdoptionFeeGroup": null,
+      "Description": "Meet Chilli ❤️ Your Next Cozy Couch Companion!\n\nHi, I’m Chilli! I’m a beautiful 4-year-old American Leopard Hound looking for my next loving family.\n\nI may have the instincts of a hunting dog, but deep down, I’m also a total homebody. I love being outdoors and using my nose, especially when it comes to tracking deer. I also enjoy going for walks and exploring with my people. When I’m done adventuring, I’m just as happy curled up on a cozy couch or stretched out on a warm bed. I’m a girl who appreciates the simple things in life!\n\nA little about me:\n\nI’m great with kids and get along well with other dogs.\nI live with cats and do well with them, although my family has never left me unsupervised with them.\nI’m spayed and up to date on my vaccinations.\nI know my basic commands and am well-trained, but I would love someone who will continue working with me and keeping up with my training.\nI tolerate car rides, but they aren’t my favorite. Sometimes I get an upset tummy, possibly from stress or motion sickness.\n\nI have a natural talent for tracking deer, but loud gunshots aren’t my thing.\n\nWhat makes me special?\n\nI’m generally a happy, relaxed girl when I’m comfortable at home. I can be affectionate and enjoy spending time with my people, but I also appreciate having my own space to lounge and relax.\n\nOne important thing my future family should know is that I struggle with confinement. Being shut in a kennel or closed room causes me significant anxiety. Because of this, I’m not a good fit for a home where I’ll need to spend long periods confined or be left alone for much of the day.\n\nI’m really looking for a family where someone is home more often, whether that’s someone who works from home, has a flexible schedule, or simply spends a good amount of time at home. I thrive with companionship and a little more freedom to move around comfortably. My future family will need to be understanding of this and willing to work with my needs.\n\nI’m not looking for a perfect family, just the right one. Someone patient, understanding, and willing to give me consistency, companionship, walks, and a comfortable place to call home.\n\nMy current family loves me and wants to make sure my next chapter is the right one. They aren’t in a hurry and are willing to wait for the family that is truly the best fit.\n\nCould you be my person? ❤️",
+      "LastIntakeUnixTime": "1797989390",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1797990004"
     }
   ]
 }
