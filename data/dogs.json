@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:33:24Z",
+  "updated": "2026-12-23T20:20:57Z",
   "count": 37,
   "animals": [
     {
@@ -862,9 +862,9 @@
       "Sex": "Female",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "52",
+      "CurrentWeightPounds": "52.4",
       "Size": "Medium (25-59)",
-      "Altered": "No",
+      "Altered": "Yes",
       "DOBUnixTime": 1666242000,
       "Age": 50,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0380ca6991267a43ee04c4e7263aaaa8/59b2dfccda91882c74b78079b65fe8eb.jpeg",
@@ -946,7 +946,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797901737"
+      "LastUpdatedUnixTime": "1798047314"
     },
     {
       "ID": "3744",
@@ -962,7 +962,7 @@
       "Size": "Large (60-99)",
       "Altered": "Yes",
       "DOBUnixTime": 1674498508,
-      "Age": 46,
+      "Age": 47,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2749e16e52de564ce096e637af9d2f5a/658d985570e99d81704f2dac6b558e30.jpeg",
       "Photos": [
         "https://new-s3.shelterluv.com/profile-pictures/2749e16e52de564ce096e637af9d2f5a/658d985570e99d81704f2dac6b558e30.jpeg",
@@ -2025,7 +2025,7 @@
       "InFoster": true,
       "CurrentWeightPounds": "20.4",
       "Size": "Small (0-24)",
-      "Altered": "Unknown",
+      "Altered": "Yes",
       "DOBUnixTime": 1765692000,
       "Age": 12,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/1d599bc7dbe2bc178f6009d5e628b93d/0814c225e56dc219825cf128c39dbdc4.jpeg",
@@ -2109,7 +2109,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1797983102"
+      "LastUpdatedUnixTime": "1798046689"
     },
     {
       "ID": "3758",
@@ -2700,9 +2700,9 @@
       "Sex": "Female",
       "Status": "M&G",
       "InFoster": true,
-      "CurrentWeightPounds": "14.8",
+      "CurrentWeightPounds": "17.4",
       "Size": "Small (0-24)",
-      "Altered": "Unknown",
+      "Altered": "Yes",
       "DOBUnixTime": 1731440134,
       "Age": 25,
       "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9a461670e113653afb77b4dc5cb80844/e38fbe676b5c98b827e690a6513bd9a9.jpeg",
@@ -2784,7 +2784,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797942285"
+      "LastUpdatedUnixTime": "1798046947"
     },
     {
       "ID": "3579",
