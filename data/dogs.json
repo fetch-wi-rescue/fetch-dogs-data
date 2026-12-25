@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T19:59:36Z",
-  "count": 37,
+  "updated": "2026-12-25T23:47:03Z",
+  "count": 38,
   "animals": [
     {
       "ID": "2582",
@@ -2344,6 +2344,145 @@
       "LastIntakeUnixTime": "1797782419",
       "Attributes": [],
       "LastUpdatedUnixTime": "1797976006"
+    },
+    {
+      "ID": "3200",
+      "Internal-ID": "213179741",
+      "Name": "Duke",
+      "LitterGroupId": null,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "Foster to Adopt",
+      "InFoster": true,
+      "CurrentWeightPounds": "43.8",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1724302800,
+      "Age": 28,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8af7ac248f3c34b2980915a7e4acbb48/4968234d6ba57ac12f9593cd893ea9c6.JPG",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/8af7ac248f3c34b2980915a7e4acbb48/4968234d6ba57ac12f9593cd893ea9c6.JPG",
+        "https://new-s3.shelterluv.com/profile-pictures/e58ec2acd393677bc73e242a749c9850/0533e284a240edd8b898ff7f26812cc3.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/edd6361092a1e6fdad80d13960408fc7/430daca5f8492dbe5300fc091d448ed4.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/a6adbabc3b1af67b9c520340bd71ec58/b5c2431adea78a67e9cd952bdf3e2f4b.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/c627535aadbfb12fca2d562339e07ecf/1d039201a3d2188c8f4b124dd6a461e9.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/8b08e88551da8d546a01b50423514db2/91ff443de977bcd73d9d18e640e22a62.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/86770525e4cacf6e7786c6ea5dd03b24/f9e5e4b7ee627173360bfb8127cee04b.JPG",
+        "https://new-s3.shelterluv.com/profile-pictures/1ac74a38dc38ea705345cf2de84fb656/dd94c91054caa578f622009f99ea7fe3.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/673127216fad30b978f9c70bf1358e26/5a204eca5f7ad35b184e15d4aad79b3b.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/a8845cf2c6f861fb2db843c6ae6ba27b/ff53186adc111f4732f48740bf4771a2.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/32408038ccc9235c77fd407986636884/902f9f5550c859ca03781b2e04849a74.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/6db96cbb648445558926593b2054c0ea/eacf9e932cd3b10deb1a2d2dd797ec0c.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/0237883c1c8d3bdf3abd0a2e7e0d36c2/5becd8c53165acdede1df59207b31b58.jpg"
+      ],
+      "Videos": [],
+      "Breed": "Cattle Dog, Australian (Blue Heeler)",
+      "Color": "",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Meet Duke, a handsome adolescent cattle dog mix with a big personality and the most perfect ears. Duke loves everyone he’s met. He welcomes guests into our house and immediately asks for pets. He also currently lives with two dogs and loves to play with the younger one.\n\nSmart and extremely food-motivated, Duke is easy and fun to train. He apparently thinks kibble is the greatest thing that exists in this world. He has some classic cattle dog traits and adolescent behaviors, so he won’t be the right fit for every home, but for the right family or active individual, he’s an amazing companion.\n\nA day in Duke’s life:\n\nMorning: 45-minute walk to start the day\n\nPlaytime with resident dog, then breakfast\n\nCrated during the workday\n\nEvening: yard play, then free in the house with occasional playtime\n\nDinner\n\nNight: a chew and cozy hanging-out time\n\nDuke’s ideal home is active and consistent, and can provide daily exercise, mental stimulation, and continued training. Duke needs a home that’s more experienced with dogs of his breed mix and age, who can continue to guide him toward becoming a thoughtful adult who makes his own good choices. He can get overexcited when seeing dogs, but would love to live with compatible dogs after a proper introduction and if the dogs are consistently separated for food, as he can guard meals and chews. If you’re looking for a loyal, smart, and affectionate buddy and are ready for a lively young cattle-dog mix, Duke could be your perfect match.",
+      "LastIntakeUnixTime": "1724302800",
+      "Attributes": [
+        {
+          "Internal-ID": "294275",
+          "AttributeName": "Adult-Only Home Preferred",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294312",
+          "AttributeName": "Not Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "621458",
+          "AttributeName": "❌ No apartments",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "629389",
+          "AttributeName": "❌ No cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "630942",
+          "AttributeName": "Training check ins",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634897",
+          "AttributeName": "⚠ Dog Selective",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702281",
+          "AttributeName": "FP:  Jaden",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1798239568"
     },
     {
       "ID": "3741",
