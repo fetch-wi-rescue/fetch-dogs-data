@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:47:03Z",
+  "updated": "2026-12-26T03:59:53Z",
   "animals": [
     {
       "ID": "3458",
@@ -3003,6 +3003,17 @@
       "reason": "likely_adopted",
       "disappearedDate": "2026-12-22T00:54:26Z",
       "status": "pending"
+    },
+    {
+      "ID": "3200",
+      "Internal-ID": "213179741",
+      "Name": "Duke",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/8af7ac248f3c34b2980915a7e4acbb48/4968234d6ba57ac12f9593cd893ea9c6.JPG",
+      "Status": "Foster to Adopt",
+      "outcomeStatus": "Healthy in Home",
+      "reason": "adopted",
+      "disappearedDate": "2026-12-26T03:59:53Z",
+      "status": "adopted"
     }
   ]
 }
