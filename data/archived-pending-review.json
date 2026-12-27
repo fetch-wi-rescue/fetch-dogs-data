@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:35:39Z",
+  "updated": "2026-12-27T00:16:26Z",
   "animals": [
     {
       "ID": "3458",
@@ -3013,6 +3013,17 @@
       "outcomeStatus": "Healthy in Home",
       "reason": "adopted",
       "disappearedDate": "2026-12-26T03:59:53Z",
+      "status": "adopted"
+    },
+    {
+      "ID": "3579",
+      "Internal-ID": "213704415",
+      "Name": "Stacy",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/088b2b8a78be6e3b28bbc074ef14524e/c15f53352ad3631a9c9d8276ceeab766.jpeg",
+      "Status": "Pending Adoption",
+      "outcomeStatus": "Healthy in Home",
+      "reason": "adopted",
+      "disappearedDate": "2026-12-27T00:16:26Z",
       "status": "adopted"
     }
   ]
