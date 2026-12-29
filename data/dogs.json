@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T21:16:49Z",
-  "count": 36,
+  "updated": "2026-12-29T03:49:49Z",
+  "count": 35,
   "animals": [
     {
       "ID": "2582",
@@ -292,7 +292,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1796482372"
+      "LastUpdatedUnixTime": "1798515873"
     },
     {
       "ID": "3546",
@@ -2666,111 +2666,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1798492402"
-    },
-    {
-      "ID": "3778",
-      "Internal-ID": "215215617",
-      "Name": "Roo",
-      "LitterGroupId": 9638295,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Pending Adoption",
-      "InFoster": true,
-      "CurrentWeightPounds": "8.6",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1793077200,
-      "Age": 2,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/83787d3a0cbc630fca4b16ffc7176a57/ae1a6fecdfb8829c22c926af1f02bbf7.jpg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/83787d3a0cbc630fca4b16ffc7176a57/ae1a6fecdfb8829c22c926af1f02bbf7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/c69277c227860d64828c5e8239d7e40c/6a0e3409b63909827b17603757af2c20.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fe415fcb06c3062d5e7b3b7014516327/d1b89eb83bf635cf3cb42e5962cb9e53.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/ce29df9ede9e7c0221ff57d18c85e42e/46b646e4d55a4d7becfae3b85b72dbc4.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8665706955eb7777c9f0e399cd184330/b00d14b06ae8d4dac2062e8e8ab94911.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/ba67afb8c23af90be8e74c6f0f18932b/db87bc6b53599120241beca6f7017186.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/46dd0c02a6b2d5d7962a5b8015f00d3c/1c1b8e14011cbf99dbd91bf31d308297.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b7afdea6c44220bddb2b49be5dfe33b1/a78ca803fd7b7d9dd90fcce8dfbe2e2d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a085c1618e4aee6743c6ca0f82afe069/df2585c5fa8dc13386dac9d1e8c19127.jpg"
-      ],
-      "Videos": [],
-      "Breed": "Boxer/Mixed Breed (Medium)",
-      "Color": "Tan",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Hey there, I'm Roo! I'm estimated to be about two months old, and my mom is a Boxer mix, so I'm probably also a Boxer mix :). I'm a typical puppy through and through. I'm good with dogs, cats, and kids, and I currently live with both dogs and cats, so I'm ready to fit right into a busy household. I'm friendly, I love to play, and I'm a true snuggle pup. I'm food motivated, so you'll have my full attention at snack time - and training time!",
-      "LastIntakeUnixTime": "1797014428",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "295162",
-          "AttributeName": "Has lived with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "715250",
-          "AttributeName": "NPOG pup",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1798492387"
     },
     {
       "ID": "763",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:16:49Z",
+  "updated": "2026-12-29T03:49:50Z",
   "animals": [
     {
       "ID": "3458",
@@ -3024,6 +3024,17 @@
       "outcomeStatus": "Healthy in Home",
       "reason": "adopted",
       "disappearedDate": "2026-12-27T00:16:26Z",
+      "status": "adopted"
+    },
+    {
+      "ID": "3778",
+      "Internal-ID": "215215617",
+      "Name": "Roo",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/83787d3a0cbc630fca4b16ffc7176a57/ae1a6fecdfb8829c22c926af1f02bbf7.jpg",
+      "Status": "Pending Adoption",
+      "outcomeStatus": "Healthy in Home",
+      "reason": "adopted",
+      "disappearedDate": "2026-12-29T03:49:50Z",
       "status": "adopted"
     }
   ]
