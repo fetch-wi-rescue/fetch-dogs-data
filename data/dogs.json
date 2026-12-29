@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T11:53:28Z",
-  "count": 35,
+  "updated": "2026-12-29T19:28:11Z",
+  "count": 34,
   "animals": [
     {
       "ID": "2582",
@@ -1055,178 +1055,6 @@
       "LastUpdatedUnixTime": "1798066825"
     },
     {
-      "ID": "3750",
-      "Internal-ID": "214847692",
-      "Name": "Lucca",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "11",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 2,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7257653e336503d07f20182e454270fe/c4b283f2d5057bba319eb4153a67b8c1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b8b0a60beb50446866df998f000da133/190598735911b6fa08c1190944d5b5da.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fbd2094c047348399cf279971d638089/db4abb80f1ff8a7e35db8d5dab2a8ee7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4d293778931f4a3b866eb7dc7fdf536f/40af206f6a793dacfe23c503414eef86.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1467a4db90b85617bd4554be054ea568/1525a7ba48df55cd4fecf4e0e1877571.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Lucca\n\nSay hello to Lucca! This sweet German Shepherd mix puppy is full of puppy curiosity and endless smiles. Lucca loves exploring her surroundings and finding new ways to entertain herself and her siblings. She is social, affectionate, and always excited to meet new friends. With his playful spirit and loving personality, Lucca is sure to bring joy and laughter to his future family.  Available beginning December 18th, Lucca is looking for a home where she can continue exploring the world with people who will guide, love, and cherish her.  🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797806139"
-    },
-    {
-      "ID": "3751",
-      "Internal-ID": "214847694",
-      "Name": "Nemo",
-      "LitterGroupId": 9614948,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "10.8",
-      "Size": "Medium (25-59)",
-      "Altered": "No",
-      "DOBUnixTime": 1792731600,
-      "Age": 2,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/d520495e42e70c37c75de80369b2e029/d1163cf3561786e4e0d473763e355bfe.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/d520495e42e70c37c75de80369b2e029/d1163cf3561786e4e0d473763e355bfe.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/47d82675c712d2d558eec9fa2b59bbee/e2179fd95437ee7f7a09d82a24d20bea.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/512e8508ab92aa99257415f799531b11/69ad3c3ca70d6e7ab4513c707fd5394b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/641b026d259a6855f64ccde0509a02db/7785a294d41a062e4359c02fe9377d9b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0d3aeb93e7089de24beb8dc4378bf73c/4127d85b8ee5392f55f1483909dd5007.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/55240ef86233c853f971717c2e8e2f39/ca3b8ebf7ffb84ee5ccba8de70f09820.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/779af611c422645b52496ca9787d760d/8a09fac7151034ea2692a49c50995393.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1712d4c57f2d267d2a6350693d11ceb1/58b97833cd3b23761921da6147677b6d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8ef2430ac83efe61a7c3827c4235ecbb/1a8d58aac578119b84492d4304ed8f93.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd, German/Mixed Breed (Medium)",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 37340,
-        "Name": "Puppy + S/N deposit",
-        "Price": 600,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Nemo\n\nMeet Nemo, a happy-go-lucky German Shepherd mix puppy looking for her forever home. Nemo is playful, affectionate, and loves being part of the action. Whether she's chasing a toy, wrestling with his siblings, or snuggling up after a busy day, Nemo does everything with enthusiasm. She's ready to join a family that will help her continue building confidence while showering him with love. Nemo will be adoption-ready on December 18th and hopes to find a family eager to help her learn, grow, and become a treasured member of the household.  🐾❤️",
-      "LastIntakeUnixTime": "1792901678",
-      "Attributes": [
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1798408507"
-    },
-    {
       "ID": "3764",
       "Internal-ID": "215061287",
       "Name": "Ramona",
@@ -1741,7 +1569,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1798333818"
+      "LastUpdatedUnixTime": "1798563652"
     },
     {
       "ID": "3777",
@@ -2041,7 +1869,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797955506"
+      "LastUpdatedUnixTime": "1798563839"
     },
     {
       "ID": "3773",
@@ -2131,7 +1959,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797885315"
+      "LastUpdatedUnixTime": "1798554564"
     },
     {
       "ID": "3781",
@@ -2176,7 +2004,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797885230"
+      "LastUpdatedUnixTime": "1798554765"
     },
     {
       "ID": "3782",
@@ -2239,7 +2067,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797990260"
+      "LastUpdatedUnixTime": "1798552743"
     },
     {
       "ID": "3783",
@@ -2277,7 +2105,7 @@
       "Description": "",
       "LastIntakeUnixTime": "1797782419",
       "Attributes": [],
-      "LastUpdatedUnixTime": "1797976006"
+      "LastUpdatedUnixTime": "1798563310"
     },
     {
       "ID": "3592",
@@ -2390,7 +2218,99 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1798386235"
+      "LastUpdatedUnixTime": "1798554855"
+    },
+    {
+      "ID": "3750",
+      "Internal-ID": "214847692",
+      "Name": "Lucca",
+      "LitterGroupId": 9614948,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "11",
+      "Size": "Medium (25-59)",
+      "Altered": "No",
+      "DOBUnixTime": 1792731600,
+      "Age": 2,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7257653e336503d07f20182e454270fe/c4b283f2d5057bba319eb4153a67b8c1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b8b0a60beb50446866df998f000da133/190598735911b6fa08c1190944d5b5da.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/fbd2094c047348399cf279971d638089/db4abb80f1ff8a7e35db8d5dab2a8ee7.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4d293778931f4a3b866eb7dc7fdf536f/40af206f6a793dacfe23c503414eef86.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1467a4db90b85617bd4554be054ea568/1525a7ba48df55cd4fecf4e0e1877571.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd, German/Mixed Breed (Medium)",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37340,
+        "Name": "Puppy + S/N deposit",
+        "Price": 600,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Lucca\n\nSay hello to Lucca! This sweet German Shepherd mix puppy is full of puppy curiosity and endless smiles. Lucca loves exploring her surroundings and finding new ways to entertain herself and her siblings. She is social, affectionate, and always excited to meet new friends. With his playful spirit and loving personality, Lucca is sure to bring joy and laughter to his future family.  Available beginning December 18th, Lucca is looking for a home where she can continue exploring the world with people who will guide, love, and cherish her.  🐾❤️",
+      "LastIntakeUnixTime": "1792901678",
+      "Attributes": [
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1798558996"
     },
     {
       "ID": "3774",
