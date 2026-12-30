@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:28:11Z",
+  "updated": "2026-12-30T00:54:46Z",
   "count": 34,
   "animals": [
     {
@@ -389,6 +389,119 @@
       "LastUpdatedUnixTime": "1798299080"
     },
     {
+      "ID": "3592",
+      "Internal-ID": "213786015",
+      "Name": "Mary Beth",
+      "LitterGroupId": 9522141,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "Available",
+      "InFoster": true,
+      "CurrentWeightPounds": "52",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1676959200,
+      "Age": 46,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f08284aa693921c3e6edc263042abb08/db3826bb340c4102ba70c91c4566bc0c.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/f08284aa693921c3e6edc263042abb08/db3826bb340c4102ba70c91c4566bc0c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/bedbf5456479a76e4668f25c0ad0abb2/cf226318704fd4c415c1d5872abdfea5.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8e895cca6e5fbddbed815a4cdcbd50ff/637c426e27d3db791e0bb1aa65c82f95.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c69f822376a889692b8fdae6d37277c3/d4f1bae15c4fd44f58562a14499cf518.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ae76d6a10fec5835f06557f21cb5fd0b/b627cb39569fb429d34a95ed3324246b.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/0ef7094bfaeef524afb4bd88fb7765bb/38a91755161820da4d16185b1cf612ef.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/04aceaf3c5c2959003025f3dda55fc2a/652accb2bb74482fef4971f12b983dd3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/935714fc2acf20d59fca740f29815f65/49b9c141c0a0dedc5a0128b4820b2709.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/39e6086b50ed38f9f8857868df250b99/aa4104413767bfbe887c31fc5a590250.png",
+        "https://new-s3.shelterluv.com/profile-pictures/dd136b36e28d50096449b576b00f72f2/d2657f9322e74e3766abea7549ee49f3.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3519687d094d1a12db10dfcbebfc6725/77b4ed898ff6bed5550f6a82d5cb2a96.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/4af1e9d3b93c326b5359eba08e15113b/4dd03aa6c650d52dc3dc628bb26ccffd.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Terrier, Staffordshire Bull/Mix",
+      "Color": "Chocolate",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "If anyone has earned a happily-ever-after, it's Mary Beth. ❤️\n\nMary Beth's story began in Alabama, where she was found as a stray while pregnant. Despite her circumstances, she devoted herself to raising her puppies, the beloved \"Plant Puppies,\" and made sure they got the start in life they deserved. Now all of her plants are in their homes, it's finally time for Mary Beth to find one of her own.\n\nOver the last several months, Mary Beth has faced more than her fair share of challenges. She has undergone a pyometra found during her spay, a dental, entropion (\"Cherry Eye\") repair surgery, mass removal surgery, TPLO surgery, and heartworm treatment, all while patiently waiting for her forever family. Through every procedure, recovery period, and vet visit, she has continued to be the same affectionate, people-loving dog who charms everyone she meets.\n\nFor more than three months, Mary Beth was pending adoption while recovering and healing. Just when it seemed her long wait was almost over, her intended adopters lives also changed and Mary Beth is still on the search for her happily ever after.\n\nMost dogs would have every reason to be discouraged. Mary Beth isn't.\n\nShe still greets her favorite people with a wagging tail and plenty of kisses. She still loves spending time with humans and wants nothing more than to be included in whatever you're doing. Whether it's a leisurely walk, a car ride, or simply relaxing together at home, Mary Beth is happiest when she's by your side.\n\nShe's dog-friendly, incredibly loving, and has a gentle, grateful spirit that's impossible not to fall in love with. After everything she's overcome, Mary Beth isn't looking for perfection. She's just looking for someone who will finally choose her forever.\n\nThis sweet girl has spent her life caring for others and persevering through every obstacle thrown her way. Now all she needs is a family willing to give her the happy ending she's waited so patiently for.\n\nCould you be the one who finally gives Mary Beth the forever home she deserves?",
+      "LastIntakeUnixTime": "1780065092",
+      "Attributes": [
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294343",
+          "AttributeName": "Heartworm+",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296943",
+          "AttributeName": "✅ Good for beginner dog owner",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "629390",
+          "AttributeName": "Orthopedic Surgery Recovery in Progress",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1798591701"
+    },
+    {
       "ID": "3644",
       "Internal-ID": "214152752",
       "Name": "Cain",
@@ -398,7 +511,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "51",
+      "CurrentWeightPounds": "52",
       "Size": "",
       "Altered": "Yes",
       "DOBUnixTime": 1763532000,
@@ -517,7 +630,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1797357765"
+      "LastUpdatedUnixTime": "1798583279"
     },
     {
       "ID": "3664",
@@ -738,138 +851,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1797270380"
-    },
-    {
-      "ID": "3744",
-      "Internal-ID": "214825571",
-      "Name": "Tipsy",
-      "LitterGroupId": 9575389,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "72",
-      "Size": "Large (60-99)",
-      "Altered": "Yes",
-      "DOBUnixTime": 1674498508,
-      "Age": 47,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2749e16e52de564ce096e637af9d2f5a/658d985570e99d81704f2dac6b558e30.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/2749e16e52de564ce096e637af9d2f5a/658d985570e99d81704f2dac6b558e30.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6e798f5f3e69c74d2a22b2782df73c1d/ce0ae99c2fbf8b16067f05a733cdd4ce.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/bdf311582189ab203a25566ec94fafe9/24f1e695e7fd78bf823d87c8926ec1fd.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/de4d8106426980e94ca2215a29572ab0/2160db06ad7b7ae2278b4268b1d7caca.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/1bab8e35b3d8f0b78be166193cf73cc7/ae7478d2a16d943438d9e48e255759db.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/e6be9584aafd8d76a1a6d0f9b20de2ea/23ea0afb82a508ff9226d43f25118f23.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/de99011626867c6c009b324eeaf0faba/04fdaefa1f614969e7926183b3c1a4d0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/eff13c8feb919b7566e8c01c417d8f18/39efe53d58146eb330ab74d1ca905817.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8129ebde5bbc43859ed6d8c3d2799712/d3a9b57d28a12dca46a677cad676677c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b450ae9f366f6c96d5a147b8420e6d93/2ff6ba31ecada31f668bf3786e17e377.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/80ce4d7c945eaa3986f99971b35fef5e/7faf7d0bbfd92ca0c10f0d1c959c5a7d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/bf68ade244f1178db45a547cede0edc6/b2c1cf981e4aba703600e4d670e50cb2.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/9c269767bc4d323daaa381f1191db7d3/11988d552df37d044f136709ce37d89b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b12d73dd3803bd441d28b8f46a2ff977/ebeb6a717eec3e8f927c6fcd65e7f31e.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/4b1a0a2996bccc6c162f88880f05b193/abc33c813edbe180bf8173d73190ea09.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/525c969a106a709cffede7783395e6da/55ff29fb179622e903a92bb3ff08ae6f.jpg"
-      ],
-      "Videos": [],
-      "Breed": "Shepherd/Mixed Breed (Large)",
-      "Color": "White",
-      "Pattern": "None",
-      "AdoptionFeeGroup": {
-        "Id": 37341,
-        "Name": "Adult (1-7 years old)",
-        "Price": 350,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Tipsy is quite possibly the happiest dog in the world! Her tail wags the ENTIRE walk! Waking up grumpy kids? She's ready with a kiss! Physical touch is her primary love language and as part husky, she can be a little mouthy when excited but she never hurts. She also redirects easily when handed a toy instead. Another husky trait to love is her rooing. Not even full barking, just \"roo, roo, rooooo\" (aka, what are you doing and can I join!?) She walks great on a leash, may get a little excited about critters running from the path but nothing wild. She is a little leash reactive, but she is working on it and is perfectly fine around other dogs when not leashed. I think she has the stamina and leash smarts to be a great running buddy!\n\nShe's very exuberant but still very good with kids, she's never jumped on the littles and will even come get me, like, \"are you gonna do something about that crying!?\" She'd probably do best with someone who has a little experience training, I think she just wasn't very socialized as a puppy, but she's so eager to please! \n\nShe is currently kenneled about 7.5 hours a day. She does fine, but is extra excited when freed and might appreciate a more flexible schedule or a midday walk. \n\n\n",
-      "LastIntakeUnixTime": "1792597190",
-      "Attributes": [
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "295163",
-          "AttributeName": "Heartworm Treatment Completed",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "621458",
-          "AttributeName": "❌ No apartments",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "629389",
-          "AttributeName": "❌ No cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702281",
-          "AttributeName": "FP:  Jaden",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810935",
-          "AttributeName": "Has lived with kids",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1798476854"
     },
     {
       "ID": "3748",
@@ -1136,7 +1117,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1798429195"
+      "LastUpdatedUnixTime": "1798591573"
     },
     {
       "ID": "3766",
@@ -1681,80 +1662,6 @@
       "LastUpdatedUnixTime": "1798492459"
     },
     {
-      "ID": "3758",
-      "Internal-ID": "214968201",
-      "Name": "Milo",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Not available",
-      "InFoster": true,
-      "CurrentWeightPounds": "15.6",
-      "Size": "Small (0-24)",
-      "Altered": "Yes",
-      "DOBUnixTime": 1676959200,
-      "Age": 46,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7628bde9af72cb3e463e58165d4ac936/b6575f156b7457094697fc0fa74d9f30.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/7628bde9af72cb3e463e58165d4ac936/b6575f156b7457094697fc0fa74d9f30.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0aa23cb71b729fa8abb36bca8a63435a/5d63114c85a2a0549e09af1b1d68671a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a7b4b8f41b1c4119159671080f31bd08/af5ead6b1e2afb1d74594ac47a5cb170.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/38c9c666a85e150a4c58b295de6c7241/23b8834ae0f6c4b204d79ca8ea969919.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e73ee8413e7a53e95b14a02e941e33ce/6f1e1c0de2944ab9fd7b740f9060d139.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c7bb975e4c84da31575c3fa1ab78a122/5a95725d227e0f9a3fcebb662b99a359.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a8885b37ab1b8b1f7f71f64a12f7fae4/2b9c7192977ca8e265d1d35876690874.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/468b2b638e71fe507b15807697643f8d/996a9881eb95089b3c5d89035c340c31.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7b6d4eef1cb8d3695a434e0ac391cc20/9206a157d0fa4ab8ae526c021314af44.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/66e85661d366e56e6a165ad142c5ae3b/e15c1fd2591cad3e6433568d5f2b7c7f.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Shih Tzu/Mixed Breed (Small)",
-      "Color": "Grey/White",
-      "Pattern": "None",
-      "AdoptionFeeGroup": null,
-      "Description": "",
-      "LastIntakeUnixTime": "1793820499",
-      "Attributes": [
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1798422550"
-    },
-    {
       "ID": "3771",
       "Internal-ID": "215143462",
       "Name": "Luna",
@@ -2079,7 +1986,7 @@
       "Sex": "Female",
       "Status": "Not available",
       "InFoster": true,
-      "CurrentWeightPounds": "40",
+      "CurrentWeightPounds": "41.2",
       "Size": "",
       "Altered": "Yes",
       "DOBUnixTime": 1486620000,
@@ -2105,42 +2012,40 @@
       "Description": "",
       "LastIntakeUnixTime": "1797782419",
       "Attributes": [],
-      "LastUpdatedUnixTime": "1798563310"
+      "LastUpdatedUnixTime": "1798573457"
     },
     {
-      "ID": "3592",
-      "Internal-ID": "213786015",
-      "Name": "Mary Beth",
-      "LitterGroupId": 9522141,
+      "ID": "3758",
+      "Internal-ID": "214968201",
+      "Name": "Milo",
+      "LitterGroupId": null,
       "Type": "Dog",
       "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "M&G",
+      "Sex": "Male",
+      "Status": "Behavioral hold",
       "InFoster": true,
-      "CurrentWeightPounds": "52",
-      "Size": "",
+      "CurrentWeightPounds": "15.6",
+      "Size": "Small (0-24)",
       "Altered": "Yes",
       "DOBUnixTime": 1676959200,
       "Age": 46,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/f08284aa693921c3e6edc263042abb08/db3826bb340c4102ba70c91c4566bc0c.jpeg",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7628bde9af72cb3e463e58165d4ac936/b6575f156b7457094697fc0fa74d9f30.jpeg",
       "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/f08284aa693921c3e6edc263042abb08/db3826bb340c4102ba70c91c4566bc0c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/bedbf5456479a76e4668f25c0ad0abb2/cf226318704fd4c415c1d5872abdfea5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8e895cca6e5fbddbed815a4cdcbd50ff/637c426e27d3db791e0bb1aa65c82f95.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c69f822376a889692b8fdae6d37277c3/d4f1bae15c4fd44f58562a14499cf518.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ae76d6a10fec5835f06557f21cb5fd0b/b627cb39569fb429d34a95ed3324246b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/0ef7094bfaeef524afb4bd88fb7765bb/38a91755161820da4d16185b1cf612ef.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/04aceaf3c5c2959003025f3dda55fc2a/652accb2bb74482fef4971f12b983dd3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/935714fc2acf20d59fca740f29815f65/49b9c141c0a0dedc5a0128b4820b2709.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/39e6086b50ed38f9f8857868df250b99/aa4104413767bfbe887c31fc5a590250.png",
-        "https://new-s3.shelterluv.com/profile-pictures/dd136b36e28d50096449b576b00f72f2/d2657f9322e74e3766abea7549ee49f3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3519687d094d1a12db10dfcbebfc6725/77b4ed898ff6bed5550f6a82d5cb2a96.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4af1e9d3b93c326b5359eba08e15113b/4dd03aa6c650d52dc3dc628bb26ccffd.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/7628bde9af72cb3e463e58165d4ac936/b6575f156b7457094697fc0fa74d9f30.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0aa23cb71b729fa8abb36bca8a63435a/5d63114c85a2a0549e09af1b1d68671a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a7b4b8f41b1c4119159671080f31bd08/af5ead6b1e2afb1d74594ac47a5cb170.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/38c9c666a85e150a4c58b295de6c7241/23b8834ae0f6c4b204d79ca8ea969919.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e73ee8413e7a53e95b14a02e941e33ce/6f1e1c0de2944ab9fd7b740f9060d139.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c7bb975e4c84da31575c3fa1ab78a122/5a95725d227e0f9a3fcebb662b99a359.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a8885b37ab1b8b1f7f71f64a12f7fae4/2b9c7192977ca8e265d1d35876690874.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/468b2b638e71fe507b15807697643f8d/996a9881eb95089b3c5d89035c340c31.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7b6d4eef1cb8d3695a434e0ac391cc20/9206a157d0fa4ab8ae526c021314af44.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/66e85661d366e56e6a165ad142c5ae3b/e15c1fd2591cad3e6433568d5f2b7c7f.jpeg"
       ],
       "Videos": [],
-      "Breed": "Terrier, Staffordshire Bull/Mix",
-      "Color": "Chocolate",
-      "Pattern": null,
+      "Breed": "Shih Tzu/Mixed Breed (Small)",
+      "Color": "Grey/White",
+      "Pattern": "None",
       "AdoptionFeeGroup": {
         "Id": 37341,
         "Name": "Adult (1-7 years old)",
@@ -2149,8 +2054,8 @@
         "Tax": 0,
         "IsVariable": false
       },
-      "Description": "If anyone has earned a happily-ever-after, it's Mary Beth. ❤️\n\nMary Beth's story began in Alabama, where she was found as a stray while pregnant. Despite her circumstances, she devoted herself to raising her puppies, the beloved \"Plant Puppies,\" and made sure they got the start in life they deserved. Now all of her plants are in their homes, it's finally time for Mary Beth to find one of her own.\n\nOver the last several months, Mary Beth has faced more than her fair share of challenges. She has undergone a pyometra found during her spay, a dental, entropion (\"Cherry Eye\") repair surgery, mass removal surgery, TPLO surgery, and heartworm treatment, all while patiently waiting for her forever family. Through every procedure, recovery period, and vet visit, she has continued to be the same affectionate, people-loving dog who charms everyone she meets.\n\nFor more than three months, Mary Beth was pending adoption while recovering and healing. Just when it seemed her long wait was almost over, her intended adopters lives also changed and Mary Beth is still on the search for her happily ever after.\n\nMost dogs would have every reason to be discouraged. Mary Beth isn't.\n\nShe still greets her favorite people with a wagging tail and plenty of kisses. She still loves spending time with humans and wants nothing more than to be included in whatever you're doing. Whether it's a leisurely walk, a car ride, or simply relaxing together at home, Mary Beth is happiest when she's by your side.\n\nShe's dog-friendly, incredibly loving, and has a gentle, grateful spirit that's impossible not to fall in love with. After everything she's overcome, Mary Beth isn't looking for perfection. She's just looking for someone who will finally choose her forever.\n\nThis sweet girl has spent her life caring for others and persevering through every obstacle thrown her way. Now all she needs is a family willing to give her the happy ending she's waited so patiently for.\n\nCould you be the one who finally gives Mary Beth the forever home she deserves?",
-      "LastIntakeUnixTime": "1780065092",
+      "Description": "",
+      "LastIntakeUnixTime": "1793820499",
       "Attributes": [
         {
           "Internal-ID": "294293",
@@ -2158,18 +2063,100 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "294343",
-          "AttributeName": "Heartworm+",
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "296943",
-          "AttributeName": "✅ Good for beginner dog owner",
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        }
+      ],
+      "LastUpdatedUnixTime": "1798591566"
+    },
+    {
+      "ID": "3744",
+      "Internal-ID": "214825571",
+      "Name": "Tipsy",
+      "LitterGroupId": 9575389,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Female",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "72",
+      "Size": "Large (60-99)",
+      "Altered": "Yes",
+      "DOBUnixTime": 1674498508,
+      "Age": 47,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/2749e16e52de564ce096e637af9d2f5a/658d985570e99d81704f2dac6b558e30.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/2749e16e52de564ce096e637af9d2f5a/658d985570e99d81704f2dac6b558e30.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/6e798f5f3e69c74d2a22b2782df73c1d/ce0ae99c2fbf8b16067f05a733cdd4ce.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/bdf311582189ab203a25566ec94fafe9/24f1e695e7fd78bf823d87c8926ec1fd.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/de4d8106426980e94ca2215a29572ab0/2160db06ad7b7ae2278b4268b1d7caca.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/1bab8e35b3d8f0b78be166193cf73cc7/ae7478d2a16d943438d9e48e255759db.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/e6be9584aafd8d76a1a6d0f9b20de2ea/23ea0afb82a508ff9226d43f25118f23.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/de99011626867c6c009b324eeaf0faba/04fdaefa1f614969e7926183b3c1a4d0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/eff13c8feb919b7566e8c01c417d8f18/39efe53d58146eb330ab74d1ca905817.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8129ebde5bbc43859ed6d8c3d2799712/d3a9b57d28a12dca46a677cad676677c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b450ae9f366f6c96d5a147b8420e6d93/2ff6ba31ecada31f668bf3786e17e377.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/80ce4d7c945eaa3986f99971b35fef5e/7faf7d0bbfd92ca0c10f0d1c959c5a7d.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/bf68ade244f1178db45a547cede0edc6/b2c1cf981e4aba703600e4d670e50cb2.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/9c269767bc4d323daaa381f1191db7d3/11988d552df37d044f136709ce37d89b.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/b12d73dd3803bd441d28b8f46a2ff977/ebeb6a717eec3e8f927c6fcd65e7f31e.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/4b1a0a2996bccc6c162f88880f05b193/abc33c813edbe180bf8173d73190ea09.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/525c969a106a709cffede7783395e6da/55ff29fb179622e903a92bb3ff08ae6f.jpg"
+      ],
+      "Videos": [],
+      "Breed": "Shepherd/Mixed Breed (Large)",
+      "Color": "White",
+      "Pattern": "None",
+      "AdoptionFeeGroup": {
+        "Id": 37341,
+        "Name": "Adult (1-7 years old)",
+        "Price": 350,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Tipsy is quite possibly the happiest dog in the world! Her tail wags the ENTIRE walk! Waking up grumpy kids? She's ready with a kiss! Physical touch is her primary love language and as part husky, she can be a little mouthy when excited but she never hurts. She also redirects easily when handed a toy instead. Another husky trait to love is her rooing. Not even full barking, just \"roo, roo, rooooo\" (aka, what are you doing and can I join!?) She walks great on a leash, may get a little excited about critters running from the path but nothing wild. She is a little leash reactive, but she is working on it and is perfectly fine around other dogs when not leashed. I think she has the stamina and leash smarts to be a great running buddy!\n\nShe's very exuberant but still very good with kids, she's never jumped on the littles and will even come get me, like, \"are you gonna do something about that crying!?\" She'd probably do best with someone who has a little experience training, I think she just wasn't very socialized as a puppy, but she's so eager to please! \n\nShe is currently kenneled about 7.5 hours a day. She does fine, but is extra excited when freed and might appreciate a more flexible schedule or a midday walk. \n\n\n",
+      "LastIntakeUnixTime": "1792597190",
+      "Attributes": [
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "295163",
+          "AttributeName": "Heartworm Treatment Completed",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
           "Publish": "Yes"
         },
         {
@@ -2178,13 +2165,28 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "629390",
-          "AttributeName": "Orthopedic Surgery Recovery in Progress",
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "621458",
+          "AttributeName": "❌ No apartments",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "629389",
+          "AttributeName": "❌ No cats",
           "Publish": "Yes"
         },
         {
           "Internal-ID": "634885",
           "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
           "Publish": "Yes"
         },
         {
@@ -2198,27 +2200,32 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634898",
-          "AttributeName": "✅ Can free roam when humans are gone",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "637202",
           "AttributeName": "Medium energy",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702281",
+          "AttributeName": "FP:  Jaden",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "810935",
+          "AttributeName": "Has lived with kids",
+          "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1798554855"
+      "LastUpdatedUnixTime": "1798591025"
     },
     {
       "ID": "3750",
