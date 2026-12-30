@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:30:58Z",
+  "updated": "2026-12-30T15:41:22Z",
   "animals": [
     {
       "ID": "3458",
@@ -3046,6 +3046,17 @@
       "outcomeStatus": "Healthy in Home",
       "reason": "adopted",
       "disappearedDate": "2026-12-29T19:28:12Z",
+      "status": "adopted"
+    },
+    {
+      "ID": "3774",
+      "Internal-ID": "215215608",
+      "Name": "Coco",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9a461670e113653afb77b4dc5cb80844/e38fbe676b5c98b827e690a6513bd9a9.jpeg",
+      "Status": "M&G",
+      "outcomeStatus": "Healthy in Home",
+      "reason": "adopted",
+      "disappearedDate": "2026-12-30T15:41:22Z",
       "status": "adopted"
     }
   ]

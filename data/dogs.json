@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T07:30:58Z",
-  "count": 34,
+  "updated": "2026-12-30T15:41:21Z",
+  "count": 33,
   "animals": [
     {
       "ID": "2582",
@@ -47,6 +47,31 @@
       "LastIntakeUnixTime": "1770703200",
       "Attributes": [
         {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "294284",
           "AttributeName": "Good with Cats",
           "Publish": "Yes"
@@ -57,49 +82,24 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "295161",
-          "AttributeName": "❌ Not Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "634893",
           "AttributeName": "Senior dog",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637203",
-          "AttributeName": "Low energy",
           "Publish": "Yes"
         },
         {
           "Internal-ID": "702280",
           "AttributeName": "FP:  Gen",
           "Publish": "No"
+        },
+        {
+          "Internal-ID": "295161",
+          "AttributeName": "❌ Not Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637203",
+          "AttributeName": "Low energy",
+          "Publish": "Yes"
         }
       ],
       "LastUpdatedUnixTime": "1797550129"
@@ -146,33 +146,13 @@
       "LastIntakeUnixTime": "1726376400",
       "Attributes": [
         {
-          "Internal-ID": "294340",
-          "AttributeName": "Single Dog Home",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "630942",
           "AttributeName": "Training check ins",
           "Publish": "No"
         },
         {
-          "Internal-ID": "634883",
-          "AttributeName": "⚠ Shy at first",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
           "Publish": "Yes"
         },
         {
@@ -181,13 +161,33 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
         },
         {
           "Internal-ID": "702285",
           "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "294340",
+          "AttributeName": "Single Dog Home",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634883",
+          "AttributeName": "⚠ Shy at first",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
         }
       ],
@@ -237,6 +237,21 @@
       "LastIntakeUnixTime": "1777909684",
       "Attributes": [
         {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "294293",
           "AttributeName": "Good with Dogs",
           "Publish": "Yes"
@@ -247,28 +262,13 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "294312",
-          "AttributeName": "Not Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "524022",
           "AttributeName": "Has lived with dogs",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
           "Publish": "Yes"
         },
         {
@@ -277,14 +277,14 @@
           "Publish": "Yes"
         },
         {
+          "Internal-ID": "294312",
+          "AttributeName": "Not Good with Cats",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "677802",
           "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
         },
         {
           "Internal-ID": "702280",
@@ -346,6 +346,16 @@
       "LastIntakeUnixTime": "1791837017",
       "Attributes": [
         {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "634883",
+          "AttributeName": "⚠ Shy at first",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "294275",
           "AttributeName": "Adult-Only Home Preferred",
           "Publish": "Yes"
@@ -356,19 +366,14 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "524022",
           "AttributeName": "Has lived with dogs",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634883",
-          "AttributeName": "⚠ Shy at first",
-          "Publish": "Yes"
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
         },
         {
           "Internal-ID": "637202",
@@ -376,14 +381,9 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
         }
       ],
       "LastUpdatedUnixTime": "1798299080"
@@ -434,6 +434,31 @@
       "LastIntakeUnixTime": "1780065092",
       "Attributes": [
         {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296943",
+          "AttributeName": "✅ Good for beginner dog owner",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "294293",
           "AttributeName": "Good with Dogs",
           "Publish": "Yes"
@@ -444,18 +469,18 @@
           "Publish": "Yes"
         },
         {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634898",
+          "AttributeName": "✅ Can free roam when humans are gone",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "294343",
           "AttributeName": "Heartworm+",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296943",
-          "AttributeName": "✅ Good for beginner dog owner",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
           "Publish": "Yes"
         },
         {
@@ -469,34 +494,9 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "634889",
           "AttributeName": "✅ Snuggle Pup",
           "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634898",
-          "AttributeName": "✅ Can free roam when humans are gone",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
         }
       ],
       "LastUpdatedUnixTime": "1798591701"
@@ -555,6 +555,46 @@
           "Publish": "Yes"
         },
         {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "697731",
+          "AttributeName": "Parvo Survivor",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "296939",
           "AttributeName": "✅ Rides well in a car",
           "Publish": "Yes"
@@ -565,43 +605,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634882",
-          "AttributeName": "✅ Attends Doggy Daycare",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634883",
-          "AttributeName": "⚠ Shy at first",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "634884",
           "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
           "Publish": "Yes"
         },
         {
@@ -610,24 +615,19 @@
           "Publish": "No"
         },
         {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "697731",
-          "AttributeName": "Parvo Survivor",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
           "Internal-ID": "840277",
           "AttributeName": "Daycare - Attends Dog Den",
           "Publish": "No"
+        },
+        {
+          "Internal-ID": "634883",
+          "AttributeName": "⚠ Shy at first",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634882",
+          "AttributeName": "✅ Attends Doggy Daycare",
+          "Publish": "Yes"
         }
       ],
       "LastUpdatedUnixTime": "1798583279"
@@ -678,8 +678,13 @@
       "LastIntakeUnixTime": "1786635886",
       "Attributes": [
         {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
+          "Internal-ID": "702286",
+          "AttributeName": "FP:  Jen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "637203",
+          "AttributeName": "Low energy",
           "Publish": "Yes"
         },
         {
@@ -688,8 +693,13 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "810934",
+          "AttributeName": "Wouldn't mind being an only dog",
           "Publish": "Yes"
         },
         {
@@ -703,18 +713,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "637203",
-          "AttributeName": "Low energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702286",
-          "AttributeName": "FP:  Jen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810934",
-          "AttributeName": "Wouldn't mind being an only dog",
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
           "Publish": "Yes"
         }
       ],
@@ -770,53 +770,8 @@
       "LastIntakeUnixTime": "1792429770",
       "Attributes": [
         {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
+          "Internal-ID": "637203",
+          "AttributeName": "Low energy",
           "Publish": "Yes"
         },
         {
@@ -830,13 +785,28 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "637203",
-          "AttributeName": "Low energy",
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
           "Publish": "Yes"
         },
         {
@@ -845,8 +815,38 @@
           "Publish": "No"
         },
         {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "810934",
           "AttributeName": "Wouldn't mind being an only dog",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
           "Publish": "Yes"
         }
       ],
@@ -898,24 +898,9 @@
       "LastIntakeUnixTime": "1792901678",
       "Attributes": [
         {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
         },
         {
           "Internal-ID": "296942",
@@ -938,14 +923,29 @@
           "Publish": "Yes"
         },
         {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "634892",
           "AttributeName": "✅ Food motivated",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
         }
       ],
       "LastUpdatedUnixTime": "1798066868"
@@ -998,6 +998,21 @@
       "LastIntakeUnixTime": "1792901678",
       "Attributes": [
         {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        },
+        {
           "Internal-ID": "296942",
           "AttributeName": "Typical puppy",
           "Publish": "Yes"
@@ -1016,21 +1031,6 @@
           "Internal-ID": "634889",
           "AttributeName": "✅ Snuggle Pup",
           "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
         }
       ],
       "LastUpdatedUnixTime": "1798066825"
@@ -1077,8 +1077,28 @@
           "Publish": "Yes"
         },
         {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702281",
+          "AttributeName": "FP:  Jaden",
+          "Publish": "No"
+        },
+        {
           "Internal-ID": "295163",
           "AttributeName": "Heartworm Treatment Completed",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
           "Publish": "Yes"
         },
         {
@@ -1092,29 +1112,9 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "634898",
           "AttributeName": "✅ Can free roam when humans are gone",
           "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702281",
-          "AttributeName": "FP:  Jaden",
-          "Publish": "No"
         }
       ],
       "LastUpdatedUnixTime": "1798591573"
@@ -1155,41 +1155,6 @@
       "LastIntakeUnixTime": "1794956769",
       "Attributes": [
         {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296945",
-          "AttributeName": "✅ Good with older kids (12+)",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "677802",
           "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
@@ -1198,6 +1163,41 @@
           "Internal-ID": "702285",
           "AttributeName": "FP:  Kelsa",
           "Publish": "No"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296945",
+          "AttributeName": "✅ Good with older kids (12+)",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
         }
       ],
       "LastUpdatedUnixTime": "1798526473"
@@ -1246,41 +1246,6 @@
       "LastIntakeUnixTime": "1795137933",
       "Attributes": [
         {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "677802",
           "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
@@ -1289,6 +1254,41 @@
           "Internal-ID": "702285",
           "AttributeName": "FP:  Kelsa",
           "Publish": "No"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
         }
       ],
       "LastUpdatedUnixTime": "1797018816"
@@ -1338,6 +1338,76 @@
       "LastIntakeUnixTime": "1795709760",
       "Attributes": [
         {
+          "Internal-ID": "702280",
+          "AttributeName": "FP:  Gen",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "295162",
+          "AttributeName": "Has lived with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637203",
+          "AttributeName": "Low energy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634893",
+          "AttributeName": "Senior dog",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294331",
+          "AttributeName": "Special Dietary needs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "294284",
           "AttributeName": "Good with Cats",
           "Publish": "Yes"
@@ -1348,68 +1418,13 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "294331",
-          "AttributeName": "Special Dietary needs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "295162",
-          "AttributeName": "Has lived with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "634879",
           "AttributeName": "⚠ Unknown with kids",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634893",
-          "AttributeName": "Senior dog",
+          "Internal-ID": "810934",
+          "AttributeName": "Wouldn't mind being an only dog",
           "Publish": "Yes"
         },
         {
@@ -1418,28 +1433,13 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "637203",
-          "AttributeName": "Low energy",
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702280",
-          "AttributeName": "FP:  Gen",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "810934",
-          "AttributeName": "Wouldn't mind being an only dog",
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
           "Publish": "Yes"
         }
       ],
@@ -1490,13 +1490,13 @@
       "LastIntakeUnixTime": "1797014428",
       "Attributes": [
         {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
           "Publish": "Yes"
         },
         {
@@ -1599,13 +1599,13 @@
       "LastIntakeUnixTime": "1797014428",
       "Attributes": [
         {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
           "Publish": "Yes"
         },
         {
@@ -1696,6 +1696,11 @@
       "LastIntakeUnixTime": "1796171658",
       "Attributes": [
         {
+          "Internal-ID": "702282",
+          "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
           "Internal-ID": "294284",
           "AttributeName": "Good with Cats",
           "Publish": "Yes"
@@ -1716,13 +1721,18 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "296943",
-          "AttributeName": "✅ Good for beginner dog owner",
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
           "Publish": "Yes"
         },
         {
@@ -1731,13 +1741,13 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
+          "Internal-ID": "296943",
+          "AttributeName": "✅ Good for beginner dog owner",
           "Publish": "Yes"
         },
         {
@@ -1751,8 +1761,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
           "Publish": "Yes"
         },
         {
@@ -1761,19 +1771,9 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
           "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702282",
-          "AttributeName": "FP:  Christina",
-          "Publish": "No"
         }
       ],
       "LastUpdatedUnixTime": "1798563839"
@@ -1896,13 +1896,13 @@
       "LastIntakeUnixTime": "1797521679",
       "Attributes": [
         {
-          "Internal-ID": "634893",
-          "AttributeName": "Senior dog",
+          "Internal-ID": "637203",
+          "AttributeName": "Low energy",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "637203",
-          "AttributeName": "Low energy",
+          "Internal-ID": "634893",
+          "AttributeName": "Senior dog",
           "Publish": "Yes"
         },
         {
@@ -1954,6 +1954,11 @@
       "LastIntakeUnixTime": "1797685435",
       "Attributes": [
         {
+          "Internal-ID": "702281",
+          "AttributeName": "FP:  Jaden",
+          "Publish": "No"
+        },
+        {
           "Internal-ID": "294284",
           "AttributeName": "Good with Cats",
           "Publish": "Yes"
@@ -1967,11 +1972,6 @@
           "Internal-ID": "295162",
           "AttributeName": "Has lived with cats",
           "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "702281",
-          "AttributeName": "FP:  Jaden",
-          "Publish": "No"
         }
       ],
       "LastUpdatedUnixTime": "1798552743"
@@ -2068,11 +2068,6 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "634886",
           "AttributeName": "✅ Loves to play",
           "Publish": "Yes"
@@ -2083,13 +2078,18 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
         },
         {
           "Internal-ID": "702282",
           "AttributeName": "FP:  Christina",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
         }
       ],
@@ -2155,28 +2155,18 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
+          "Internal-ID": "637202",
+          "AttributeName": "Medium energy",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "621458",
-          "AttributeName": "❌ No apartments",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "629389",
-          "AttributeName": "❌ No cats",
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
           "Publish": "Yes"
         },
         {
@@ -2190,8 +2180,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
           "Publish": "Yes"
         },
         {
@@ -2200,8 +2190,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "637202",
-          "AttributeName": "Medium energy",
+          "Internal-ID": "621458",
+          "AttributeName": "❌ No apartments",
           "Publish": "Yes"
         },
         {
@@ -2210,8 +2200,13 @@
           "Publish": "No"
         },
         {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
+          "Internal-ID": "629389",
+          "AttributeName": "❌ No cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
           "Publish": "Yes"
         },
         {
@@ -2222,6 +2217,11 @@
         {
           "Internal-ID": "810935",
           "AttributeName": "Has lived with kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
           "Publish": "Yes"
         }
       ],
@@ -2267,24 +2267,9 @@
       "LastIntakeUnixTime": "1792901678",
       "Attributes": [
         {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
         },
         {
           "Internal-ID": "296942",
@@ -2307,113 +2292,32 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
           "Publish": "Yes"
         },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        }
-      ],
-      "LastUpdatedUnixTime": "1798558996"
-    },
-    {
-      "ID": "3774",
-      "Internal-ID": "215215608",
-      "Name": "Coco",
-      "LitterGroupId": null,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Female",
-      "Status": "M&G",
-      "InFoster": true,
-      "CurrentWeightPounds": "17.4",
-      "Size": "Small (0-24)",
-      "Altered": "Yes",
-      "DOBUnixTime": 1731440134,
-      "Age": 25,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/9a461670e113653afb77b4dc5cb80844/e38fbe676b5c98b827e690a6513bd9a9.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/9a461670e113653afb77b4dc5cb80844/e38fbe676b5c98b827e690a6513bd9a9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0449984b3e6b431fa3f16cd7d5f70fae/3e9c1b8fa2c0127b266cf06f0a63122d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/30b7714bbdd2e724f99e7e3603076d8a/e40d65fe0e2878b46eafe55ccd778ef2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b34341e423676cea6fa3afc885d297f9/31589152b5232f7b5b272411547e3de9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dfefb92b2fb494c91edc2094048bf012/5cf4a265e27936a3da8045296fb08c04.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1ca67215c272aaff4f4caf6fbd43bd55/a234a65a2af527b232874f9fb295c0d7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/dba20d62bb96a4dd3a16bcfb0b8b153f/d3cd0d42f39344e9e39520acb2c30a29.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Bulldog, French",
-      "Color": "Black/Grey",
-      "Pattern": "Merle",
-      "AdoptionFeeGroup": null,
-      "Description": "Coco is a pint-sized Southern belle with a heart way bigger than she is. This sweet girl came all the way from Alabama, and now she's looking for a family to snuggle up with forever.\n\n💕 Snuggle bug in chief: Coco's favorite place is right next to you. She'll curl up on your lap, tuck in beside you on the couch, and shower you with love whenever she can.\n\n🧥 Fashionista: When the weather turns cold, Coco is ready to bundle up. Sweaters, coats, jackets: she loves getting dressed up and wears every outfit with pride.\n\n🎾 Playtime pro: Coco loves chasing balls and chewing on toys. Toss one her way and watch her go!\n\n💪 Unstoppable spirit: Coco's back legs are a little weak, so she sometimes slips and slides on smooth floors. That doesn't slow her down one bit! A home with rugs or carpet would help her get around, but her can-do attitude is all her own. She has been seen by a Madison vet who said her weakness is likely due to a previous injury and is not degenerative. \n\nCoco does well in a crate, she whines for a few minutes then settles down easily. She has had a few accidents inside, but I'm still learning more about her potty habits.\n\nIf you're looking for a sweet, silly, cuddly companion who'll make every day brighter, Coco might be your girl. 🐶❤️",
-      "LastIntakeUnixTime": "1796998774",
-      "Attributes": [
         {
           "Internal-ID": "294293",
           "AttributeName": "Good with Dogs",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
           "Publish": "Yes"
         },
         {
           "Internal-ID": "296939",
           "AttributeName": "✅ Rides well in a car",
           "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296943",
-          "AttributeName": "✅ Good for beginner dog owner",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "637203",
-          "AttributeName": "Low energy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702281",
-          "AttributeName": "FP:  Jaden",
-          "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1798144415"
+      "LastUpdatedUnixTime": "1798558996"
     },
     {
       "ID": "3779",
@@ -2476,8 +2380,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634885",
-          "AttributeName": "✅ House trained",
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
           "Publish": "Yes"
         },
         {
@@ -2486,13 +2390,13 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
+          "Internal-ID": "634885",
+          "AttributeName": "✅ House trained",
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
           "Publish": "Yes"
         },
         {
@@ -2557,31 +2461,6 @@
       "LastIntakeUnixTime": "1792901468",
       "Attributes": [
         {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "524022",
-          "AttributeName": "Has lived with dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634879",
-          "AttributeName": "⚠ Unknown with kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634880",
-          "AttributeName": "⚠ Unknown with cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634884",
-          "AttributeName": "✅ Walks well on leash",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "677802",
           "AttributeName": "Has a Fi Mini Collar",
           "Publish": "No"
@@ -2590,6 +2469,31 @@
           "Internal-ID": "702285",
           "AttributeName": "FP:  Kelsa",
           "Publish": "No"
+        },
+        {
+          "Internal-ID": "634880",
+          "AttributeName": "⚠ Unknown with cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634879",
+          "AttributeName": "⚠ Unknown with kids",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634884",
+          "AttributeName": "✅ Walks well on leash",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "524022",
+          "AttributeName": "Has lived with dogs",
+          "Publish": "Yes"
         }
       ],
       "LastUpdatedUnixTime": "1798492402"
@@ -2632,13 +2536,8 @@
       "LastIntakeUnixTime": "1794188037",
       "Attributes": [
         {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294321",
-          "AttributeName": "Not Good with Dogs",
+          "Internal-ID": "295161",
+          "AttributeName": "❌ Not Good with Kids",
           "Publish": "Yes"
         },
         {
@@ -2647,13 +2546,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "295161",
-          "AttributeName": "❌ Not Good with Kids",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296945",
-          "AttributeName": "✅ Good with older kids (12+)",
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
           "Publish": "Yes"
         },
         {
@@ -2662,13 +2556,23 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
+          "Internal-ID": "296945",
+          "AttributeName": "✅ Good with older kids (12+)",
           "Publish": "Yes"
         },
         {
           "Internal-ID": "634888",
           "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294321",
+          "AttributeName": "Not Good with Dogs",
           "Publish": "Yes"
         },
         {
@@ -2734,18 +2638,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "296939",
-          "AttributeName": "✅ Rides well in a car",
-          "Publish": "Yes"
-        },
-        {
           "Internal-ID": "296944",
           "AttributeName": "✅ Crate-trained",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "621458",
-          "AttributeName": "❌ No apartments",
           "Publish": "Yes"
         },
         {
@@ -2754,9 +2648,14 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
+          "Internal-ID": "296939",
+          "AttributeName": "✅ Rides well in a car",
           "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "702286",
+          "AttributeName": "FP:  Jen",
+          "Publish": "No"
         },
         {
           "Internal-ID": "637204",
@@ -2764,9 +2663,14 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "702286",
-          "AttributeName": "FP:  Jen",
-          "Publish": "No"
+          "Internal-ID": "621458",
+          "AttributeName": "❌ No apartments",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
         }
       ],
       "LastUpdatedUnixTime": "1795023671"
@@ -2804,6 +2708,11 @@
           "Publish": "Yes"
         },
         {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
           "Internal-ID": "296939",
           "AttributeName": "✅ Rides well in a car",
           "Publish": "Yes"
@@ -2811,11 +2720,6 @@
         {
           "Internal-ID": "634886",
           "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
           "Publish": "Yes"
         }
       ],
@@ -2855,8 +2759,8 @@
       "LastIntakeUnixTime": "1793579490",
       "Attributes": [
         {
-          "Internal-ID": "296945",
-          "AttributeName": "✅ Good with older kids (12+)",
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
           "Publish": "Yes"
         },
         {
@@ -2870,8 +2774,8 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
+          "Internal-ID": "296945",
+          "AttributeName": "✅ Good with older kids (12+)",
           "Publish": "Yes"
         },
         {
@@ -2919,13 +2823,8 @@
       "LastIntakeUnixTime": "1796320752",
       "Attributes": [
         {
-          "Internal-ID": "294340",
-          "AttributeName": "Single Dog Home",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296944",
-          "AttributeName": "✅ Crate-trained",
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
           "Publish": "Yes"
         },
         {
@@ -2934,8 +2833,13 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
+          "Internal-ID": "294340",
+          "AttributeName": "Single Dog Home",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296944",
+          "AttributeName": "✅ Crate-trained",
           "Publish": "Yes"
         }
       ],
@@ -2977,13 +2881,8 @@
       "LastIntakeUnixTime": "1797989390",
       "Attributes": [
         {
-          "Internal-ID": "294284",
-          "AttributeName": "Good with Cats",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
+          "Internal-ID": "678764",
+          "AttributeName": "Housetrained",
           "Publish": "Yes"
         },
         {
@@ -2992,8 +2891,13 @@
           "Publish": "Yes"
         },
         {
-          "Internal-ID": "678764",
-          "AttributeName": "Housetrained",
+          "Internal-ID": "294284",
+          "AttributeName": "Good with Cats",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
           "Publish": "Yes"
         }
       ],
