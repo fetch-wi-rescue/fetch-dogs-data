@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:41:22Z",
+  "updated": "2026-12-30T21:44:57Z",
   "animals": [
     {
       "ID": "3458",
@@ -3057,6 +3057,17 @@
       "outcomeStatus": "Healthy in Home",
       "reason": "adopted",
       "disappearedDate": "2026-12-30T15:41:22Z",
+      "status": "adopted"
+    },
+    {
+      "ID": "3741",
+      "Internal-ID": "214823211",
+      "Name": "Cecil",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/0380ca6991267a43ee04c4e7263aaaa8/59b2dfccda91882c74b78079b65fe8eb.jpeg",
+      "Status": "Pending Adoption",
+      "outcomeStatus": "Healthy in Home",
+      "reason": "adopted",
+      "disappearedDate": "2026-12-30T21:44:57Z",
       "status": "adopted"
     }
   ]
