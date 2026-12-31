@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:41:07Z",
+  "updated": "2026-12-31T17:38:25Z",
   "animals": [
     {
       "ID": "3458",
@@ -3068,6 +3068,28 @@
       "outcomeStatus": "Healthy in Home",
       "reason": "adopted",
       "disappearedDate": "2026-12-30T21:44:57Z",
+      "status": "adopted"
+    },
+    {
+      "ID": "3748",
+      "Internal-ID": "214847685",
+      "Name": "Rex",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/b0a604f192e459c0b5ff628495f04846/57d156d83bc4eadbe60f899ce0283ada.jpeg",
+      "Status": "Pending Adoption",
+      "outcomeStatus": "Healthy in Home",
+      "reason": "adopted",
+      "disappearedDate": "2026-12-31T17:38:23Z",
+      "status": "adopted"
+    },
+    {
+      "ID": "3750",
+      "Internal-ID": "214847692",
+      "Name": "Lucca",
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/c6b884cbfc91aee5f86749be91f3ce12/96fbc10789c1fd9cf7313afd4d4c0946.jpeg",
+      "Status": "Pending Adoption",
+      "outcomeStatus": "Healthy in Home",
+      "reason": "adopted",
+      "disappearedDate": "2026-12-31T17:38:25Z",
       "status": "adopted"
     }
   ]
