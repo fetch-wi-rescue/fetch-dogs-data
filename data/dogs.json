@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:38:22Z",
+  "updated": "2026-12-31T22:59:41Z",
   "count": 30,
   "animals": [
     {
@@ -865,7 +865,7 @@
       "Sex": "Male",
       "Status": "Available",
       "InFoster": true,
-      "CurrentWeightPounds": "11.8",
+      "CurrentWeightPounds": "16",
       "Size": "Medium (25-59)",
       "Altered": "Unknown",
       "DOBUnixTime": 1792731600,
@@ -939,7 +939,7 @@
           "Publish": "Yes"
         }
       ],
-      "LastUpdatedUnixTime": "1798645797"
+      "LastUpdatedUnixTime": "1798748258"
     },
     {
       "ID": "3764",
@@ -1107,97 +1107,6 @@
         }
       ],
       "LastUpdatedUnixTime": "1798526473"
-    },
-    {
-      "ID": "3768",
-      "Internal-ID": "215089736",
-      "Name": "Columbo",
-      "LitterGroupId": 9628794,
-      "Type": "Dog",
-      "CurrentLocation": {},
-      "Sex": "Male",
-      "Status": "Available",
-      "InFoster": true,
-      "CurrentWeightPounds": "25.6",
-      "Size": "",
-      "Altered": "Yes",
-      "DOBUnixTime": 1782709200,
-      "Age": 6,
-      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7f284e107c2e7f37dbbc003db19f272d/21cf72b0aca1d2932ccd0868dc14f7bb.jpeg",
-      "Photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/7f284e107c2e7f37dbbc003db19f272d/21cf72b0aca1d2932ccd0868dc14f7bb.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/67ff12b73032ce47b0e0675dd679e308/8368a52f3d56b06d00a6a20ce36ca058.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0b7b87acbbf48167a9a8dc8398c5109c/d070f76e4f8f0daf6fda33ab300025a0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ea86153be9df7bf85f85c6336facc58f/e65454d82522af7ce91cc616e124615a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/63c411303d1984017f308726574689f2/bb5c6f08f165933ae668566cc77d34b2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e934ca8e282bcb878479a29389c7ffcc/944ce0fb28ddbd5c3c44650b08c74fd0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/63924c2cd84042985ca454df18408a1e/20f8167a71ec2de88f4185551b3a10e5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7eac23806503bd0ac23c4f339e258454/a4fe1fd483bb2c73872cc5f6efd244d4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b6efdc427df95228855af32f9853830c/0c19c1f9b83c985a2b3ecb7dfbcf8083.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/21c37163d915eea29302b620afb6c43e/3b6b4632b0eb8e03588acc96e0a25810.jpeg"
-      ],
-      "Videos": [],
-      "Breed": "Retriever, Labrador/Shepherd, German",
-      "Color": "Black",
-      "Pattern": null,
-      "AdoptionFeeGroup": {
-        "Id": 67207,
-        "Name": "Puppy",
-        "Price": 400,
-        "Discount": 0,
-        "Tax": 0,
-        "IsVariable": false
-      },
-      "Description": "Meet Columbo! 🐾\n\n This little detective is on a mission to find his forever family, and the only mystery is how anyone could resist him! Columbo is an energetic, fun-loving puppy who believes every day should be filled with playtime, adventures, and excitement. Whether he's chasing toys, exploring his surroundings, or showing off his puppy zoomies, he's sure to keep you smiling. Columbo would thrive with a family ready to embrace his playful personality, help him learn new things, and join him on all of life's adventures. If you're looking for a four-legged partner in crime who will fill your days with laughter, love, and endless entertainment, Columbo is your guy!",
-      "LastIntakeUnixTime": "1795137933",
-      "Attributes": [
-        {
-          "Internal-ID": "677802",
-          "AttributeName": "Has a Fi Mini Collar",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "702285",
-          "AttributeName": "FP:  Kelsa",
-          "Publish": "No"
-        },
-        {
-          "Internal-ID": "634886",
-          "AttributeName": "✅ Loves to play",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634889",
-          "AttributeName": "✅ Snuggle Pup",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634888",
-          "AttributeName": "✅ Friendly",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "634892",
-          "AttributeName": "✅ Food motivated",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294293",
-          "AttributeName": "Good with Dogs",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "296942",
-          "AttributeName": "Typical puppy",
-          "Publish": "Yes"
-        },
-        {
-          "Internal-ID": "294302",
-          "AttributeName": "Good with Kids",
-          "Publish": "Yes"
-        }
-      ],
-      "LastUpdatedUnixTime": "1797018816"
     },
     {
       "ID": "3769",
@@ -1738,7 +1647,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1798682649"
+      "LastUpdatedUnixTime": "1798740247"
     },
     {
       "ID": "3780",
@@ -2005,7 +1914,7 @@
           "Publish": "No"
         }
       ],
-      "LastUpdatedUnixTime": "1798591566"
+      "LastUpdatedUnixTime": "1798743392"
     },
     {
       "ID": "3744",
@@ -2138,6 +2047,97 @@
         }
       ],
       "LastUpdatedUnixTime": "1798591025"
+    },
+    {
+      "ID": "3768",
+      "Internal-ID": "215089736",
+      "Name": "Columbo",
+      "LitterGroupId": 9628794,
+      "Type": "Dog",
+      "CurrentLocation": {},
+      "Sex": "Male",
+      "Status": "M&G",
+      "InFoster": true,
+      "CurrentWeightPounds": "25.6",
+      "Size": "",
+      "Altered": "Yes",
+      "DOBUnixTime": 1782709200,
+      "Age": 6,
+      "CoverPhoto": "https://new-s3.shelterluv.com/profile-pictures/7f284e107c2e7f37dbbc003db19f272d/21cf72b0aca1d2932ccd0868dc14f7bb.jpeg",
+      "Photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/7f284e107c2e7f37dbbc003db19f272d/21cf72b0aca1d2932ccd0868dc14f7bb.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/67ff12b73032ce47b0e0675dd679e308/8368a52f3d56b06d00a6a20ce36ca058.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0b7b87acbbf48167a9a8dc8398c5109c/d070f76e4f8f0daf6fda33ab300025a0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ea86153be9df7bf85f85c6336facc58f/e65454d82522af7ce91cc616e124615a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/63c411303d1984017f308726574689f2/bb5c6f08f165933ae668566cc77d34b2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e934ca8e282bcb878479a29389c7ffcc/944ce0fb28ddbd5c3c44650b08c74fd0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/63924c2cd84042985ca454df18408a1e/20f8167a71ec2de88f4185551b3a10e5.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7eac23806503bd0ac23c4f339e258454/a4fe1fd483bb2c73872cc5f6efd244d4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b6efdc427df95228855af32f9853830c/0c19c1f9b83c985a2b3ecb7dfbcf8083.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/21c37163d915eea29302b620afb6c43e/3b6b4632b0eb8e03588acc96e0a25810.jpeg"
+      ],
+      "Videos": [],
+      "Breed": "Retriever, Labrador/Shepherd, German",
+      "Color": "Black",
+      "Pattern": null,
+      "AdoptionFeeGroup": {
+        "Id": 67207,
+        "Name": "Puppy",
+        "Price": 400,
+        "Discount": 0,
+        "Tax": 0,
+        "IsVariable": false
+      },
+      "Description": "Meet Columbo! 🐾\n\n This little detective is on a mission to find his forever family, and the only mystery is how anyone could resist him! Columbo is an energetic, fun-loving puppy who believes every day should be filled with playtime, adventures, and excitement. Whether he's chasing toys, exploring his surroundings, or showing off his puppy zoomies, he's sure to keep you smiling. Columbo would thrive with a family ready to embrace his playful personality, help him learn new things, and join him on all of life's adventures. If you're looking for a four-legged partner in crime who will fill your days with laughter, love, and endless entertainment, Columbo is your guy!",
+      "LastIntakeUnixTime": "1795137933",
+      "Attributes": [
+        {
+          "Internal-ID": "677802",
+          "AttributeName": "Has a Fi Mini Collar",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "702285",
+          "AttributeName": "FP:  Kelsa",
+          "Publish": "No"
+        },
+        {
+          "Internal-ID": "634886",
+          "AttributeName": "✅ Loves to play",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634889",
+          "AttributeName": "✅ Snuggle Pup",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634888",
+          "AttributeName": "✅ Friendly",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "634892",
+          "AttributeName": "✅ Food motivated",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294293",
+          "AttributeName": "Good with Dogs",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "296942",
+          "AttributeName": "Typical puppy",
+          "Publish": "Yes"
+        },
+        {
+          "Internal-ID": "294302",
+          "AttributeName": "Good with Kids",
+          "Publish": "Yes"
+        }
+      ],
+      "LastUpdatedUnixTime": "1798744794"
     },
     {
       "ID": "3779",
